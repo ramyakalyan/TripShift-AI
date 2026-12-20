@@ -3,7 +3,7 @@
 **When Plans Change, Your Trip Doesn't Have To.**
 
 Gen Academy · Mastering Agentic AI Bootcamp · Week 2 · Track 2  
-Ramya Kalyanaraman · Insights Architect · Built with ChatGPT, Codex and VS Code
+Ramya Kalyanaraman · Built with ChatGPT, Codex and VS Code
 
 I built TripShift AI to help travelers adapt existing vacation plans when weather disrupts a day in Vancouver or Miami. It keeps suitable stops, moves activities into available slots, suggests evidence-backed replacements and flags uncertain decisions for review.
 
