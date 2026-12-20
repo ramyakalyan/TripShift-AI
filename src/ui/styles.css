@@ -1,0 +1,152 @@
+:root{--ink:#1D1D1F;--navy:#102A43;--sea:#007F7B;--pale:#E8F5F3;--muted:#60656F;--line:#E8E9ED;--ok:#23865D;--warn:#A76211;--blue:#2463B5;--error:#B43C3C;--card:0 3px 15px #102a4306;--hero:@hero@;--Vancouver:@Vancouver@;--Miami:@Miami@}
+.stApp,.stApp p,.stApp input,.stApp textarea,.stApp button,.stApp h1,.stApp h2,.stApp h3,.stApp [data-baseweb]{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display",Inter,"Segoe UI",sans-serif}
+.stApp{color:var(--ink);background:#f5f5f7}
+.stMainBlockContainer{max-width:1330px!important;padding:18px 40px 32px!important}
+header[data-testid="stHeader"]{height:0;background:transparent;visibility:hidden}
+[data-testid="stToolbar"],[data-testid="stDecoration"]{display:none}
+.stApp button:not([role=option]){transition:background .18s,border-color .18s,box-shadow .18s}
+.stButton button,.stDownloadButton button{border-radius:100px;min-height:43px;padding:8px 20px;background:#fff;border:1px solid #d8dde2;color:var(--navy);font-weight:600}
+.stButton button p,.stDownloadButton button p{font-size:14px;font-weight:600;line-height:1.35}
+.stButton button:hover,.stDownloadButton button:hover{border-color:var(--sea);background:#f0faf8;color:var(--sea)}
+.stButton button[kind=primary],.stDownloadButton button[kind=primary]{background:var(--sea);color:white;border-color:transparent}
+.stButton button[kind=primary]:hover,.stDownloadButton button[kind=primary]:hover{background:#006963;box-shadow:0 4px 12px #102a4326}
+.stApp button:focus-visible,.stApp a:focus-visible{outline:3px solid #2684d9!important;outline-offset:3px}
+.stApp a{color:#006f6b;text-underline-offset:3px}
+.stApp h2,.stApp h3{padding:0;letter-spacing:-.03em;color:var(--ink)}
+.stApp h2{font-size:clamp(22px,2.3vw,27px);font-weight:650}
+.stApp h3{font-size:18px;font-weight:650}
+.stApp .tripicon{display:inline-block;vertical-align:middle;flex-shrink:0;background:currentColor}
+.st-key-nav{margin-bottom:4px}
+.st-key-nav h1{font-size:24px;letter-spacing:-1.15px;padding:0;line-height:42px;font-weight:750;color:var(--navy);white-space:nowrap;background:linear-gradient(to right,var(--navy) 0 76%,var(--sea) 76%);background-clip:text;width:fit-content;-webkit-text-fill-color:transparent}
+.st-key-nav h1:before{content:"";display:inline-block;background:center/contain no-repeat url("/app/static/compass.svg");width:34px;height:34px;vertical-align:-8px;margin-right:8px}
+.st-key-links button{border:none!important;background:transparent!important;min-height:38px;padding:6px 11px;border-radius:10px;color:#414952;box-shadow:none!important}
+.st-key-links button p{font-size:14px;font-weight:500;white-space:nowrap}
+.st-key-links button:hover,.st-key-links button[kind=primary]{background:var(--pale)!important;color:#006c67}
+.st-key-links button[kind=primary] p{font-weight:650}
+.st-key-hero,.st-key-cityVancouver,.st-key-cityMiami,.banner{border-radius:26px;overflow:hidden;background-size:cover;background-position:center;box-shadow:var(--card);color:white}
+.st-key-hero{background-image:linear-gradient(90deg,rgba(3,23,39,.77),rgba(7,35,53,.49) 46%,rgba(10,41,64,.05) 90%),var(--hero),linear-gradient(135deg,#162636,#398688);background-position:center 53%;padding:clamp(36px,5vw,72px);min-height:425px;justify-content:center}
+.hero-title{font-size:clamp(46px,4.7vw,64px);line-height:1.04;letter-spacing:-.053em;font-weight:690;text-wrap:balance}
+.hero-sub{font-size:clamp(16px,1.45vw,19px);line-height:1.45;margin:18px 0 12px;color:white}
+.st-key-hero button{min-height:48px;padding:12px 24px}
+.st-key-hero button p{font-size:15px}
+.st-key-hero button[kind=secondary]{background:#ffffff17;color:#fff;border:1px solid #ffffffa6;backdrop-filter:blur(12px)}
+.st-key-hero button[kind=secondary]:hover{background:#ffffff35}
+.st-key-cityVancouver,.banner.Vancouver{--photo:var(--Vancouver);--fallback:linear-gradient(140deg,#193850,#549690)}
+.st-key-cityMiami,.banner.Miami{--photo:var(--Miami);--fallback:linear-gradient(140deg,#076879,#6ecaca)}
+.st-key-cityVancouver,.st-key-cityMiami,.banner{background-image:linear-gradient(0deg,#05192be6 0%,#05192b5e 55%,#061f3405 90%),var(--photo),var(--fallback);padding:28px 32px;min-height:275px;justify-content:flex-end;border-radius:22px}
+.place{display:flex;gap:6px;align-items:center;font-weight:600;font-size:14px;letter-spacing:.01em}
+.cityname{font-size:32px;line-height:1.15;margin:8px 0;letter-spacing:-.035em;font-weight:650}
+.citymeta{font-size:15px;line-height:1.5}
+.st-key-sampleGrid button{min-height:36px;padding:6px 15px;border:none}
+.st-key-sampleGrid button p{font-size:13px}
+.pageTitle{font-size:clamp(30px,3vw,40px);font-weight:690;letter-spacing:-.047em;line-height:1.15;margin:24px 0 10px}
+.sub{color:var(--muted);font-size:16px;line-height:1.5}
+.small,.stApp .small{color:var(--muted);font-size:14px;line-height:1.5}
+.eyebrow{font-size:12px;font-weight:700;color:#006963;letter-spacing:.11em;text-transform:uppercase}
+.section{margin:20px 0 2px;font-size:25px;font-weight:660;letter-spacing:-.035em;line-height:1.22}
+.three,.stats,.compare,.steps,.workflow{display:grid;gap:16px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.stats{grid-template-columns:repeat(4,minmax(0,1fr))}
+.steps{padding:8px 0 26px;gap:32px}
+.step-icon,.icon{display:inline-flex;align-items:center;justify-content:center;background:var(--pale);color:var(--sea);border-radius:14px;width:44px;height:44px}
+.steps b{display:block;margin:12px 0 6px;font-size:18px;letter-spacing:-.025em}
+.steps span,.stathead,.dayhead{display:flex;align-items:center;gap:8px}
+.panel,.stat,.note,.answer,.usertext,.evidence{background:white;border:1px solid var(--line);border-radius:20px;box-shadow:var(--card);padding:22px}
+.stat{padding:20px;min-height:148px}
+.stathead{font-size:14px;font-weight:600;color:var(--muted)}
+.stathead .tripicon{color:var(--sea)}
+.stat strong{display:block;font-size:clamp(23px,2.45vw,34px);letter-spacing:-.04em;line-height:1.2;margin:14px 0 6px}
+.progress{height:6px;border-radius:9px;background:#edf0f1;margin-top:10px}
+.progress div{background:var(--sea);height:100%;border-radius:9px}
+.note{display:flex;align-items:center;gap:16px;background:#e8f5f3;color:#075e5c;border:0;padding:18px 22px}
+.note.warn{background:#fff3df;color:#79460b}
+.banner{min-height:220px;padding:36px;display:flex;flex-direction:column;justify-content:end;background-position:center 48%}
+.banner .cityname{font-size:42px}
+.weather{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(128px,1fr);overflow:auto;gap:8px;padding-bottom:5px}
+.weather>div{background:white;border:1px solid var(--line);text-align:center;border-radius:17px;padding:15px 10px;line-height:1.55;font-size:14px}
+.weather .tripicon{display:block;margin:12px auto;color:var(--sea)}
+.weather b{display:block}
+.tag{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:32px;font-size:13px;font-weight:650;color:#475463;background:#edf0f3}
+.KEEP{background:#e4f6ed;color:#17694b}.MOVE{background:#fff0d9;color:#8a500a}.REPLACE{background:#e6f0ff;color:#215a9f}
+.dayhead{margin:16px 0 0;font-size:19px;font-weight:650;letter-spacing:-.025em}
+.compare{grid-template-columns:1fr 140px 1fr;align-items:center}
+.compare b{font-size:17px;letter-spacing:-.02em;overflow-wrap:anywhere}
+.entry{display:flex;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.entry:last-child{border:0}.entry .time{font-size:14px;width:100px;color:var(--muted);flex-shrink:0}
+.entry .end{margin-left:auto}
+.stApp [data-testid=stExpander] details,.stApp [data-testid=stVerticalBlockBorderWrapper]{background:white;border:1px solid var(--line);border-radius:18px}
+.stApp [data-testid=stExpander] summary{padding:14px 18px}
+.stApp [data-baseweb=select]>div,.stApp [data-baseweb=input],.stApp [data-baseweb=textarea]{border-radius:12px;border-color:#d9dde3}
+.st-key-footer{padding:22px 0 0;border-top:1px solid #dfe3e8;margin-top:26px}
+.st-key-footer p{color:var(--muted);font-size:14px}
+.st-key-footer button{background:transparent;border:none;padding:6px 10px}
+.st-key-footer button p{font-weight:500}
+.usertext{margin-left:auto;background:#e1f2f0;border:none;max-width:82%;width:fit-content;white-space:pre-wrap;padding:14px 20px;overflow-wrap:anywhere}
+.workflow{grid-template-columns:repeat(6,1fr);gap:6px}
+.workflow div{text-align:center;padding:12px 4px;background:#e8e9ed;font-size:14px;border-radius:10px;color:#535962}
+.workflow .done{background:#dff2ee;color:#00645f;font-weight:650}
+.st-key-scenarios button{border-radius:14px;min-height:62px}
+.st-key-scenarios button[kind=primary]{background:#dff4f1;color:#00645f;border:1px solid var(--sea)}
+.st-key-chatbody{max-width:880px;margin:0 auto}
+.stApp [data-testid=stChatInput]{border:1px solid #cddddc;border-radius:22px;background:white}
+@media(max-width:1050px){
+ .stMainBlockContainer{padding:14px 24px 24px!important}
+ .st-key-links button{padding:6px 8px}
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:780px){
+ .stMainBlockContainer{padding:12px 16px 22px!important}
+ .st-key-nav{flex-wrap:wrap!important;gap:6px!important}
+ .st-key-links{order:3;width:100%!important;overflow-x:auto;flex-wrap:nowrap!important;gap:1px!important;padding:2px}
+ .st-key-links button p{font-size:13px}
+ .st-key-hero{padding:30px 22px;min-height:370px;border-radius:20px;background-position:60% center}
+ .hero-title{font-size:clamp(31px,8.2vw,46px);line-height:1.1;letter-spacing:-.045em}
+ .hero-sub{max-width:290px}
+ .st-key-hero button{min-height:42px;padding:9px 14px}
+ .st-key-hero button p{font-size:13px}
+ .st-key-cityVancouver,.st-key-cityMiami,.banner{padding:22px;min-height:240px}
+ .section{font-size:22px;margin-top:12px}
+ .steps,.three,.compare{grid-template-columns:1fr;gap:14px}
+ .steps{gap:22px}.steps>div{padding-left:60px;position:relative}.steps b{margin:0 0 5px}.step-icon{position:absolute;left:0}
+ .stats{gap:8px}.stat{padding:14px 12px;min-height:138px}.stathead{font-size:13px}.stat .small{font-size:12px}
+ .entry{flex-wrap:wrap;gap:6px}.entry .time{width:100%}
+ .workflow{grid-template-columns:repeat(3,1fr)}.panel{padding:16px}
+}
+.st-key-hero{background-position:center 35%}
+.banner.Vancouver{background-position:center 32%}
+.banner.Miami{background-position:center 31%}
+.st-key-cityMiami,.banner.Miami{background-image:linear-gradient(0deg,#041b31ec 0%,#05213885 62%,#041c2a00 100%),var(--photo),var(--fallback)}
+.st-key-profileBox,.st-key-stopsBox,.st-key-conditionsBox,.stApp [data-testid=stForm]{background:#fff;border:1px solid var(--line)!important;box-shadow:var(--card);padding:24px!important;border-radius:20px!important}
+.st-key-profileBox h3,.st-key-stopsBox h3,.st-key-chatbody h3{font-size:24px;margin-bottom:12px}
+.st-key-conditionsBox .st-key-scenarios{display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px!important}
+.st-key-conditionsBox .st-key-scenarios .stButton button{width:100%;min-width:0}
+.st-key-scenarios .stButton,.st-key-scenarios .stElementContainer{width:100%!important;min-width:0!important}
+.stApp .stFormSubmitButton button{border-radius:50px;padding:8px 18px}
+.stApp .stFormSubmitButton button:hover{color:white;background:#006762}
+.st-key-links{padding-top:2px}
+.st-key-nav [data-testid=stHeading]{margin:0!important;padding:0!important}
+.st-key-conditionsBox [data-testid=stTooltipIcon]{max-width:20px}
+.st-key-conditionsBox [data-testid=stTooltipIcon] svg{width:18px;height:18px}
+.st-key-footer{padding-bottom:10px}
+@media(max-width:1080px){.st-key-conditionsBox .st-key-scenarios{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.st-key-cityMiami{background-position:center 33%}
+.st-key-cityVancouver{background-position:center 62%}
+.st-key-nav h1{margin:0!important;background-image:linear-gradient(to right,var(--navy) 0 83%,var(--sea) 83%)}
+.st-key-scenarios .stButton button{min-width:118px}
+.st-key-scenarios .stButton{flex:1}
+@media(max-width:780px){
+.st-key-nav{position:relative}
+.st-key-new{position:absolute!important;right:0;top:0}
+.st-key-links button{padding:5px 4px;min-width:0}
+.st-key-links button p{font-size:12px;letter-spacing:-.25px}
+.st-key-links{justify-content:space-between;gap:0!important}
+.st-key-profileBox,.st-key-stopsBox,.st-key-conditionsBox,.stApp [data-testid=stForm]{padding:16px!important}
+.st-key-conditionsBox .st-key-scenarios{grid-template-columns:repeat(2,minmax(0,1fr))}
+.st-key-nav{padding-top:2px}
+.st-key-links{padding-top:8px}
+.weather{grid-auto-columns:calc((100% - 8px)/2);scroll-snap-type:x mandatory}
+.weather>div{scroll-snap-align:start}
+.st-key-hero{background-position:60% center}
+.st-key-cityMiami{background-position:center 34%}
+.st-key-scenarios .stButton button{min-width:136px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}

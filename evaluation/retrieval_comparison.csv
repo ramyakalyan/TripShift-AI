@@ -1,0 +1,428 @@
+﻿question_id,question,semantic_status,bm25_status,status,reason,missing,semantic_ms,bm25_ms,hybrid_ms,document_id,chunk_id,attraction,source_url,semantic_rank,semantic_score,bm25_rank,bm25_score,rrf_rank,rrf,final_rank,text
+1,What indoor activities are available for children in Vancouver during heavy rain?,ok,ok,ok,,,161.295,0.481,166.059,TS003,TS003-000,Museum of Vancouver,https://museumofvancouver.ca/museum-hours-and-admission/,4,0.35125046968460083,1,0.8359245876691618,1,0.032018442622950824,1,"# Museum of Vancouver (Vancouver, Canada)
+## Hours & Admission — MOV | Museum of Vancouver
+A combined Vanier Park pass covers this museum, the space centre and the maritime museum. Regular ticket sales end 30 minutes before closing.
+Family friendliness: Family admission offer.
+Adult price (CAD): 24 (18+), GST included, online fee extra
+Child price (CAD): Up to six accompanied children 12 or younger free per adult for friends/family. Additional children and youth 13–18 pay 19.
+Opening hours: Sun–Wed 10:00–17:00, Thu–Sat 10:00–20:00. Closed Dec 25. Shorter hours Dec 24, 26, 31 and Jan 1."
+1,What indoor activities are available for children in Vancouver during heavy rain?,ok,ok,ok,,,161.295,0.481,166.059,TS027,TS027-000,Science World,https://www.destinationvancouver.com/things-to-do/listings/science-world,1,0.47967320680618286,4,0.6177108313329632,2,0.032018442622950824,3,"# Science World (Vancouver, Canada)
+## Science World | Destination Vancouver
+Interactive exhibits span indoor and outdoor spaces. Visitors can watch live science demonstrations.
+Accessibility: Wheelchair access, accessible washroom and parking."
+1,What indoor activities are available for children in Vancouver during heavy rain?,ok,ok,ok,,,161.295,0.481,166.059,TS002,TS002-000,Vancouver Art Gallery,https://www.vanartgallery.bc.ca/visit/,6,0.31585443019866943,2,0.6979554160413934,3,0.03128054740957967,2,"# Vancouver Art Gallery (Vancouver, Canada)
+## Visit the Vancouver Art Gallery
+Gallery tours explore the cultural background of works on display. The first Friday of each month has free admission from 16:00 to 20:00.
+Adult price (CAD): 35 non-BC residents, 29 BC residents
+Child price (CAD): Free through age 18
+Opening hours: Wed–Mon 10:00–17:00, Fri until 20:00. Closed Tue. Holiday exceptions.
+Accessibility: Free admission for an attendant assisting a visitor with a disability."
+1,What indoor activities are available for children in Vancouver during heavy rain?,ok,ok,ok,,,161.295,0.481,166.059,TS015,TS015-000,Bloedel Conservatory,https://vancouver.ca/parks-recreation-culture/bloedel-conservatory-what-to-see.aspx,5,0.33921629190444946,3,0.6358521185967801,4,0.03125763125763126,4,"# Bloedel Conservatory (Vancouver, Canada)
+## Bloedel Conservatory is an exotic blend of colours, sights, and sounds | City of Vancouver
+Tropical and subtropical plants share the conservatory with parrots and koi. A scavenger hunt is available at entry."
+1,What indoor activities are available for children in Vancouver during heavy rain?,ok,ok,ok,,,161.295,0.481,166.059,TS001,TS001-000,Vancouver Aquarium,https://vanaqua.org/visit/tickets/,3,0.35331469774246216,6,0.3243940585028649,5,0.031024531024531024,,"# Vancouver Aquarium (Vancouver, Canada)
+## Get Your Tickets Online | Vancouver Aquarium
+Daily ticket prices vary by visit date. Advance timed tickets help secure entry.
+Adult price (CAD): 41.95–57.95 plus tax (13–64)
+Child price (CAD): Under 3 free. Ages 3–12 price unknown.
+Duration: Typically 90–120 minutes
+Accessibility: Free attendant with a full-price disability admission booked online in advance."
+1,What indoor activities are available for children in Vancouver during heavy rain?,ok,ok,ok,,,161.295,0.481,166.059,TS004,TS004-000,Granville Island Public Market,https://granvilleisland.com/directory/granville-island-public-market,8,0.23576807975769043,5,0.5405933742377118,6,0.030090497737556562,5,"# Granville Island Public Market (Vancouver, Canada)
+## Granville Island Public Market - Granville Island - Vancouver, BC
+Food stalls sell seafood, baked goods, produce and specialty ingredients.
+Opening hours: 09:00–18:00. Closed Dec 25–26, Jan 1 and Mondays in January."
+1,What indoor activities are available for children in Vancouver during heavy rain?,ok,ok,ok,,,161.295,0.481,166.059,TS024,TS024-000,Museum of Anthropology at UBC,https://www.destinationvancouver.com/things-to-do/listings/museum-of-anthropology-at-ubc,7,0.2743462920188904,7,0.3243940585028649,7,0.029850746268656716,,"# Museum of Anthropology at UBC (Vancouver, Canada)
+## Museum of Anthropology at UBC | Destination Vancouver
+See Bill Reid’s carving The Raven and the First Men, European ceramics and outdoor Haida houses.
+Adult price (CAD): 26 (19–64)
+Child price (CAD): 13 (6–18), free through 5
+Opening hours: 10:00–17:00, Thu until 21:00. Closed Mondays Oct 15–May 15.
+Accessibility: Wheelchair access, accessible washroom and parking."
+1,What indoor activities are available for children in Vancouver during heavy rain?,ok,ok,ok,,,161.295,0.481,166.059,TS026,TS026-000,Vancouver Aquarium,https://www.destinationvancouver.com/things-to-do/listings/vancouver-aquarium,2,0.374275803565979,,,8,0.016129032258064516,,"# Vancouver Aquarium (Vancouver, Canada)
+## Vancouver Aquarium | Destination Vancouver
+The aquarium includes an Amazon gallery, Canadian marine life and a 4D theatre.
+Accessibility: Wheelchair access and accessible parking."
+2,Where can children learn about science in Miami?,ok,ok,ok,,,38.049,0.311,40.403,TS029,TS029-000,Phillip and Patricia Frost Museum of Science,https://www.miamiandbeaches.com/l/attractions/phillip-and-patricia-frost-museum-of-science/3004,2,0.5110455751419067,1,3.7928950403857953,1,0.03252247488101534,1,"# Phillip and Patricia Frost Museum of Science (Miami, USA)
+## Phillip and Patricia Frost Museum of Science | Miami & Miami Beach
+The bayfront campus has indoor and outdoor areas and interactive exhibits on the Everglades."
+2,Where can children learn about science in Miami?,ok,ok,ok,,,38.049,0.311,40.403,TS005,TS005-000,Miami Children's Museum,https://www.miamichildrensmuseum.org/plan-your-visit,1,0.5384377837181091,4,0.5396886043251357,2,0.032018442622950824,,"# Miami Children's Museum (Miami, USA)
+## Plan Your Visit to Miami Children's Museum Today!
+Interactive exhibits, performances and programs offer indoor activities. The museum specifically suggests visiting on wet or hot days.
+Family friendliness: Designed for children, especially toddlers through elementary school.
+Duration: Typically 2–4 hours for families
+Opening hours: Daily 10:00–18:00. Closed Thanksgiving and Dec 25. Dec 24 until 16:00, Dec 31 until 14:00, Jan 1 opens noon.
+Accessibility: Wheelchair access, sensory bags and autism support services."
+2,Where can children learn about science in Miami?,ok,ok,ok,,,38.049,0.311,40.403,TS006,TS006-000,Phillip and Patricia Frost Museum of Science,https://www.frostscience.org/plan-your-day/,6,0.4034698009490967,2,2.8874977577678678,3,0.03128054740957967,2,"# Phillip and Patricia Frost Museum of Science (Miami, USA)
+## www.frostscience.org
+Explorer admission covers exhibits and the aquarium. One planetarium show is included if available and booked on site. Prices vary by date.
+Adult price (USD): From 29.95
+Child price (USD): From 24.95 (4–11), free through 3
+Opening hours: Mon–Thu 10:00–17:00, Fri–Sun 10:00–18:00. Check special closures."
+2,Where can children learn about science in Miami?,ok,ok,ok,,,38.049,0.311,40.403,TS032,TS032-000,Miami Children's Museum,https://www.miamichildrensmuseum.org/tickets-admissions,5,0.4052278995513916,3,0.6714872312821706,4,0.03125763125763126,,"# Miami Children's Museum (Miami, USA)
+## Miami Children's Museum Tickets & Admissions Information
+Florida residents need state ID for the resident rate.
+Age restrictions: No unaccompanied adults or children in exhibits.
+Adult price (USD): 26 general, 20 Florida residents with ID
+Child price (USD): Under 12 months free. General rate 26, Florida resident rate 20 with ID."
+2,Where can children learn about science in Miami?,ok,ok,ok,,,38.049,0.311,40.403,TS022,TS022-000,Miami Beach Botanical Garden,https://www.miamiandbeaches.com/l/outdoor-experiences/miami-beach-botanical-garden/2126,4,0.45742666721343994,5,0.40641531223304567,5,0.031009615384615385,,"# Miami Beach Botanical Garden (Miami, USA)
+## Miami Beach Botanical Garden | Miami & Miami Beach
+Walk through a Japanese garden and past a koi pond. Audio tours are available in English, Spanish and Portuguese.
+Adult price (USD): Free
+Child price (USD): Free
+Accessibility: Paved accessible paths."
+2,Where can children learn about science in Miami?,ok,ok,ok,,,38.049,0.311,40.403,TS033,TS033-000,Museum of Miami,https://museumofmiami.org/plan-your-visit/,3,0.47900158166885376,8,0.33803839324536183,6,0.03057889822595705,,"# Museum of Miami (Miami, USA)
+## Plan Your Visit | Museum of Miami
+The museum’s research center requires an appointment. Groups of ten or more use separate rates.
+Adult price (USD): 15 (groups up to 9)
+Child price (USD): 8 (6–12), free under 6 (groups up to 9)
+Opening hours: Wed–Sun 12:00–17:00, last entry 16:30. Closed Mon–Tue and selected holidays."
+2,Where can children learn about science in Miami?,ok,ok,ok,,,38.049,0.311,40.403,TS007,TS007-000,Pérez Art Museum Miami,https://www.pamm.org/en/visit/,7,0.38868826627731323,9,0.30881317192731905,7,0.029418126757516764,,"# Pérez Art Museum Miami (Miami, USA)
+## Visit | Pérez Art Museum Miami
+Museum tours cover artworks, sculpture and architecture. Options include Spanish-language tours. Admission is free Thursdays after 17:00.
+Adult price (USD): 18
+Child price (USD): 14 (7–18), free through 6
+Opening hours: Mon and Fri–Sun 11:00–18:00, Thu 11:00–21:00. Closed Tue–Wed.
+Accessibility: Free entry for visitors identifying as disabled and their caregiver."
+2,Where can children learn about science in Miami?,ok,ok,ok,,,38.049,0.311,40.403,TS008,TS008-000,Zoo Miami,https://www.zoomiami.org/pricing,,,6,0.36908669572484404,8,0.015151515151515152,,"# Zoo Miami (Miami, USA)
+## Tickets | Zoo Miami
+The zoo exhibits animals from hundreds of species. Some animals may be off display for care or habitat work. Check for event-day early closures.
+Adult price (USD): 30 (13+), tax included
+Child price (USD): 26 (3–12), free through 2, tax included"
+2,Where can children learn about science in Miami?,ok,ok,ok,,,38.049,0.311,40.403,TS021,TS021-000,Amelia Earhart Park,https://www.miamidade.gov/global/recreation/park/amelia-earhart-park.page,,,7,0.3608019214100327,9,0.014925373134328358,,"# Amelia Earhart Park (Miami, USA)
+## Amelia Earhart Park
+Woodland cycling trails cover 5.5 miles. The farm village introduces children to local agricultural history. Mountain bike trails only, sunrise to sunset year-round. General hours unknown.
+Family friendliness: Playground designed for ages 2–12.
+Accessibility: Inclusive accessible playground."
+2,Where can children learn about science in Miami?,ok,ok,ok,,,38.049,0.311,40.403,TS020,TS020-000,Greynolds Park,https://www.miamidade.gov/global/recreation/park/greynolds-park.page,8,0.3808565139770508,,,10,0.014705882352941176,,"# Greynolds Park (Miami, USA)
+## Greynolds Park
+Walking trails and picnic areas offer birdwatching near the Oleta River.
+Family friendliness: Two playgrounds.
+Accessibility: Shelter 6 lower deck lacks wheelchair access."
+2,Where can children learn about science in Miami?,ok,ok,ok,,,38.049,0.311,40.403,TS030,TS030-000,Museum of Miami,https://museumofmiami.org/about-us/about-the-museum/,9,0.34368252754211426,,,11,0.014492753623188406,,"# Museum of Miami (Miami, USA)
+## About the Museum | Museum of Miami
+HistoryMiami Museum became Museum of Miami on May 7, 2026. The institution began as a regional historical association in 1940."
+2,Where can children learn about science in Miami?,ok,ok,ok,,,38.049,0.311,40.403,TS018,TS018-000,Crandon Park,https://www.miamidade.gov/global/recreation/park/crandon-park.page,10,0.33880364894866943,,,12,0.014285714285714285,,"# Crandon Park (Miami, USA)
+## Crandon Park
+The two-mile beach has a promenade and picnic areas with grills.
+Family friendliness: Family Amusement Center near the beach.
+Accessibility: Beach wheelchairs available."
+3,Tell me about Vancouver Aquarium.,ok,ok,ok,,,37.232,0.239,38.582,TS026,TS026-000,Vancouver Aquarium,https://www.destinationvancouver.com/things-to-do/listings/vancouver-aquarium,1,0.7144131660461426,1,7.200835042088854,1,0.03278688524590164,1,"# Vancouver Aquarium (Vancouver, Canada)
+## Vancouver Aquarium | Destination Vancouver
+The aquarium includes an Amazon gallery, Canadian marine life and a 4D theatre.
+Accessibility: Wheelchair access and accessible parking."
+3,Tell me about Vancouver Aquarium.,ok,ok,ok,,,37.232,0.239,38.582,TS001,TS001-000,Vancouver Aquarium,https://vanaqua.org/visit/tickets/,2,0.6185807585716248,2,5.092678639618969,2,0.03225806451612903,2,"# Vancouver Aquarium (Vancouver, Canada)
+## Get Your Tickets Online | Vancouver Aquarium
+Daily ticket prices vary by visit date. Advance timed tickets help secure entry.
+Adult price (CAD): 41.95–57.95 plus tax (13–64)
+Child price (CAD): Under 3 free. Ages 3–12 price unknown.
+Duration: Typically 90–120 minutes
+Accessibility: Free attendant with a full-price disability admission booked online in advance."
+3,Tell me about Vancouver Aquarium.,ok,ok,ok,,,37.232,0.239,38.582,TS015,TS015-000,Bloedel Conservatory,https://vancouver.ca/parks-recreation-culture/bloedel-conservatory-what-to-see.aspx,3,0.505026638507843,,,3,0.015873015873015872,,"# Bloedel Conservatory (Vancouver, Canada)
+## Bloedel Conservatory is an exotic blend of colours, sights, and sounds | City of Vancouver
+Tropical and subtropical plants share the conservatory with parrots and koi. A scavenger hunt is available at entry."
+3,Tell me about Vancouver Aquarium.,ok,ok,ok,,,37.232,0.239,38.582,TS003,TS003-000,Museum of Vancouver,https://museumofvancouver.ca/museum-hours-and-admission/,4,0.4494166970252991,,,4,0.015625,,"# Museum of Vancouver (Vancouver, Canada)
+## Hours & Admission — MOV | Museum of Vancouver
+A combined Vanier Park pass covers this museum, the space centre and the maritime museum. Regular ticket sales end 30 minutes before closing.
+Family friendliness: Family admission offer.
+Adult price (CAD): 24 (18+), GST included, online fee extra
+Child price (CAD): Up to six accompanied children 12 or younger free per adult for friends/family. Additional children and youth 13–18 pay 19.
+Opening hours: Sun–Wed 10:00–17:00, Thu–Sat 10:00–20:00. Closed Dec 25. Shorter hours Dec 24, 26, 31 and Jan 1."
+3,Tell me about Vancouver Aquarium.,ok,ok,ok,,,37.232,0.239,38.582,TS011,TS011-000,VanDusen Botanical Garden,https://vancouver.ca/parks-recreation-culture/vandusen-botanical-garden.aspx,5,0.4489278197288513,,,5,0.015384615384615385,,"# VanDusen Botanical Garden (Vancouver, Canada)
+## VanDusen Botanical Garden | City of Vancouver
+Explore a hedge maze and look for wildlife in a 55-acre garden with plants from around the world."
+3,Tell me about Vancouver Aquarium.,ok,ok,ok,,,37.232,0.239,38.582,TS027,TS027-000,Science World,https://www.destinationvancouver.com/things-to-do/listings/science-world,6,0.44654417037963867,,,6,0.015151515151515152,,"# Science World (Vancouver, Canada)
+## Science World | Destination Vancouver
+Interactive exhibits span indoor and outdoor spaces. Visitors can watch live science demonstrations.
+Accessibility: Wheelchair access, accessible washroom and parking."
+3,Tell me about Vancouver Aquarium.,ok,ok,ok,,,37.232,0.239,38.582,TS016,TS016-000,Stanley Park,https://vancouver.ca/Parks-Recreation-Culture/Stanley-Park.aspx,7,0.4464218020439148,,,7,0.014925373134328358,,"# Stanley Park (Vancouver, Canada)
+## Stanley Park | City of Vancouver
+Explore the waterfront Seawall, beaches, gardens and First Nations totem poles in downtown Vancouver."
+3,Tell me about Vancouver Aquarium.,ok,ok,ok,,,37.232,0.239,38.582,TS024,TS024-000,Museum of Anthropology at UBC,https://www.destinationvancouver.com/things-to-do/listings/museum-of-anthropology-at-ubc,8,0.39886462688446045,,,8,0.014705882352941176,,"# Museum of Anthropology at UBC (Vancouver, Canada)
+## Museum of Anthropology at UBC | Destination Vancouver
+See Bill Reid’s carving The Raven and the First Men, European ceramics and outdoor Haida houses.
+Adult price (CAD): 26 (19–64)
+Child price (CAD): 13 (6–18), free through 5
+Opening hours: 10:00–17:00, Thu until 21:00. Closed Mondays Oct 15–May 15.
+Accessibility: Wheelchair access, accessible washroom and parking."
+3,Tell me about Vancouver Aquarium.,ok,ok,ok,,,37.232,0.239,38.582,TS012,TS012-000,Queen Elizabeth Park,https://vancouver.ca/parks-recreation-culture/queen-elizabeth-park.aspx,9,0.3742258548736572,,,9,0.014492753623188406,,"# Queen Elizabeth Park (Vancouver, Canada)
+## Queen Elizabeth Park | City of Vancouver
+The park combines a former quarry garden, an arboretum and sculpture with tennis and lawn bowling."
+3,Tell me about Vancouver Aquarium.,ok,ok,ok,,,37.232,0.239,38.582,TS002,TS002-000,Vancouver Art Gallery,https://www.vanartgallery.bc.ca/visit/,10,0.37071311473846436,,,10,0.014285714285714285,,"# Vancouver Art Gallery (Vancouver, Canada)
+## Visit the Vancouver Art Gallery
+Gallery tours explore the cultural background of works on display. The first Friday of each month has free admission from 16:00 to 20:00.
+Adult price (CAD): 35 non-BC residents, 29 BC residents
+Child price (CAD): Free through age 18
+Opening hours: Wed–Mon 10:00–17:00, Fri until 20:00. Closed Tue. Holiday exceptions.
+Accessibility: Free admission for an attendant assisting a visitor with a disability."
+4,What activities are available for families visiting Vancouver in winter?,ok,ok,ok,,,34.502,0.184,36.936,TS003,TS003-000,Museum of Vancouver,https://museumofvancouver.ca/museum-hours-and-admission/,2,0.43822890520095825,1,1.6851329447582664,1,0.03252247488101534,1,"# Museum of Vancouver (Vancouver, Canada)
+## Hours & Admission — MOV | Museum of Vancouver
+A combined Vanier Park pass covers this museum, the space centre and the maritime museum. Regular ticket sales end 30 minutes before closing.
+Family friendliness: Family admission offer.
+Adult price (CAD): 24 (18+), GST included, online fee extra
+Child price (CAD): Up to six accompanied children 12 or younger free per adult for friends/family. Additional children and youth 13–18 pay 19.
+Opening hours: Sun–Wed 10:00–17:00, Thu–Sat 10:00–20:00. Closed Dec 25. Shorter hours Dec 24, 26, 31 and Jan 1."
+4,What activities are available for families visiting Vancouver in winter?,ok,ok,ok,,,34.502,0.184,36.936,TS014,TS014-000,Kitsilano Beach,https://vancouver.ca/parks-recreation-culture/kitsilano-beach.aspx,5,0.38653337955474854,2,1.4683322150232847,2,0.0315136476426799,2,"# Kitsilano Beach (Vancouver, Canada)
+## Kitsilano Beach | City of Vancouver
+This beach connects to the Seawall and offers tennis and basketball courts.
+Family friendliness: Playground available.
+Accessibility: Water wheelchair from Victoria Day to Labour Day. Two attendants required."
+4,What activities are available for families visiting Vancouver in winter?,ok,ok,ok,,,34.502,0.184,36.936,TS016,TS016-000,Stanley Park,https://vancouver.ca/Parks-Recreation-Culture/Stanley-Park.aspx,1,0.4464036226272583,,,3,0.01639344262295082,,"# Stanley Park (Vancouver, Canada)
+## Stanley Park | City of Vancouver
+Explore the waterfront Seawall, beaches, gardens and First Nations totem poles in downtown Vancouver."
+4,What activities are available for families visiting Vancouver in winter?,ok,ok,ok,,,34.502,0.184,36.936,TS027,TS027-000,Science World,https://www.destinationvancouver.com/things-to-do/listings/science-world,3,0.4081951975822449,,,4,0.015873015873015872,4,"# Science World (Vancouver, Canada)
+## Science World | Destination Vancouver
+Interactive exhibits span indoor and outdoor spaces. Visitors can watch live science demonstrations.
+Accessibility: Wheelchair access, accessible washroom and parking."
+4,What activities are available for families visiting Vancouver in winter?,ok,ok,ok,,,34.502,0.184,36.936,TS013,TS013-000,English Bay Beach,https://vancouver.ca/parks-recreation-culture/english-bay-beach.aspx,4,0.38676732778549194,,,5,0.015625,,"# English Bay Beach (Vancouver, Canada)
+## English Bay Beach | City of Vancouver
+First Beach borders the Stanley Park Seawall, a route for running and cycling.
+Accessibility: Accessible beach mat. Two water wheelchairs available Victoria Day to Labour Day with two attendants per chair."
+4,What activities are available for families visiting Vancouver in winter?,ok,ok,ok,,,34.502,0.184,36.936,TS002,TS002-000,Vancouver Art Gallery,https://www.vanartgallery.bc.ca/visit/,6,0.3861679434776306,,,6,0.015151515151515152,3,"# Vancouver Art Gallery (Vancouver, Canada)
+## Visit the Vancouver Art Gallery
+Gallery tours explore the cultural background of works on display. The first Friday of each month has free admission from 16:00 to 20:00.
+Adult price (CAD): 35 non-BC residents, 29 BC residents
+Child price (CAD): Free through age 18
+Opening hours: Wed–Mon 10:00–17:00, Fri until 20:00. Closed Tue. Holiday exceptions.
+Accessibility: Free admission for an attendant assisting a visitor with a disability."
+4,What activities are available for families visiting Vancouver in winter?,ok,ok,ok,,,34.502,0.184,36.936,TS024,TS024-000,Museum of Anthropology at UBC,https://www.destinationvancouver.com/things-to-do/listings/museum-of-anthropology-at-ubc,7,0.3508840799331665,,,7,0.014925373134328358,5,"# Museum of Anthropology at UBC (Vancouver, Canada)
+## Museum of Anthropology at UBC | Destination Vancouver
+See Bill Reid’s carving The Raven and the First Men, European ceramics and outdoor Haida houses.
+Adult price (CAD): 26 (19–64)
+Child price (CAD): 13 (6–18), free through 5
+Opening hours: 10:00–17:00, Thu until 21:00. Closed Mondays Oct 15–May 15.
+Accessibility: Wheelchair access, accessible washroom and parking."
+4,What activities are available for families visiting Vancouver in winter?,ok,ok,ok,,,34.502,0.184,36.936,TS026,TS026-000,Vancouver Aquarium,https://www.destinationvancouver.com/things-to-do/listings/vancouver-aquarium,8,0.34838998317718506,,,8,0.014705882352941176,,"# Vancouver Aquarium (Vancouver, Canada)
+## Vancouver Aquarium | Destination Vancouver
+The aquarium includes an Amazon gallery, Canadian marine life and a 4D theatre.
+Accessibility: Wheelchair access and accessible parking."
+4,What activities are available for families visiting Vancouver in winter?,ok,ok,ok,,,34.502,0.184,36.936,TS012,TS012-000,Queen Elizabeth Park,https://vancouver.ca/parks-recreation-culture/queen-elizabeth-park.aspx,9,0.3334196209907532,,,9,0.014492753623188406,,"# Queen Elizabeth Park (Vancouver, Canada)
+## Queen Elizabeth Park | City of Vancouver
+The park combines a former quarry garden, an arboretum and sculpture with tennis and lawn bowling."
+4,What activities are available for families visiting Vancouver in winter?,ok,ok,ok,,,34.502,0.184,36.936,TS001,TS001-000,Vancouver Aquarium,https://vanaqua.org/visit/tickets/,10,0.32101762294769287,,,10,0.014285714285714285,,"# Vancouver Aquarium (Vancouver, Canada)
+## Get Your Tickets Online | Vancouver Aquarium
+Daily ticket prices vary by visit date. Advance timed tickets help secure entry.
+Adult price (CAD): 41.95–57.95 plus tax (13–64)
+Child price (CAD): Under 3 free. Ages 3–12 price unknown.
+Duration: Typically 90–120 minutes
+Accessibility: Free attendant with a full-price disability admission booked online in advance."
+5,What can I do indoors in Miami during a storm?,ok,ok,ok,,,40.835,0.268,43.765,TS005,TS005-000,Miami Children's Museum,https://www.miamichildrensmuseum.org/plan-your-visit,1,0.45793473720550537,3,0.5935781943309215,1,0.032266458495966696,1,"# Miami Children's Museum (Miami, USA)
+## Plan Your Visit to Miami Children's Museum Today!
+Interactive exhibits, performances and programs offer indoor activities. The museum specifically suggests visiting on wet or hot days.
+Family friendliness: Designed for children, especially toddlers through elementary school.
+Duration: Typically 2–4 hours for families
+Opening hours: Daily 10:00–18:00. Closed Thanksgiving and Dec 25. Dec 24 until 16:00, Dec 31 until 14:00, Jan 1 opens noon.
+Accessibility: Wheelchair access, sensory bags and autism support services."
+5,What can I do indoors in Miami during a storm?,ok,ok,ok,,,40.835,0.268,43.765,TS029,TS029-000,Phillip and Patricia Frost Museum of Science,https://www.miamiandbeaches.com/l/attractions/phillip-and-patricia-frost-museum-of-science/3004,3,0.37200820446014404,2,0.6358521185967801,2,0.03200204813108039,4,"# Phillip and Patricia Frost Museum of Science (Miami, USA)
+## Phillip and Patricia Frost Museum of Science | Miami & Miami Beach
+The bayfront campus has indoor and outdoor areas and interactive exhibits on the Everglades."
+5,What can I do indoors in Miami during a storm?,ok,ok,ok,,,40.835,0.268,43.765,TS030,TS030-000,Museum of Miami,https://museumofmiami.org/about-us/about-the-museum/,7,0.279219388961792,1,0.6755308779475931,3,0.03131881575727918,2,"# Museum of Miami (Miami, USA)
+## About the Museum | Museum of Miami
+HistoryMiami Museum became Museum of Miami on May 7, 2026. The institution began as a regional historical association in 1940."
+5,What can I do indoors in Miami during a storm?,ok,ok,ok,,,40.835,0.268,43.765,TS033,TS033-000,Museum of Miami,https://museumofmiami.org/plan-your-visit/,5,0.3598426580429077,5,0.45532628050936613,4,0.03076923076923077,5,"# Museum of Miami (Miami, USA)
+## Plan Your Visit | Museum of Miami
+The museum’s research center requires an appointment. Groups of ten or more use separate rates.
+Adult price (USD): 15 (groups up to 9)
+Child price (USD): 8 (6–12), free under 6 (groups up to 9)
+Opening hours: Wed–Sun 12:00–17:00, last entry 16:30. Closed Mon–Tue and selected holidays."
+5,What can I do indoors in Miami during a storm?,ok,ok,ok,,,40.835,0.268,43.765,TS032,TS032-000,Miami Children's Museum,https://www.miamichildrensmuseum.org/tickets-admissions,8,0.24475181102752686,4,0.4651077258479132,5,0.030330882352941176,,"# Miami Children's Museum (Miami, USA)
+## Miami Children's Museum Tickets & Admissions Information
+Florida residents need state ID for the resident rate.
+Age restrictions: No unaccompanied adults or children in exhibits.
+Adult price (USD): 26 general, 20 Florida residents with ID
+Child price (USD): Under 12 months free. General rate 26, Florida resident rate 20 with ID."
+5,What can I do indoors in Miami during a storm?,ok,ok,ok,,,40.835,0.268,43.765,TS007,TS007-000,Pérez Art Museum Miami,https://www.pamm.org/en/visit/,6,0.28840404748916626,6,0.4159608960272884,6,0.030303030303030304,3,"# Pérez Art Museum Miami (Miami, USA)
+## Visit | Pérez Art Museum Miami
+Museum tours cover artworks, sculpture and architecture. Options include Spanish-language tours. Admission is free Thursdays after 17:00.
+Adult price (USD): 18
+Child price (USD): 14 (7–18), free through 6
+Opening hours: Mon and Fri–Sun 11:00–18:00, Thu 11:00–21:00. Closed Tue–Wed.
+Accessibility: Free entry for visitors identifying as disabled and their caregiver."
+5,What can I do indoors in Miami during a storm?,ok,ok,ok,,,40.835,0.268,43.765,TS031,TS031-000,Vizcaya Museum and Gardens,https://vizcaya.org/vizcaya-visitor/,2,0.3956185579299927,,,7,0.016129032258064516,,"# Vizcaya Museum and Gardens (Miami, USA)
+## Vizcaya Visitor - Vizcaya
+The house displays period furnishings. The waterfront gardens include fountains and sculpture.
+Opening hours: Wed–Mon 09:30–16:30. Closed Tue."
+5,What can I do indoors in Miami during a storm?,ok,ok,ok,,,40.835,0.268,43.765,TS010,TS010-000,Vizcaya Museum and Gardens,https://vizcaya.org/visit-2/planning-your-visit/,4,0.3626871109008789,,,8,0.015625,,"# Vizcaya Museum and Gardens (Miami, USA)
+## Plan Your Visit to Vizcaya | Tickets, Hours & Parking Info
+James Deering’s former winter estate features a historic house and gardens. Private tours lasting 45 minutes are available during visiting hours."
+5,What can I do indoors in Miami during a storm?,ok,ok,ok,,,40.835,0.268,43.765,TS006,TS006-000,Phillip and Patricia Frost Museum of Science,https://www.frostscience.org/plan-your-day/,9,0.2306557297706604,,,9,0.014492753623188406,,"# Phillip and Patricia Frost Museum of Science (Miami, USA)
+## www.frostscience.org
+Explorer admission covers exhibits and the aquarium. One planetarium show is included if available and booked on site. Prices vary by date.
+Adult price (USD): From 29.95
+Child price (USD): From 24.95 (4–11), free through 3
+Opening hours: Mon–Thu 10:00–17:00, Fri–Sun 10:00–18:00. Check special closures."
+6,Where can children see marine animals?,ok,ok,ok,,,34.095,0.325,36.24,TS026,TS026-000,Vancouver Aquarium,https://www.destinationvancouver.com/things-to-do/listings/vancouver-aquarium,2,0.3262338638305664,2,3.7522559559060524,1,0.03225806451612903,1,"# Vancouver Aquarium (Vancouver, Canada)
+## Vancouver Aquarium | Destination Vancouver
+The aquarium includes an Amazon gallery, Canadian marine life and a 4D theatre.
+Accessibility: Wheelchair access and accessible parking."
+6,Where can children see marine animals?,ok,ok,ok,,,34.095,0.325,36.24,TS008,TS008-000,Zoo Miami,https://www.zoomiami.org/pricing,4,0.3119903802871704,1,4.443679902221658,2,0.032018442622950824,,"# Zoo Miami (Miami, USA)
+## Tickets | Zoo Miami
+The zoo exhibits animals from hundreds of species. Some animals may be off display for care or habitat work. Check for event-day early closures.
+Adult price (USD): 30 (13+), tax included
+Child price (USD): 26 (3–12), free through 2, tax included"
+6,Where can children see marine animals?,ok,ok,ok,,,34.095,0.325,36.24,TS005,TS005-000,Miami Children's Museum,https://www.miamichildrensmuseum.org/plan-your-visit,6,0.2950608730316162,4,0.5396886043251357,3,0.030776515151515152,,"# Miami Children's Museum (Miami, USA)
+## Plan Your Visit to Miami Children's Museum Today!
+Interactive exhibits, performances and programs offer indoor activities. The museum specifically suggests visiting on wet or hot days.
+Family friendliness: Designed for children, especially toddlers through elementary school.
+Duration: Typically 2–4 hours for families
+Opening hours: Daily 10:00–18:00. Closed Thanksgiving and Dec 25. Dec 24 until 16:00, Dec 31 until 14:00, Jan 1 opens noon.
+Accessibility: Wheelchair access, sensory bags and autism support services."
+6,Where can children see marine animals?,ok,ok,ok,,,34.095,0.325,36.24,TS032,TS032-000,Miami Children's Museum,https://www.miamichildrensmuseum.org/tickets-admissions,8,0.2557324171066284,3,0.6714872312821706,4,0.03057889822595705,,"# Miami Children's Museum (Miami, USA)
+## Miami Children's Museum Tickets & Admissions Information
+Florida residents need state ID for the resident rate.
+Age restrictions: No unaccompanied adults or children in exhibits.
+Adult price (USD): 26 general, 20 Florida residents with ID
+Child price (USD): Under 12 months free. General rate 26, Florida resident rate 20 with ID."
+6,Where can children see marine animals?,ok,ok,ok,,,34.095,0.325,36.24,TS001,TS001-000,Vancouver Aquarium,https://vanaqua.org/visit/tickets/,7,0.2855886220932007,9,0.3243940585028649,5,0.029418126757516764,,"# Vancouver Aquarium (Vancouver, Canada)
+## Get Your Tickets Online | Vancouver Aquarium
+Daily ticket prices vary by visit date. Advance timed tickets help secure entry.
+Adult price (CAD): 41.95–57.95 plus tax (13–64)
+Child price (CAD): Under 3 free. Ages 3–12 price unknown.
+Duration: Typically 90–120 minutes
+Accessibility: Free attendant with a full-price disability admission booked online in advance."
+6,Where can children see marine animals?,ok,ok,ok,,,34.095,0.325,36.24,TS006,TS006-000,Phillip and Patricia Frost Museum of Science,https://www.frostscience.org/plan-your-day/,9,0.24880534410476685,10,0.3243940585028649,6,0.02877846790890269,,"# Phillip and Patricia Frost Museum of Science (Miami, USA)
+## www.frostscience.org
+Explorer admission covers exhibits and the aquarium. One planetarium show is included if available and booked on site. Prices vary by date.
+Adult price (USD): From 29.95
+Child price (USD): From 24.95 (4–11), free through 3
+Opening hours: Mon–Thu 10:00–17:00, Fri–Sun 10:00–18:00. Check special closures."
+6,Where can children see marine animals?,ok,ok,ok,,,34.095,0.325,36.24,TS019,TS019-000,Matheson Hammock Park,https://www.miamidade.gov/global/recreation/park/matheson-hammock-park.page,1,0.36313682794570923,,,7,0.01639344262295082,,"# Matheson Hammock Park (Miami, USA)
+## Matheson Hammock Park
+A marina and sandy beach adjoin an atoll pool. Wildlife and water quality can affect lagoon access. Pets are prohibited. Lagoon normally open daily. Times unknown."
+6,Where can children see marine animals?,ok,ok,ok,,,34.095,0.325,36.24,TS017,TS017-000,Haulover Park,https://www.miamidade.gov/global/recreation/park/haulover-park.page,3,0.3130844235420227,,,8,0.015873015873015872,,"# Haulover Park (Miami, USA)
+## Haulover Park
+The oceanfront park has a dog park and a designated dog beach between lifeguard towers 2 and 3. Dog park and designated dog beach only, daily sunrise to sunset. General park hours unknown."
+6,Where can children see marine animals?,ok,ok,ok,,,34.095,0.325,36.24,TS003,TS003-000,Museum of Vancouver,https://museumofvancouver.ca/museum-hours-and-admission/,,,5,0.49789547544089696,9,0.015384615384615385,,"# Museum of Vancouver (Vancouver, Canada)
+## Hours & Admission — MOV | Museum of Vancouver
+A combined Vanier Park pass covers this museum, the space centre and the maritime museum. Regular ticket sales end 30 minutes before closing.
+Family friendliness: Family admission offer.
+Adult price (CAD): 24 (18+), GST included, online fee extra
+Child price (CAD): Up to six accompanied children 12 or younger free per adult for friends/family. Additional children and youth 13–18 pay 19.
+Opening hours: Sun–Wed 10:00–17:00, Thu–Sat 10:00–20:00. Closed Dec 25. Shorter hours Dec 24, 26, 31 and Jan 1."
+6,Where can children see marine animals?,ok,ok,ok,,,34.095,0.325,36.24,TS020,TS020-000,Greynolds Park,https://www.miamidade.gov/global/recreation/park/greynolds-park.page,5,0.303200364112854,,,10,0.015384615384615385,,"# Greynolds Park (Miami, USA)
+## Greynolds Park
+Walking trails and picnic areas offer birdwatching near the Oleta River.
+Family friendliness: Two playgrounds.
+Accessibility: Shelter 6 lower deck lacks wheelchair access."
+6,Where can children see marine animals?,ok,ok,ok,,,34.095,0.325,36.24,TS022,TS022-000,Miami Beach Botanical Garden,https://www.miamiandbeaches.com/l/outdoor-experiences/miami-beach-botanical-garden/2126,,,6,0.40641531223304567,11,0.015151515151515152,,"# Miami Beach Botanical Garden (Miami, USA)
+## Miami Beach Botanical Garden | Miami & Miami Beach
+Walk through a Japanese garden and past a koi pond. Audio tours are available in English, Spanish and Portuguese.
+Adult price (USD): Free
+Child price (USD): Free
+Accessibility: Paved accessible paths."
+6,Where can children see marine animals?,ok,ok,ok,,,34.095,0.325,36.24,TS021,TS021-000,Amelia Earhart Park,https://www.miamidade.gov/global/recreation/park/amelia-earhart-park.page,,,7,0.3608019214100327,12,0.014925373134328358,,"# Amelia Earhart Park (Miami, USA)
+## Amelia Earhart Park
+Woodland cycling trails cover 5.5 miles. The farm village introduces children to local agricultural history. Mountain bike trails only, sunrise to sunset year-round. General hours unknown.
+Family friendliness: Playground designed for ages 2–12.
+Accessibility: Inclusive accessible playground."
+6,Where can children see marine animals?,ok,ok,ok,,,34.095,0.325,36.24,TS033,TS033-000,Museum of Miami,https://museumofmiami.org/plan-your-visit/,,,8,0.33803839324536183,13,0.014705882352941176,,"# Museum of Miami (Miami, USA)
+## Plan Your Visit | Museum of Miami
+The museum’s research center requires an appointment. Groups of ten or more use separate rates.
+Adult price (USD): 15 (groups up to 9)
+Child price (USD): 8 (6–12), free under 6 (groups up to 9)
+Opening hours: Wed–Sun 12:00–17:00, last entry 16:30. Closed Mon–Tue and selected holidays."
+6,Where can children see marine animals?,ok,ok,ok,,,34.095,0.325,36.24,TS029,TS029-000,Phillip and Patricia Frost Museum of Science,https://www.miamiandbeaches.com/l/attractions/phillip-and-patricia-frost-museum-of-science/3004,10,0.23311591148376465,,,14,0.014285714285714285,,"# Phillip and Patricia Frost Museum of Science (Miami, USA)
+## Phillip and Patricia Frost Museum of Science | Miami & Miami Beach
+The bayfront campus has indoor and outdoor areas and interactive exhibits on the Everglades."
+7,What are the admission prices for Science World?,pricing_unverified,pricing_unverified,insufficient_evidence,pricing_unverified,No matching verified admission in the requested currency and price scope.,34.677,0.449,36.124,TS027,TS027-000,Science World,https://www.destinationvancouver.com/things-to-do/listings/science-world,3,0.2973594665527344,1,11.376005593583717,1,0.032266458495966696,,"# Science World (Vancouver, Canada)
+## Science World | Destination Vancouver
+Interactive exhibits span indoor and outdoor spaces. Visitors can watch live science demonstrations.
+Accessibility: Wheelchair access, accessible washroom and parking."
+7,What are the admission prices for Science World?,pricing_unverified,pricing_unverified,insufficient_evidence,pricing_unverified,No matching verified admission in the requested currency and price scope.,34.677,0.449,36.124,TS001,TS001-000,Vancouver Aquarium,https://vanaqua.org/visit/tickets/,1,0.3354097008705139,4,2.460346187777712,2,0.032018442622950824,,"# Vancouver Aquarium (Vancouver, Canada)
+## Get Your Tickets Online | Vancouver Aquarium
+Daily ticket prices vary by visit date. Advance timed tickets help secure entry.
+Adult price (CAD): 41.95–57.95 plus tax (13–64)
+Child price (CAD): Under 3 free. Ages 3–12 price unknown.
+Duration: Typically 90–120 minutes
+Accessibility: Free attendant with a full-price disability admission booked online in advance."
+7,What are the admission prices for Science World?,pricing_unverified,pricing_unverified,insufficient_evidence,pricing_unverified,No matching verified admission in the requested currency and price scope.,34.677,0.449,36.124,TS002,TS002-000,Vancouver Art Gallery,https://www.vanartgallery.bc.ca/visit/,2,0.3295741677284241,3,2.564149880629679,3,0.03200204813108039,,"# Vancouver Art Gallery (Vancouver, Canada)
+## Visit the Vancouver Art Gallery
+Gallery tours explore the cultural background of works on display. The first Friday of each month has free admission from 16:00 to 20:00.
+Adult price (CAD): 35 non-BC residents, 29 BC residents
+Child price (CAD): Free through age 18
+Opening hours: Wed–Mon 10:00–17:00, Fri until 20:00. Closed Tue. Holiday exceptions.
+Accessibility: Free admission for an attendant assisting a visitor with a disability."
+7,What are the admission prices for Science World?,pricing_unverified,pricing_unverified,insufficient_evidence,pricing_unverified,No matching verified admission in the requested currency and price scope.,34.677,0.449,36.124,TS011,TS011-000,VanDusen Botanical Garden,https://vancouver.ca/parks-recreation-culture/vandusen-botanical-garden.aspx,7,0.14561963081359863,2,3.0190059779551723,4,0.031054405392392875,,"# VanDusen Botanical Garden (Vancouver, Canada)
+## VanDusen Botanical Garden | City of Vancouver
+Explore a hedge maze and look for wildlife in a 55-acre garden with plants from around the world."
+7,What are the admission prices for Science World?,pricing_unverified,pricing_unverified,insufficient_evidence,pricing_unverified,No matching verified admission in the requested currency and price scope.,34.677,0.449,36.124,TS024,TS024-000,Museum of Anthropology at UBC,https://www.destinationvancouver.com/things-to-do/listings/museum-of-anthropology-at-ubc,4,0.2552846074104309,6,0.8318736857684998,5,0.030776515151515152,,"# Museum of Anthropology at UBC (Vancouver, Canada)
+## Museum of Anthropology at UBC | Destination Vancouver
+See Bill Reid’s carving The Raven and the First Men, European ceramics and outdoor Haida houses.
+Adult price (CAD): 26 (19–64)
+Child price (CAD): 13 (6–18), free through 5
+Opening hours: 10:00–17:00, Thu until 21:00. Closed Mondays Oct 15–May 15.
+Accessibility: Wheelchair access, accessible washroom and parking."
+7,What are the admission prices for Science World?,pricing_unverified,pricing_unverified,insufficient_evidence,pricing_unverified,No matching verified admission in the requested currency and price scope.,34.677,0.449,36.124,TS003,TS003-000,Museum of Vancouver,https://museumofvancouver.ca/museum-hours-and-admission/,5,0.24417412281036377,5,2.2454239787490478,6,0.03076923076923077,,"# Museum of Vancouver (Vancouver, Canada)
+## Hours & Admission — MOV | Museum of Vancouver
+A combined Vanier Park pass covers this museum, the space centre and the maritime museum. Regular ticket sales end 30 minutes before closing.
+Family friendliness: Family admission offer.
+Adult price (CAD): 24 (18+), GST included, online fee extra
+Child price (CAD): Up to six accompanied children 12 or younger free per adult for friends/family. Additional children and youth 13–18 pay 19.
+Opening hours: Sun–Wed 10:00–17:00, Thu–Sat 10:00–20:00. Closed Dec 25. Shorter hours Dec 24, 26, 31 and Jan 1."
+7,What are the admission prices for Science World?,pricing_unverified,pricing_unverified,insufficient_evidence,pricing_unverified,No matching verified admission in the requested currency and price scope.,34.677,0.449,36.124,TS015,TS015-000,Bloedel Conservatory,https://vancouver.ca/parks-recreation-culture/bloedel-conservatory-what-to-see.aspx,6,0.17538434267044067,,,7,0.015151515151515152,,"# Bloedel Conservatory (Vancouver, Canada)
+## Bloedel Conservatory is an exotic blend of colours, sights, and sounds | City of Vancouver
+Tropical and subtropical plants share the conservatory with parrots and koi. A scavenger hunt is available at entry."
+7,What are the admission prices for Science World?,pricing_unverified,pricing_unverified,insufficient_evidence,pricing_unverified,No matching verified admission in the requested currency and price scope.,34.677,0.449,36.124,TS026,TS026-000,Vancouver Aquarium,https://www.destinationvancouver.com/things-to-do/listings/vancouver-aquarium,8,0.10622894763946533,,,8,0.014705882352941176,,"# Vancouver Aquarium (Vancouver, Canada)
+## Vancouver Aquarium | Destination Vancouver
+The aquarium includes an Amazon gallery, Canadian marine life and a 4D theatre.
+Accessibility: Wheelchair access and accessible parking."
+7,What are the admission prices for Science World?,pricing_unverified,pricing_unverified,insufficient_evidence,pricing_unverified,No matching verified admission in the requested currency and price scope.,34.677,0.449,36.124,TS013,TS013-000,English Bay Beach,https://vancouver.ca/parks-recreation-culture/english-bay-beach.aspx,9,0.05799984931945801,,,9,0.014492753623188406,,"# English Bay Beach (Vancouver, Canada)
+## English Bay Beach | City of Vancouver
+First Beach borders the Stanley Park Seawall, a route for running and cycling.
+Accessibility: Accessible beach mat. Two water wheelchairs available Victoria Day to Labour Day with two attendants per chair."
+7,What are the admission prices for Science World?,pricing_unverified,pricing_unverified,insufficient_evidence,pricing_unverified,No matching verified admission in the requested currency and price scope.,34.677,0.449,36.124,TS004,TS004-000,Granville Island Public Market,https://granvilleisland.com/directory/granville-island-public-market,10,0.0577387809753418,,,10,0.014285714285714285,,"# Granville Island Public Market (Vancouver, Canada)
+## Granville Island Public Market - Granville Island - Vancouver, BC
+Food stalls sell seafood, baked goods, produce and specialty ingredients.
+Opening hours: 09:00–18:00. Closed Dec 25–26, Jan 1 and Mondays in January."
+8,What activities are suitable for six-year-olds in Vancouver?,ok,ok,ok,,,37.692,0.301,40.831,TS003,TS003-000,Museum of Vancouver,https://museumofvancouver.ca/museum-hours-and-admission/,3,0.40918004512786865,1,1.906884174312912,1,0.032266458495966696,1,"# Museum of Vancouver (Vancouver, Canada)
+## Hours & Admission — MOV | Museum of Vancouver
+A combined Vanier Park pass covers this museum, the space centre and the maritime museum. Regular ticket sales end 30 minutes before closing.
+Family friendliness: Family admission offer.
+Adult price (CAD): 24 (18+), GST included, online fee extra
+Child price (CAD): Up to six accompanied children 12 or younger free per adult for friends/family. Additional children and youth 13–18 pay 19.
+Opening hours: Sun–Wed 10:00–17:00, Thu–Sat 10:00–20:00. Closed Dec 25. Shorter hours Dec 24, 26, 31 and Jan 1."
+8,What activities are suitable for six-year-olds in Vancouver?,ok,ok,ok,,,37.692,0.301,40.831,TS016,TS016-000,Stanley Park,https://vancouver.ca/Parks-Recreation-Culture/Stanley-Park.aspx,1,0.41837310791015625,,,2,0.01639344262295082,,"# Stanley Park (Vancouver, Canada)
+## Stanley Park | City of Vancouver
+Explore the waterfront Seawall, beaches, gardens and First Nations totem poles in downtown Vancouver."
+8,What activities are suitable for six-year-olds in Vancouver?,ok,ok,ok,,,37.692,0.301,40.831,TS027,TS027-000,Science World,https://www.destinationvancouver.com/things-to-do/listings/science-world,2,0.4148085117340088,,,3,0.016129032258064516,3,"# Science World (Vancouver, Canada)
+## Science World | Destination Vancouver
+Interactive exhibits span indoor and outdoor spaces. Visitors can watch live science demonstrations.
+Accessibility: Wheelchair access, accessible washroom and parking."
+8,What activities are suitable for six-year-olds in Vancouver?,ok,ok,ok,,,37.692,0.301,40.831,TS002,TS002-000,Vancouver Art Gallery,https://www.vanartgallery.bc.ca/visit/,4,0.3812548518180847,,,4,0.015625,4,"# Vancouver Art Gallery (Vancouver, Canada)
+## Visit the Vancouver Art Gallery
+Gallery tours explore the cultural background of works on display. The first Friday of each month has free admission from 16:00 to 20:00.
+Adult price (CAD): 35 non-BC residents, 29 BC residents
+Child price (CAD): Free through age 18
+Opening hours: Wed–Mon 10:00–17:00, Fri until 20:00. Closed Tue. Holiday exceptions.
+Accessibility: Free admission for an attendant assisting a visitor with a disability."
+8,What activities are suitable for six-year-olds in Vancouver?,ok,ok,ok,,,37.692,0.301,40.831,TS013,TS013-000,English Bay Beach,https://vancouver.ca/parks-recreation-culture/english-bay-beach.aspx,5,0.37906312942504883,,,5,0.015384615384615385,,"# English Bay Beach (Vancouver, Canada)
+## English Bay Beach | City of Vancouver
+First Beach borders the Stanley Park Seawall, a route for running and cycling.
+Accessibility: Accessible beach mat. Two water wheelchairs available Victoria Day to Labour Day with two attendants per chair."
+8,What activities are suitable for six-year-olds in Vancouver?,ok,ok,ok,,,37.692,0.301,40.831,TS014,TS014-000,Kitsilano Beach,https://vancouver.ca/parks-recreation-culture/kitsilano-beach.aspx,6,0.3763440251350403,,,6,0.015151515151515152,2,"# Kitsilano Beach (Vancouver, Canada)
+## Kitsilano Beach | City of Vancouver
+This beach connects to the Seawall and offers tennis and basketball courts.
+Family friendliness: Playground available.
+Accessibility: Water wheelchair from Victoria Day to Labour Day. Two attendants required."
+8,What activities are suitable for six-year-olds in Vancouver?,ok,ok,ok,,,37.692,0.301,40.831,TS026,TS026-000,Vancouver Aquarium,https://www.destinationvancouver.com/things-to-do/listings/vancouver-aquarium,7,0.35258233547210693,,,7,0.014925373134328358,5,"# Vancouver Aquarium (Vancouver, Canada)
+## Vancouver Aquarium | Destination Vancouver
+The aquarium includes an Amazon gallery, Canadian marine life and a 4D theatre.
+Accessibility: Wheelchair access and accessible parking."
+8,What activities are suitable for six-year-olds in Vancouver?,ok,ok,ok,,,37.692,0.301,40.831,TS024,TS024-000,Museum of Anthropology at UBC,https://www.destinationvancouver.com/things-to-do/listings/museum-of-anthropology-at-ubc,8,0.347665011882782,,,8,0.014705882352941176,,"# Museum of Anthropology at UBC (Vancouver, Canada)
+## Museum of Anthropology at UBC | Destination Vancouver
+See Bill Reid’s carving The Raven and the First Men, European ceramics and outdoor Haida houses.
+Adult price (CAD): 26 (19–64)
+Child price (CAD): 13 (6–18), free through 5
+Opening hours: 10:00–17:00, Thu until 21:00. Closed Mondays Oct 15–May 15.
+Accessibility: Wheelchair access, accessible washroom and parking."
+8,What activities are suitable for six-year-olds in Vancouver?,ok,ok,ok,,,37.692,0.301,40.831,TS001,TS001-000,Vancouver Aquarium,https://vanaqua.org/visit/tickets/,9,0.3421176075935364,,,9,0.014492753623188406,,"# Vancouver Aquarium (Vancouver, Canada)
+## Get Your Tickets Online | Vancouver Aquarium
+Daily ticket prices vary by visit date. Advance timed tickets help secure entry.
+Adult price (CAD): 41.95–57.95 plus tax (13–64)
+Child price (CAD): Under 3 free. Ages 3–12 price unknown.
+Duration: Typically 90–120 minutes
+Accessibility: Free attendant with a full-price disability admission booked online in advance."
+8,What activities are suitable for six-year-olds in Vancouver?,ok,ok,ok,,,37.692,0.301,40.831,TS011,TS011-000,VanDusen Botanical Garden,https://vancouver.ca/parks-recreation-culture/vandusen-botanical-garden.aspx,10,0.28805482387542725,,,10,0.014285714285714285,,"# VanDusen Botanical Garden (Vancouver, Canada)
+## VanDusen Botanical Garden | City of Vancouver
+Explore a hedge maze and look for wildlife in a 55-acre garden with plants from around the world."
+9,What can I do in Paris tomorrow?,unsupported_destination,unsupported_destination,insufficient_evidence,unsupported_destination,"Specify one supported destination, Vancouver or Miami.",,,0.228,,,,,,,,,,,,
+10,Can you recommend a hotel in Tokyo?,unsupported_destination,unsupported_destination,insufficient_evidence,unsupported_destination,"Specify one supported destination, Vancouver or Miami.",,,0.206,,,,,,,,,,,,

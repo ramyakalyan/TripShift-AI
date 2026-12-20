@@ -1,0 +1,164 @@
+{
+  "comparison": [
+    {
+      "Measure": "Precision@5",
+      "Before": "32.73%",
+      "After": "47.27%",
+      "Change": "+14.55 pp",
+      "Sample": "11 dev"
+    },
+    {
+      "Measure": "Recall@5",
+      "Before": "68.57%",
+      "After": "97.14%",
+      "Change": "+28.57 pp",
+      "Sample": "7 dev"
+    },
+    {
+      "Measure": "Hit@5",
+      "Before": "72.73%",
+      "After": "100.00%",
+      "Change": "+27.27 pp",
+      "Sample": "11 dev"
+    },
+    {
+      "Measure": "MRR@5",
+      "Before": "0.727",
+      "After": "1.000",
+      "Change": "+0.273",
+      "Sample": "11 dev"
+    },
+    {
+      "Measure": "Mean search",
+      "Before": "15.05 ms",
+      "After": "19.77 ms",
+      "Change": "+4.72 ms",
+      "Sample": "11 dev"
+    },
+    {
+      "Measure": "Correct refusals",
+      "Before": "87.50%",
+      "After": "100.00%",
+      "Change": "+12.50 pp",
+      "Sample": "8 dev"
+    },
+    {
+      "Measure": "False refusals",
+      "Before": "36.36%",
+      "After": "0.00%",
+      "Change": "-36.36 pp",
+      "Sample": "11 dev"
+    },
+    {
+      "Measure": "Valid AI links",
+      "Before": "100.00%",
+      "After": "100.00%",
+      "Change": "+0.00 pp",
+      "Sample": "6 \u2192 9 links"
+    },
+    {
+      "Measure": "AI answer latency",
+      "Before": "4239.36 ms",
+      "After": "4502.63 ms",
+      "Change": "+263.27 ms",
+      "Sample": "2 \u2192 3 answers"
+    },
+    {
+      "Measure": "Model success",
+      "Before": "22.22%",
+      "After": "60.00%",
+      "Change": "+37.78 pp",
+      "Sample": "9 \u2192 5 calls"
+    }
+  ],
+  "counts": {
+    "Model attempts": 5,
+    "Validated model responses": 3,
+    "Failed attempts": 2,
+    "Rate limits": 1,
+    "Truncations": 1,
+    "Retrieval only": 1,
+    "Requests with usable output": 4,
+    "User requests": 4
+  },
+  "latency": {
+    "n": 3,
+    "average": 4502.630266593769,
+    "median": 3935.321099939756,
+    "p95": 6053.88459993992
+  },
+  "end_user": {
+    "n": 4,
+    "average": 12194.793549948372,
+    "median": 4994.602849939838,
+    "p95": 35271.28340001218
+  },
+  "routes": {
+    "nvidia/nemotron-3.5-super-vl:free": {
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      },
+      "parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "response_format",
+        "seed",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ],
+      "limit": 3000
+    },
+    "liquid/lfm-3-1.7b:free": {
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      },
+      "parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logprobs",
+        "max_completion_tokens",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "limit": 2000
+    }
+  },
+  "source_only": {
+    "n": 1,
+    "average": 35271.28340001218,
+    "median": 35271.28340001218,
+    "p95": 35271.28340001218
+  },
+  "before_errors": {
+    "429": 5,
+    "LengthFinishReasonError": 2
+  },
+  "semantic_first": {
+    "n": 11,
+    "recall_n": 7,
+    "precision": 0.4181818181818182,
+    "recall": 0.9071428571428571,
+    "hit": 1,
+    "mrr": 0.8787878787878788,
+    "ms": null
+  }
+}

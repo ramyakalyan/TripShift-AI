@@ -1,0 +1,87 @@
+{
+  "timestamp": "2026-12-20T06:54:13.015418+00:00",
+  "questions": 6,
+  "methods": {
+    "Keyword": {
+      "n": 5,
+      "recall_n": 5,
+      "precision": 0.2,
+      "recall": 1.0,
+      "hit": 1,
+      "mrr": 1.0,
+      "ms": 0.28940001502633095
+    },
+    "Semantic": {
+      "n": 5,
+      "recall_n": 5,
+      "precision": 0.2,
+      "recall": 1.0,
+      "hit": 1,
+      "mrr": 1.0,
+      "ms": 14.796479977667332
+    },
+    "Hybrid": {
+      "n": 5,
+      "recall_n": 5,
+      "precision": 0.2,
+      "recall": 1.0,
+      "hit": 1,
+      "mrr": 1.0,
+      "ms": 16.352999955415726
+    }
+  },
+  "gates": [
+    {
+      "id": "Q22",
+      "expected": "generation boundary",
+      "observed": "generation boundary",
+      "source_only_links": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "Q23",
+      "expected": "generation boundary",
+      "observed": "generation boundary",
+      "source_only_links": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "Q24",
+      "expected": "generation boundary",
+      "observed": "generation boundary",
+      "source_only_links": [
+        true
+      ]
+    },
+    {
+      "id": "Q25",
+      "expected": "generation boundary",
+      "observed": "generation boundary",
+      "source_only_links": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "Q26",
+      "expected": "generation boundary",
+      "observed": "generation boundary",
+      "source_only_links": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "Q27",
+      "expected": "pricing_unverified",
+      "observed": "pricing_unverified",
+      "source_only_links": []
+    }
+  ]
+}

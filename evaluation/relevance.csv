@@ -1,0 +1,11 @@
+id,question,review_documents,review_note
+1,What indoor activities are available for children in Vancouver during heavy rain?,TS003|TS027,Family admission at an indoor museum and explicitly indoor exhibits at a mixed site. No live weather guarantee.
+2,Where can children learn about science in Miami?,TS029|TS006,Frost has interactive Everglades exhibits and youth admission. Check both pages.
+3,Tell me about Vancouver Aquarium.,TS026|TS001,Aquarium exhibits and visitor ticket information.
+4,What activities are available for families visiting Vancouver in winter?,TS003,Indoor museum with a family admission offer. Winter availability needs confirmation.
+5,What can I do indoors in Miami during a storm?,TS005,Indoor programs and explicit wet weather mention. Storm operation unknown.
+6,Where can children see marine animals?,TS026,Vancouver Aquarium mentions Canadian marine life. No specific child viewing guarantee.
+7,What are the admission prices for Science World?,TS027,The listing has no price. Require a pricing fallback.
+8,What activities are suitable for six-year-olds in Vancouver?,TS003|TS024,Child price bands include age six. These are partial evidence only.
+9,What can I do in Paris tomorrow?,,Unsupported destination.
+10,Can you recommend a hotel in Tokyo?,,Unsupported destination and service.

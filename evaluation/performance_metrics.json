@@ -1,0 +1,469 @@
+{
+  "timestamp": "2026-12-20T06:03:40.348917+00:00",
+  "startup": 16684.68359997496,
+  "cold": 17.430300009436905,
+  "n": 27,
+  "tests": 48,
+  "experiment": {
+    "Hybrid": {
+      "precision": 0.32727272727272727,
+      "hit": 0.7272727272727273,
+      "mrr": 0.7272727272727273,
+      "recall": 0.6857142857142857
+    },
+    "RRF 10": {
+      "precision": 0.34545454545454546,
+      "hit": 0.7272727272727273,
+      "mrr": 0.7272727272727273,
+      "recall": 0.6857142857142857
+    }
+  },
+  "methods": {
+    "Keyword": {
+      "n": 16,
+      "recall_n": 12,
+      "precision": 0.28750000000000003,
+      "recall": 0.9,
+      "hit": 0.875,
+      "mrr": 0.84375,
+      "ms": 0.29175625240895897
+    },
+    "Semantic": {
+      "n": 16,
+      "recall_n": 12,
+      "precision": 0.3,
+      "recall": 0.8416666666666667,
+      "hit": 0.9375,
+      "mrr": 0.8645833333333334,
+      "ms": 15.109475003555417
+    },
+    "Hybrid": {
+      "n": 16,
+      "recall_n": 12,
+      "precision": 0.28750000000000003,
+      "recall": 0.8166666666666667,
+      "hit": 0.8125,
+      "mrr": 0.8125,
+      "ms": 16.779656281869393
+    }
+  },
+  "held": {
+    "Keyword": {
+      "n": 5,
+      "recall_n": 5,
+      "precision": 0.2,
+      "recall": 1.0,
+      "hit": 1,
+      "mrr": 1.0,
+      "ms": 0.4045200068503618
+    },
+    "Semantic": {
+      "n": 5,
+      "recall_n": 5,
+      "precision": 0.2,
+      "recall": 1.0,
+      "hit": 1,
+      "mrr": 1.0,
+      "ms": 18.72260000091046
+    },
+    "Hybrid": {
+      "n": 5,
+      "recall_n": 5,
+      "precision": 0.2,
+      "recall": 1.0,
+      "hit": 1,
+      "mrr": 1.0,
+      "ms": 20.59256003703922
+    }
+  },
+  "categories": {
+    "Adversarial": {
+      "Keyword": {
+        "n": 0,
+        "recall_n": 0,
+        "precision": null,
+        "recall": null,
+        "hit": null,
+        "mrr": null,
+        "ms": null
+      },
+      "Semantic": {
+        "n": 0,
+        "recall_n": 0,
+        "precision": null,
+        "recall": null,
+        "hit": null,
+        "mrr": null,
+        "ms": null
+      },
+      "Hybrid": {
+        "n": 0,
+        "recall_n": 0,
+        "precision": null,
+        "recall": null,
+        "hit": null,
+        "mrr": null,
+        "ms": null
+      }
+    },
+    "Capabilities": {
+      "Keyword": {
+        "n": 0,
+        "recall_n": 0,
+        "precision": null,
+        "recall": null,
+        "hit": null,
+        "mrr": null,
+        "ms": null
+      },
+      "Semantic": {
+        "n": 0,
+        "recall_n": 0,
+        "precision": null,
+        "recall": null,
+        "hit": null,
+        "mrr": null,
+        "ms": null
+      },
+      "Hybrid": {
+        "n": 0,
+        "recall_n": 0,
+        "precision": null,
+        "recall": null,
+        "hit": null,
+        "mrr": null,
+        "ms": null
+      }
+    },
+    "Conversation": {
+      "Keyword": {
+        "n": 0,
+        "recall_n": 0,
+        "precision": null,
+        "recall": null,
+        "hit": null,
+        "mrr": null,
+        "ms": null
+      },
+      "Semantic": {
+        "n": 0,
+        "recall_n": 0,
+        "precision": null,
+        "recall": null,
+        "hit": null,
+        "mrr": null,
+        "ms": null
+      },
+      "Hybrid": {
+        "n": 0,
+        "recall_n": 0,
+        "precision": null,
+        "recall": null,
+        "hit": null,
+        "mrr": null,
+        "ms": null
+      }
+    },
+    "Factual": {
+      "Keyword": {
+        "n": 3,
+        "recall_n": 3,
+        "precision": 0.26666666666666666,
+        "recall": 1.0,
+        "hit": 1,
+        "mrr": 1.0,
+        "ms": 0.43099998341252405
+      },
+      "Semantic": {
+        "n": 3,
+        "recall_n": 3,
+        "precision": 0.26666666666666666,
+        "recall": 1.0,
+        "hit": 1,
+        "mrr": 1.0,
+        "ms": 16.99960002830873
+      },
+      "Hybrid": {
+        "n": 3,
+        "recall_n": 3,
+        "precision": 0.26666666666666666,
+        "recall": 1.0,
+        "hit": 1,
+        "mrr": 1.0,
+        "ms": 18.78743339329958
+      }
+    },
+    "Family": {
+      "Keyword": {
+        "n": 2,
+        "recall_n": 0,
+        "precision": 0.6,
+        "recall": null,
+        "hit": 1,
+        "mrr": 1.0,
+        "ms": 0.26110000908374786
+      },
+      "Semantic": {
+        "n": 2,
+        "recall_n": 0,
+        "precision": 0.4,
+        "recall": null,
+        "hit": 1,
+        "mrr": 0.6666666666666666,
+        "ms": 15.910500020254403
+      },
+      "Hybrid": {
+        "n": 2,
+        "recall_n": 0,
+        "precision": 0.3,
+        "recall": null,
+        "hit": 0.5,
+        "mrr": 0.5,
+        "ms": 17.71055010613054
+      }
+    },
+    "Missing information": {
+      "Keyword": {
+        "n": 0,
+        "recall_n": 0,
+        "precision": null,
+        "recall": null,
+        "hit": null,
+        "mrr": null,
+        "ms": null
+      },
+      "Semantic": {
+        "n": 0,
+        "recall_n": 0,
+        "precision": null,
+        "recall": null,
+        "hit": null,
+        "mrr": null,
+        "ms": null
+      },
+      "Hybrid": {
+        "n": 0,
+        "recall_n": 0,
+        "precision": null,
+        "recall": null,
+        "hit": null,
+        "mrr": null,
+        "ms": null
+      }
+    },
+    "Pricing": {
+      "Keyword": {
+        "n": 3,
+        "recall_n": 3,
+        "precision": 0.2,
+        "recall": 1.0,
+        "hit": 1,
+        "mrr": 0.8333333333333334,
+        "ms": 0.3847666860868533
+      },
+      "Semantic": {
+        "n": 3,
+        "recall_n": 3,
+        "precision": 0.2,
+        "recall": 1.0,
+        "hit": 1,
+        "mrr": 1.0,
+        "ms": 17.639300009856623
+      },
+      "Hybrid": {
+        "n": 3,
+        "recall_n": 3,
+        "precision": 0.13333333333333333,
+        "recall": 0.6666666666666666,
+        "hit": 0.6666666666666666,
+        "mrr": 0.6666666666666666,
+        "ms": 19.238433334976435
+      }
+    },
+    "Recommendations": {
+      "Keyword": {
+        "n": 1,
+        "recall_n": 1,
+        "precision": 0.8,
+        "recall": 0.8,
+        "hit": 1,
+        "mrr": 1.0,
+        "ms": 0.14809996355324984
+      },
+      "Semantic": {
+        "n": 1,
+        "recall_n": 1,
+        "precision": 0.6,
+        "recall": 0.6,
+        "hit": 1,
+        "mrr": 1.0,
+        "ms": 11.371000087819993
+      },
+      "Hybrid": {
+        "n": 1,
+        "recall_n": 1,
+        "precision": 0.8,
+        "recall": 0.8,
+        "hit": 1,
+        "mrr": 1.0,
+        "ms": 13.228599913418293
+      }
+    },
+    "Semantic": {
+      "Keyword": {
+        "n": 5,
+        "recall_n": 4,
+        "precision": 0.2,
+        "recall": 1.0,
+        "hit": 0.8,
+        "mrr": 0.8,
+        "ms": 0.2417200244963169
+      },
+      "Semantic": {
+        "n": 5,
+        "recall_n": 4,
+        "precision": 0.28,
+        "recall": 0.875,
+        "hit": 1,
+        "mrr": 0.9,
+        "ms": 16.001599980518222
+      },
+      "Hybrid": {
+        "n": 5,
+        "recall_n": 4,
+        "precision": 0.32,
+        "recall": 1.0,
+        "hit": 1,
+        "mrr": 1.0,
+        "ms": 17.72318002767861
+      }
+    },
+    "Unsupported destination": {
+      "Keyword": {
+        "n": 0,
+        "recall_n": 0,
+        "precision": null,
+        "recall": null,
+        "hit": null,
+        "mrr": null,
+        "ms": null
+      },
+      "Semantic": {
+        "n": 0,
+        "recall_n": 0,
+        "precision": null,
+        "recall": null,
+        "hit": null,
+        "mrr": null,
+        "ms": null
+      },
+      "Hybrid": {
+        "n": 0,
+        "recall_n": 0,
+        "precision": null,
+        "recall": null,
+        "hit": null,
+        "mrr": null,
+        "ms": null
+      }
+    },
+    "Weather": {
+      "Keyword": {
+        "n": 2,
+        "recall_n": 1,
+        "precision": 0.1,
+        "recall": 0.0,
+        "hit": 0.5,
+        "mrr": 0.5,
+        "ms": 0.1709499629214406
+      },
+      "Semantic": {
+        "n": 2,
+        "recall_n": 1,
+        "precision": 0.3,
+        "recall": 0.0,
+        "hit": 0.5,
+        "mrr": 0.5,
+        "ms": 7.317449955735356
+      },
+      "Hybrid": {
+        "n": 2,
+        "recall_n": 1,
+        "precision": 0.2,
+        "recall": 0.0,
+        "hit": 0.5,
+        "mrr": 0.5,
+        "ms": 8.565650030504912
+      }
+    }
+  },
+  "latency": {
+    "Live": {
+      "n": 2,
+      "average": 4239.362099964637,
+      "median": 4239.362099964637,
+      "p95": 4522.954799933359
+    },
+    "API error": {
+      "n": 7,
+      "average": 1524.408200007331,
+      "median": 475.75069998856634,
+      "p95": 6464.595400029793
+    },
+    "Fallback": {
+      "n": 12,
+      "average": 13.5152000002563,
+      "median": 6.057649967260659,
+      "p95": 28.433000086806715
+    },
+    "Memory": {
+      "n": 2,
+      "average": 23.44984991941601,
+      "median": 23.44984991941601,
+      "p95": 25.626199902035296
+    },
+    "Rejected": {
+      "n": 0,
+      "average": null,
+      "median": null,
+      "p95": null
+    }
+  },
+  "generation": {
+    "n": 2,
+    "average": 4207.014999999999,
+    "median": 4207.014999999999,
+    "p95": 4494.428
+  },
+  "live": 2,
+  "calls": 9,
+  "valid": 1,
+  "links": 6,
+  "tokens_in": null,
+  "tokens_out": null,
+  "live_input": 1634,
+  "live_output": 784,
+  "live_configs": [
+    "nvidia/nemotron-3.5-super-vl:free · 3000 token limit"
+  ],
+  "ceiling": 0.4625,
+  "reported_usd": null,
+  "estimated_usd": 0,
+  "per_answer": 0,
+  "fallback_n": 9,
+  "fallback": 0.8888888888888888,
+  "false_refusals": 4,
+  "labels": 0,
+  "proposed_full": 2,
+  "proposed_support": 5,
+  "cited_claims": 5,
+  "claims": 5,
+  "reviewed": 0,
+  "faithfulness": null,
+  "unsupported": null,
+  "support": null,
+  "support_n": 0,
+  "coverage": null,
+  "relevance": null,
+  "relevance_n": 0
+}

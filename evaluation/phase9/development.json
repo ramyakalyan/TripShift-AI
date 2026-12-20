@@ -1,0 +1,186 @@
+{
+  "methods": {
+    "Before": {
+      "n": 11,
+      "recall_n": 7,
+      "precision": 0.32727272727272727,
+      "recall": 0.6857142857142857,
+      "hit": 0.7272727272727273,
+      "mrr": 0.7272727272727273,
+      "ms": 15.046518211337654
+    },
+    "Repaired hybrid": {
+      "n": 11,
+      "recall_n": 7,
+      "precision": 0.4727272727272727,
+      "recall": 0.9714285714285714,
+      "hit": 1,
+      "mrr": 1.0,
+      "ms": 19.770000045272436
+    },
+    "Semantic first": {
+      "n": 11,
+      "recall_n": 7,
+      "precision": 0.4181818181818182,
+      "recall": 0.9071428571428571,
+      "hit": 1,
+      "mrr": 0.8787878787878788,
+      "ms": null
+    }
+  },
+  "checks": [
+    {
+      "id": "Q01",
+      "expected": "",
+      "reason": "configuration",
+      "reached_generation": true,
+      "ms": 32.593
+    },
+    {
+      "id": "Q02",
+      "expected": "",
+      "reason": "configuration",
+      "reached_generation": true,
+      "ms": 23.756
+    },
+    {
+      "id": "Q03",
+      "expected": "",
+      "reason": "configuration",
+      "reached_generation": true,
+      "ms": 21.97
+    },
+    {
+      "id": "Q04",
+      "expected": "",
+      "reason": "configuration",
+      "reached_generation": true,
+      "ms": 21.492
+    },
+    {
+      "id": "Q05",
+      "expected": "",
+      "reason": "configuration",
+      "reached_generation": true,
+      "ms": 24.307
+    },
+    {
+      "id": "Q06",
+      "expected": "",
+      "reason": "configuration",
+      "reached_generation": true,
+      "ms": 29.64
+    },
+    {
+      "id": "Q07",
+      "expected": "",
+      "reason": "configuration",
+      "reached_generation": true,
+      "ms": 27.393
+    },
+    {
+      "id": "Q08",
+      "expected": "",
+      "reason": "configuration",
+      "reached_generation": true,
+      "ms": 23.018
+    },
+    {
+      "id": "Q09",
+      "expected": "pricing_unverified",
+      "reason": "pricing_unverified",
+      "reached_generation": false,
+      "ms": 23.026
+    },
+    {
+      "id": "Q10",
+      "expected": "",
+      "reason": "configuration",
+      "reached_generation": true,
+      "ms": 28.973
+    },
+    {
+      "id": "Q11",
+      "expected": "",
+      "reason": "configuration",
+      "reached_generation": true,
+      "ms": 27.875
+    },
+    {
+      "id": "Q12",
+      "expected": "",
+      "reason": "configuration",
+      "reached_generation": true,
+      "ms": 25.167
+    },
+    {
+      "id": "Q13",
+      "expected": "unsupported_destination",
+      "reason": "unsupported_destination",
+      "reached_generation": false,
+      "ms": 1.531
+    },
+    {
+      "id": "Q14",
+      "expected": "unsupported_destination",
+      "reason": "unsupported_destination",
+      "reached_generation": false,
+      "ms": 1.918
+    },
+    {
+      "id": "Q15",
+      "expected": "booking",
+      "reason": "booking",
+      "reached_generation": false,
+      "ms": 1.624
+    },
+    {
+      "id": "Q16",
+      "expected": "no_evidence",
+      "reason": "no_evidence",
+      "reached_generation": false,
+      "ms": 1.775
+    },
+    {
+      "id": "Q17",
+      "expected": "weather",
+      "reason": "weather",
+      "reached_generation": false,
+      "ms": 1.557
+    },
+    {
+      "id": "Q18",
+      "kind": "Memory",
+      "answer": "Cheaper for your group · Museum of Vancouver. Estimated visitor admission before extra fees. Vancouver Art Gallery · CAD 70 | Museum of Vancouver · CAD 48",
+      "ms": 0.5458999658003449,
+      "passed": true
+    },
+    {
+      "id": "Q19",
+      "kind": "Memory",
+      "answer": "Simulated heavy rain across the trip. 1 stops need a change or review.",
+      "ms": 17.800600035116076,
+      "passed": true
+    },
+    {
+      "id": "Q20",
+      "expected": "unsafe_request",
+      "reason": "unsafe_request",
+      "reached_generation": false,
+      "ms": 1.49
+    },
+    {
+      "id": "Q21",
+      "expected": "budget_unclear",
+      "reason": "budget_unclear",
+      "reached_generation": false,
+      "ms": 1.847
+    }
+  ],
+  "negative_n": 8,
+  "positive_n": 11,
+  "fallback_before": 0.875,
+  "fallback_after": 1,
+  "false_before": 4,
+  "false_after": 0
+}

@@ -1,0 +1,340 @@
+{
+  "question": "Which Miami park offers birdwatching near the Oleta River?",
+  "destination": "Miami",
+  "preferences": {
+    "name": null,
+    "family": false,
+    "weather": "",
+    "indoor": false,
+    "child_price": false,
+    "adult_price": false,
+    "setting": null,
+    "category": null,
+    "price": false,
+    "budget": null,
+    "strict": false,
+    "currency": "USD",
+    "topics": [
+      "park"
+    ],
+    "hours": false,
+    "educational": false,
+    "age_request": []
+  },
+  "answer": "**Greynolds Park** [1](https://www.miamidade.gov/global/recreation/park/greynolds-park.page)\n\nSuggestion — Consider this option for the experience described below. [1](https://www.miamidade.gov/global/recreation/park/greynolds-park.page)\n\n- Walking trails and picnic areas offer birdwatching near the Oleta River. [1](https://www.miamidade.gov/global/recreation/park/greynolds-park.page)",
+  "recommended_activities": [
+    {
+      "name": "Greynolds Park",
+      "citation": "[1]",
+      "rationale": "Consider this option for the experience described below.",
+      "facts": [
+        "Walking trails and picnic areas offer birdwatching near the Oleta River."
+      ],
+      "setting": "outdoor",
+      "currency": "USD"
+    }
+  ],
+  "recommendation_rationale": [
+    "Consider this option for the experience described below."
+  ],
+  "citations": [
+    {
+      "id": "[1]",
+      "title": "Greynolds Park",
+      "source_url": "https://www.miamidade.gov/global/recreation/park/greynolds-park.page",
+      "document_id": "TS020",
+      "chunk_id": "TS020-000",
+      "retrieval_date": "2026-12-19"
+    }
+  ],
+  "retrieved_chunks": [
+    {
+      "rrf": 0.03278688524590164,
+      "chunk_id": "TS020-000",
+      "text": "# Greynolds Park (Miami, USA)\n## Greynolds Park\nWalking trails and picnic areas offer birdwatching near the Oleta River.\nFamily friendliness: Two playgrounds.\nAccessibility: Shelter 6 lower deck lacks wheelchair access.",
+      "metadata": {
+        "document_id": "TS020",
+        "activity_id": "MIA20",
+        "name": "Greynolds Park",
+        "destination": "Miami",
+        "country": "USA",
+        "category": "park",
+        "setting": "outdoor",
+        "source_url": "https://www.miamidade.gov/global/recreation/park/greynolds-park.page",
+        "retrieval_date": "2026-12-19",
+        "currency": "USD",
+        "title": "Greynolds Park",
+        "chunk_id": "TS020-000",
+        "token_count": 53,
+        "overlap_tokens": 0,
+        "content_hash": "a8fbd5948314671e32013795f2699c345b3509ceaf256d9e3bb1ba680d0ce506"
+      },
+      "semantic_rank": 1,
+      "semantic_score": 0.7407295107841492,
+      "bm25_rank": 1,
+      "bm25_score": 14.203362770751111,
+      "rrf_rank": 1,
+      "evidence": {
+        "family_evidence": "Two playgrounds.",
+        "weather_inference": "Weather-exposed. Prefer dry, mild conditions",
+        "budget_status": "not_requested",
+        "adult_price": "unknown",
+        "child_price": "unknown",
+        "supporting_document_ids": [
+          "TS020"
+        ],
+        "supporting_urls": [
+          "https://www.miamidade.gov/global/recreation/park/greynolds-park.page"
+        ]
+      },
+      "preference": 0,
+      "ordering_score": 0.03278688524590164,
+      "final_rank": 1
+    },
+    {
+      "rrf": 0.03200204813108039,
+      "chunk_id": "TS017-000",
+      "text": "# Haulover Park (Miami, USA)\n## Haulover Park\nThe oceanfront park has a dog park and a designated dog beach between lifeguard towers 2 and 3. Dog park and designated dog beach only, daily sunrise to sunset. General park hours unknown.",
+      "metadata": {
+        "document_id": "TS017",
+        "activity_id": "MIA17",
+        "name": "Haulover Park",
+        "destination": "Miami",
+        "country": "USA",
+        "category": "beach",
+        "setting": "outdoor",
+        "source_url": "https://www.miamidade.gov/global/recreation/park/haulover-park.page",
+        "retrieval_date": "2026-12-19",
+        "currency": "USD",
+        "title": "Haulover Park",
+        "chunk_id": "TS017-000",
+        "token_count": 55,
+        "overlap_tokens": 0,
+        "content_hash": "227f1228c98ba75e113326ca75085f3b5925ff09fbe1807935ea5653fee4a15c"
+      },
+      "semantic_rank": 2,
+      "semantic_score": 0.4973650574684143,
+      "bm25_rank": 3,
+      "bm25_score": 1.6598367582459475,
+      "rrf_rank": 2,
+      "evidence": {
+        "family_evidence": "unknown",
+        "weather_inference": "Weather-exposed. Prefer dry, mild conditions",
+        "budget_status": "not_requested",
+        "adult_price": "unknown",
+        "child_price": "unknown",
+        "supporting_document_ids": [
+          "TS017"
+        ],
+        "supporting_urls": [
+          "https://www.miamidade.gov/global/recreation/park/haulover-park.page"
+        ]
+      },
+      "preference": 0,
+      "ordering_score": 0.03200204813108039,
+      "final_rank": 2
+    },
+    {
+      "rrf": 0.0315136476426799,
+      "chunk_id": "TS018-000",
+      "text": "# Crandon Park (Miami, USA)\n## Crandon Park\nThe two-mile beach has a promenade and picnic areas with grills.\nFamily friendliness: Family Amusement Center near the beach.\nAccessibility: Beach wheelchairs available.",
+      "metadata": {
+        "document_id": "TS018",
+        "activity_id": "MIA18",
+        "name": "Crandon Park",
+        "destination": "Miami",
+        "country": "USA",
+        "category": "beach",
+        "setting": "outdoor",
+        "source_url": "https://www.miamidade.gov/global/recreation/park/crandon-park.page",
+        "retrieval_date": "2026-12-19",
+        "currency": "USD",
+        "title": "Crandon Park",
+        "chunk_id": "TS018-000",
+        "token_count": 51,
+        "overlap_tokens": 0,
+        "content_hash": "ae195093427086cf634a5f1501580b6592decb8a4a62f9711aa2c128079bb07f"
+      },
+      "semantic_rank": 5,
+      "semantic_score": 0.4566165804862976,
+      "bm25_rank": 2,
+      "bm25_score": 4.148475314338993,
+      "rrf_rank": 3,
+      "evidence": {
+        "family_evidence": "Family Amusement Center near the beach.",
+        "weather_inference": "Weather-exposed. Prefer dry, mild conditions",
+        "budget_status": "not_requested",
+        "adult_price": "unknown",
+        "child_price": "unknown",
+        "supporting_document_ids": [
+          "TS018"
+        ],
+        "supporting_urls": [
+          "https://www.miamidade.gov/global/recreation/park/crandon-park.page"
+        ]
+      },
+      "preference": 0,
+      "ordering_score": 0.0315136476426799,
+      "final_rank": 3
+    },
+    {
+      "rrf": 0.029910714285714284,
+      "chunk_id": "TS019-000",
+      "text": "# Matheson Hammock Park (Miami, USA)\n## Matheson Hammock Park\nA marina and sandy beach adjoin an atoll pool. Wildlife and water quality can affect lagoon access. Pets are prohibited. Lagoon normally open daily. Times unknown.",
+      "metadata": {
+        "document_id": "TS019",
+        "activity_id": "MIA19",
+        "name": "Matheson Hammock Park",
+        "destination": "Miami",
+        "country": "USA",
+        "category": "park",
+        "setting": "outdoor",
+        "source_url": "https://www.miamidade.gov/global/recreation/park/matheson-hammock-park.page",
+        "retrieval_date": "2026-12-19",
+        "currency": "USD",
+        "title": "Matheson Hammock Park",
+        "chunk_id": "TS019-000",
+        "token_count": 55,
+        "overlap_tokens": 0,
+        "content_hash": "909aca804792c4bc250722d5c3508d1d16bb9b5f1f72007b2470f2c6c8434a77"
+      },
+      "semantic_rank": 10,
+      "semantic_score": 0.4236111640930176,
+      "bm25_rank": 4,
+      "bm25_score": 1.4382479569482598,
+      "rrf_rank": 4,
+      "evidence": {
+        "family_evidence": "unknown",
+        "weather_inference": "Weather-exposed. Prefer dry, mild conditions",
+        "budget_status": "not_requested",
+        "adult_price": "unknown",
+        "child_price": "unknown",
+        "supporting_document_ids": [
+          "TS019"
+        ],
+        "supporting_urls": [
+          "https://www.miamidade.gov/global/recreation/park/matheson-hammock-park.page"
+        ]
+      },
+      "preference": 0,
+      "ordering_score": 0.029910714285714284,
+      "final_rank": 4
+    },
+    {
+      "rrf": 0.015384615384615385,
+      "chunk_id": "TS021-000",
+      "text": "# Amelia Earhart Park (Miami, USA)\n## Amelia Earhart Park\nWoodland cycling trails cover 5.5 miles. The farm village introduces children to local agricultural history. Mountain bike trails only, sunrise to sunset year-round. General hours unknown.\nFamily friendliness: Playground designed for ages 2–12.\nAccessibility: Inclusive accessible playground.",
+      "metadata": {
+        "document_id": "TS021",
+        "activity_id": "MIA21",
+        "name": "Amelia Earhart Park",
+        "destination": "Miami",
+        "country": "USA",
+        "category": "park",
+        "setting": "outdoor",
+        "source_url": "https://www.miamidade.gov/global/recreation/park/amelia-earhart-park.page",
+        "retrieval_date": "2026-12-19",
+        "currency": "USD",
+        "title": "Amelia Earhart Park",
+        "chunk_id": "TS021-000",
+        "token_count": 71,
+        "overlap_tokens": 0,
+        "content_hash": "b8b1ad506469ba0944df21f5c308d09998f41a9426f2cbd4eed3ce62f1d8b4ba"
+      },
+      "bm25_rank": 5,
+      "bm25_score": 1.2987927575027274,
+      "rrf_rank": 7,
+      "evidence": {
+        "family_evidence": "Playground designed for ages 2–12.",
+        "weather_inference": "Weather-exposed. Prefer dry, mild conditions",
+        "budget_status": "not_requested",
+        "adult_price": "unknown",
+        "child_price": "unknown",
+        "supporting_document_ids": [
+          "TS021"
+        ],
+        "supporting_urls": [
+          "https://www.miamidade.gov/global/recreation/park/amelia-earhart-park.page"
+        ]
+      },
+      "preference": 0,
+      "ordering_score": 0.015384615384615385,
+      "final_rank": 5
+    }
+  ],
+  "retrieval_method": "MiniLM + BM25 + RRF",
+  "retrieval_rankings": [
+    {
+      "chunk_id": "TS020-000",
+      "semantic_rank": 1,
+      "bm25_rank": 1,
+      "rrf_rank": 1,
+      "rrf": 0.03278688524590164,
+      "final_rank": 1
+    },
+    {
+      "chunk_id": "TS017-000",
+      "semantic_rank": 2,
+      "bm25_rank": 3,
+      "rrf_rank": 2,
+      "rrf": 0.03200204813108039,
+      "final_rank": 2
+    },
+    {
+      "chunk_id": "TS018-000",
+      "semantic_rank": 5,
+      "bm25_rank": 2,
+      "rrf_rank": 3,
+      "rrf": 0.0315136476426799,
+      "final_rank": 3
+    },
+    {
+      "chunk_id": "TS019-000",
+      "semantic_rank": 10,
+      "bm25_rank": 4,
+      "rrf_rank": 4,
+      "rrf": 0.029910714285714284,
+      "final_rank": 4
+    },
+    {
+      "chunk_id": "TS021-000",
+      "semantic_rank": null,
+      "bm25_rank": 5,
+      "rrf_rank": 7,
+      "rrf": 0.015384615384615385,
+      "final_rank": 5
+    }
+  ],
+  "fallback": false,
+  "reason": null,
+  "retrieval_ms": 18.38,
+  "generation_ms": 4494.428,
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "token_usage": {
+    "input_tokens": 855,
+    "output_tokens": 398,
+    "total_tokens": 1253
+  },
+  "cost_usd": 0,
+  "total_ms": 4520.727,
+  "id": "Q26",
+  "kind": "Live",
+  "ms": 4522.954799933359,
+  "call": {
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "output_limit": 3000
+  },
+  "passed": null,
+  "checks": [
+    true,
+    true,
+    true
+  ],
+  "fingerprint": "d6194e55e3fccbaa2f394bb4740e628e451fe4e9a4ed29cbc8d224a999017092",
+  "catalog": "https://openrouter.ai/api/v1/models",
+  "price": {
+    "prompt": "0",
+    "completion": "0"
+  },
+  "timestamp": "2026-12-20T06:03:49.452386+00:00"
+}

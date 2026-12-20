@@ -1,0 +1,163 @@
+{
+  "question": "Tell me about Vancouver Aquarium.",
+  "destination": "Vancouver",
+  "preferences": {
+    "name": "Vancouver Aquarium",
+    "family": false,
+    "weather": "",
+    "indoor": false,
+    "child_price": false,
+    "adult_price": false,
+    "setting": null,
+    "category": null,
+    "price": false,
+    "budget": null,
+    "strict": false,
+    "currency": "CAD",
+    "topics": [
+      "aquarium"
+    ],
+    "hours": false,
+    "educational": false,
+    "age_request": []
+  },
+  "answer": "Generation is unavailable. Please try again later.",
+  "recommended_activities": [],
+  "recommendation_rationale": [],
+  "citations": [],
+  "retrieved_chunks": [
+    {
+      "rrf": 0.03278688524590164,
+      "chunk_id": "TS026-000",
+      "text": "# Vancouver Aquarium (Vancouver, Canada)\n## Vancouver Aquarium | Destination Vancouver\nThe aquarium includes an Amazon gallery, Canadian marine life and a 4D theatre.\nAccessibility: Wheelchair access and accessible parking.",
+      "metadata": {
+        "document_id": "TS026",
+        "activity_id": "VAN01",
+        "name": "Vancouver Aquarium",
+        "destination": "Vancouver",
+        "country": "Canada",
+        "category": "aquarium",
+        "setting": "mixed",
+        "source_url": "https://www.destinationvancouver.com/things-to-do/listings/vancouver-aquarium",
+        "retrieval_date": "2026-12-19",
+        "currency": "CAD",
+        "title": "Vancouver Aquarium | Destination Vancouver",
+        "chunk_id": "TS026-000",
+        "token_count": 41,
+        "overlap_tokens": 0,
+        "content_hash": "434f85cd7f369d6fcb302d94bcf91d3900f596d00a67b6f5ba426b48d95638a9"
+      },
+      "semantic_rank": 1,
+      "semantic_score": 0.7144131660461426,
+      "bm25_rank": 1,
+      "bm25_score": 7.200835042088854,
+      "rrf_rank": 1,
+      "evidence": {
+        "family_evidence": "unknown",
+        "weather_inference": "Check which sections are sheltered before relying on this option",
+        "budget_status": "not_requested",
+        "adult_price": "41.95–57.95 plus tax (13–64)",
+        "child_price": "Under 3 free. Ages 3–12 price unknown.",
+        "supporting_document_ids": [
+          "TS001",
+          "TS026"
+        ],
+        "supporting_urls": [
+          "https://vanaqua.org/visit/tickets/",
+          "https://www.destinationvancouver.com/things-to-do/listings/vancouver-aquarium"
+        ]
+      },
+      "preference": 0,
+      "ordering_score": 0.03278688524590164,
+      "final_rank": 1
+    },
+    {
+      "rrf": 0.03225806451612903,
+      "chunk_id": "TS001-000",
+      "text": "# Vancouver Aquarium (Vancouver, Canada)\n## Get Your Tickets Online | Vancouver Aquarium\nDaily ticket prices vary by visit date. Advance timed tickets help secure entry.\nAdult price (CAD): 41.95–57.95 plus tax (13–64)\nChild price (CAD): Under 3 free. Ages 3–12 price unknown.\nDuration: Typically 90–120 minutes\nAccessibility: Free attendant with a full-price disability admission booked online in advance.",
+      "metadata": {
+        "document_id": "TS001",
+        "activity_id": "VAN01",
+        "name": "Vancouver Aquarium",
+        "destination": "Vancouver",
+        "country": "Canada",
+        "category": "aquarium",
+        "setting": "mixed",
+        "source_url": "https://vanaqua.org/visit/tickets/",
+        "retrieval_date": "2026-12-19",
+        "currency": "CAD",
+        "title": "Get Your Tickets Online | Vancouver Aquarium",
+        "chunk_id": "TS001-000",
+        "token_count": 94,
+        "overlap_tokens": 0,
+        "content_hash": "08b48f8639e08c0a7be71bf162fc3a152635734ad6667d8dec6f01de0728a2d3"
+      },
+      "semantic_rank": 2,
+      "semantic_score": 0.6185807585716248,
+      "bm25_rank": 2,
+      "bm25_score": 5.092678639618969,
+      "rrf_rank": 2,
+      "evidence": {
+        "family_evidence": "unknown",
+        "weather_inference": "Check which sections are sheltered before relying on this option",
+        "budget_status": "not_requested",
+        "adult_price": "41.95–57.95 plus tax (13–64)",
+        "child_price": "Under 3 free. Ages 3–12 price unknown.",
+        "supporting_document_ids": [
+          "TS001",
+          "TS026"
+        ],
+        "supporting_urls": [
+          "https://vanaqua.org/visit/tickets/",
+          "https://www.destinationvancouver.com/things-to-do/listings/vancouver-aquarium"
+        ]
+      },
+      "preference": 0,
+      "ordering_score": 0.03225806451612903,
+      "final_rank": 2
+    }
+  ],
+  "retrieval_method": "MiniLM + BM25 + RRF",
+  "retrieval_rankings": [
+    {
+      "chunk_id": "TS026-000",
+      "semantic_rank": 1,
+      "bm25_rank": 1,
+      "rrf_rank": 1,
+      "rrf": 0.03278688524590164,
+      "final_rank": 1
+    },
+    {
+      "chunk_id": "TS001-000",
+      "semantic_rank": 2,
+      "bm25_rank": 2,
+      "rrf_rank": 2,
+      "rrf": 0.03225806451612903,
+      "final_rank": 2
+    }
+  ],
+  "fallback": true,
+  "reason": "api_error",
+  "retrieval_ms": 28.322,
+  "generation_ms": 81.135,
+  "model": null,
+  "token_usage": null,
+  "cost_usd": null,
+  "total_ms": 114.466,
+  "id": "Q03",
+  "kind": "API error",
+  "ms": 116.57960002776235,
+  "call": {
+    "model": "google/gemma-4-31b-it:free",
+    "error": 429
+  },
+  "passed": null,
+  "checks": [],
+  "fingerprint": "b271790b918241ba4a4068c9e0e0406c439c41d0bc2a37f16ade42456e325486",
+  "catalog": "https://openrouter.ai/api/v1/models",
+  "price": {
+    "prompt": "0",
+    "completion": "0"
+  },
+  "timestamp": "2026-12-20T05:58:41.127406+00:00"
+}

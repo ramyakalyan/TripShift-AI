@@ -1,0 +1,6 @@
+# Preserve the exact bytes used by snapshot and review fingerprints.
+/evaluation/*.csv -text
+/evaluation/*.json -text
+/evaluation/evaluation_report.* -text
+/data/processed/* -text
+/data/raw/reviewed_sources.json -text

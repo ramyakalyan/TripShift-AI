@@ -1,0 +1,189 @@
+{
+  "question": "Which Vancouver museum displays Bill Reid’s carving The Raven and the First Men?",
+  "destination": "Vancouver",
+  "preferences": {
+    "name": null,
+    "family": false,
+    "weather": "",
+    "indoor": false,
+    "child_price": false,
+    "adult_price": false,
+    "setting": null,
+    "category": null,
+    "price": false,
+    "budget": null,
+    "strict": false,
+    "currency": "CAD",
+    "topics": [
+      "museum"
+    ],
+    "hours": false,
+    "educational": false,
+    "age_request": []
+  },
+  "answer": "**Museum of Anthropology at UBC** [1](https://www.destinationvancouver.com/things-to-do/listings/museum-of-anthropology-at-ubc)\n\nSuggestion — Consider this option for the experience described below. [1](https://www.destinationvancouver.com/things-to-do/listings/museum-of-anthropology-at-ubc)\n\n- See Bill Reid’s carving The Raven and the First Men, European ceramics and outdoor Haida houses. [1](https://www.destinationvancouver.com/things-to-do/listings/museum-of-anthropology-at-ubc)",
+  "recommended_activities": [
+    {
+      "name": "Museum of Anthropology at UBC",
+      "citation": "[1]",
+      "rationale": "Consider this option for the experience described below.",
+      "facts": [
+        "See Bill Reid’s carving The Raven and the First Men, European ceramics and outdoor Haida houses."
+      ],
+      "setting": "mixed",
+      "currency": "CAD"
+    }
+  ],
+  "recommendation_rationale": [
+    "Consider this option for the experience described below."
+  ],
+  "citations": [
+    {
+      "id": "[1]",
+      "title": "Museum of Anthropology at UBC | Destination Vancouver",
+      "source_url": "https://www.destinationvancouver.com/things-to-do/listings/museum-of-anthropology-at-ubc",
+      "document_id": "TS024",
+      "chunk_id": "TS024-000",
+      "retrieval_date": "2026-12-19"
+    }
+  ],
+  "retrieved_chunks": [
+    {
+      "rrf": 0.03278688524590164,
+      "chunk_id": "TS024-000",
+      "text": "# Museum of Anthropology at UBC (Vancouver, Canada)\n## Museum of Anthropology at UBC | Destination Vancouver\nSee Bill Reid’s carving The Raven and the First Men, European ceramics and outdoor Haida houses.\nAdult price (CAD): 26 (19–64)\nChild price (CAD): 13 (6–18), free through 5\nOpening hours: 10:00–17:00, Thu until 21:00. Closed Mondays Oct 15–May 15.\nAccessibility: Wheelchair access, accessible washroom and parking.",
+      "metadata": {
+        "document_id": "TS024",
+        "activity_id": "VAN24",
+        "name": "Museum of Anthropology at UBC",
+        "destination": "Vancouver",
+        "country": "Canada",
+        "category": "culture",
+        "setting": "mixed",
+        "source_url": "https://www.destinationvancouver.com/things-to-do/listings/museum-of-anthropology-at-ubc",
+        "retrieval_date": "2026-12-19",
+        "currency": "CAD",
+        "title": "Museum of Anthropology at UBC | Destination Vancouver",
+        "chunk_id": "TS024-000",
+        "token_count": 111,
+        "overlap_tokens": 0,
+        "content_hash": "6a921c884d476840b4c84d244facd11f091046dff6837d0d35814af26b5baa27"
+      },
+      "semantic_rank": 1,
+      "semantic_score": 0.7475930452346802,
+      "bm25_rank": 1,
+      "bm25_score": 14.279084925245305,
+      "rrf_rank": 1,
+      "evidence": {
+        "family_evidence": "unknown",
+        "weather_inference": "Check which sections are sheltered before relying on this option",
+        "budget_status": "not_requested",
+        "adult_price": "26 (19–64)",
+        "child_price": "13 (6–18), free through 5",
+        "supporting_document_ids": [
+          "TS024"
+        ],
+        "supporting_urls": [
+          "https://www.destinationvancouver.com/things-to-do/listings/museum-of-anthropology-at-ubc"
+        ]
+      },
+      "preference": 0,
+      "ordering_score": 0.03278688524590164,
+      "final_rank": 1
+    },
+    {
+      "rrf": 0.0315136476426799,
+      "chunk_id": "TS003-000",
+      "text": "# Museum of Vancouver (Vancouver, Canada)\n## Hours & Admission — MOV | Museum of Vancouver\nA combined Vanier Park pass covers this museum, the space centre and the maritime museum. Regular ticket sales end 30 minutes before closing.\nFamily friendliness: Family admission offer.\nAdult price (CAD): 24 (18+), GST included, online fee extra\nChild price (CAD): Up to six accompanied children 12 or younger free per adult for friends/family. Additional children and youth 13–18 pay 19.\nOpening hours: Sun–Wed 10:00–17:00, Thu–Sat 10:00–20:00. Closed Dec 25. Shorter hours Dec 24, 26, 31 and Jan 1.",
+      "metadata": {
+        "document_id": "TS003",
+        "activity_id": "VAN03",
+        "name": "Museum of Vancouver",
+        "destination": "Vancouver",
+        "country": "Canada",
+        "category": "history",
+        "setting": "indoor",
+        "source_url": "https://museumofvancouver.ca/museum-hours-and-admission/",
+        "retrieval_date": "2026-12-19",
+        "currency": "CAD",
+        "title": "Hours & Admission — MOV | Museum of Vancouver",
+        "chunk_id": "TS003-000",
+        "token_count": 151,
+        "overlap_tokens": 0,
+        "content_hash": "f21593eed24cce5cd75692b24fa1b509dc4e5058b93ebe2f818db7e465583928"
+      },
+      "semantic_rank": 2,
+      "semantic_score": 0.47882264852523804,
+      "bm25_rank": 5,
+      "bm25_score": 0.5677254074637336,
+      "rrf_rank": 2,
+      "evidence": {
+        "family_evidence": "Family admission offer.",
+        "weather_inference": "Candidate for rain or heat",
+        "budget_status": "not_requested",
+        "adult_price": "24 (18+), GST included, online fee extra",
+        "child_price": "Up to six accompanied children 12 or younger free per adult for friends/family. Additional children and youth 13–18 pay 19.",
+        "supporting_document_ids": [
+          "TS003"
+        ],
+        "supporting_urls": [
+          "https://museumofvancouver.ca/museum-hours-and-admission/"
+        ]
+      },
+      "preference": 0,
+      "ordering_score": 0.0315136476426799,
+      "final_rank": 2
+    }
+  ],
+  "retrieval_method": "MiniLM + BM25 + RRF",
+  "retrieval_rankings": [
+    {
+      "chunk_id": "TS024-000",
+      "semantic_rank": 1,
+      "bm25_rank": 1,
+      "rrf_rank": 1,
+      "rrf": 0.03278688524590164,
+      "final_rank": 1
+    },
+    {
+      "chunk_id": "TS003-000",
+      "semantic_rank": 2,
+      "bm25_rank": 5,
+      "rrf_rank": 2,
+      "rrf": 0.0315136476426799,
+      "final_rank": 2
+    }
+  ],
+  "fallback": false,
+  "reason": null,
+  "retrieval_ms": 29.051,
+  "generation_ms": 3919.602,
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "token_usage": {
+    "input_tokens": 779,
+    "output_tokens": 386,
+    "total_tokens": 1165
+  },
+  "cost_usd": 0,
+  "total_ms": 3953.195,
+  "id": "Q25",
+  "kind": "Live",
+  "ms": 3955.7693999959156,
+  "call": {
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "output_limit": 3000
+  },
+  "passed": null,
+  "checks": [
+    true,
+    true,
+    true
+  ],
+  "fingerprint": "d6194e55e3fccbaa2f394bb4740e628e451fe4e9a4ed29cbc8d224a999017092",
+  "catalog": "https://openrouter.ai/api/v1/models",
+  "price": {
+    "prompt": "0",
+    "completion": "0"
+  },
+  "timestamp": "2026-12-20T06:03:44.906368+00:00"
+}

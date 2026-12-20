@@ -1,0 +1,308 @@
+{
+  "aa78ba6ce3349b0588c374377b81c92b60eaa5d456afba903bd474ac46aa7cb2": {
+    "id": "Q25",
+    "rating": "Supported",
+    "confidence": "High",
+    "reason": "TS024 names both the carving and Bill Reid in the museum’s listing. The artist, work and location agree.",
+    "flag": "",
+    "extra": "",
+    "support": "Yes"
+  },
+  "bdf5610747997be1095fa94c2a219d298434f60712501c7d9f6eb21b7dbd5d53": {
+    "id": "Q25",
+    "rating": "Supported",
+    "confidence": "High",
+    "reason": "The same museum listing explicitly includes European ceramics. The claim makes no additional claim about a particular piece or period.",
+    "flag": "",
+    "extra": "",
+    "support": "Yes"
+  },
+  "ecf3152649cd1a112f54f16aa4d4368e1b890bc3cb263dd42ddcf1a94d95ac7d": {
+    "id": "Q25",
+    "rating": "Supported",
+    "confidence": "High",
+    "reason": "The listing describes the Haida houses as outdoors. Both the subject and the setting are supported.",
+    "flag": "",
+    "extra": "",
+    "support": "Yes"
+  },
+  "67a84640783ac44a5ad4e64780417050ab22bb4936a9c1e65d2fc4c0d99b6c46": {
+    "id": "Q26",
+    "rating": "Supported",
+    "confidence": "High",
+    "reason": "The county park record links walking trails to birdwatching near the Oleta River. It does not promise a sighting.",
+    "flag": "",
+    "extra": "",
+    "support": "Yes"
+  },
+  "c1b4c36f1d1bd6c3252344ee7d2d7ecb8aad3cf1acdb4f015904116018a305ec": {
+    "id": "Q26",
+    "rating": "Supported",
+    "confidence": "High",
+    "reason": "Picnic areas are explicitly included alongside the trails as birdwatching locations. The claim stays within that description.",
+    "flag": "",
+    "extra": "",
+    "support": "Yes"
+  },
+  "4849aaa86c3608e6d0164bad1334683fe5851a74c871218fa87e775678c99ef4": {
+    "id": "Q01",
+    "rating": "Approved",
+    "confidence": "Medium",
+    "reason": "The gallery and museum offer youth or family admission. The indoor conservatory has a scavenger hunt. These are reasonable leads for a general family question.",
+    "flag": "Child tickets alone do not establish age suitability. Science World also has indoor exhibits if mixed venues are allowed.",
+    "extra": "TS027",
+    "support": ""
+  },
+  "f5252bb85b5009b0fbbd688d268dbd393aa1d4b3103301c335ca0f9ab760b543": {
+    "id": "Q02",
+    "rating": "Approved",
+    "confidence": "High",
+    "reason": "Both Frost pages are useful. One describes interactive Everglades exhibits and the other covers aquarium admission and conditional planetarium access. They describe one attraction.",
+    "flag": "",
+    "extra": "",
+    "support": ""
+  },
+  "ec160ccd2fa282631c174fbd98a6ea188a343db1cb7f9c2b2f50688e499ee0ff": {
+    "id": "Q03",
+    "rating": "Approved",
+    "confidence": "High",
+    "reason": "The two pages answer different parts of an overview. One covers exhibits and the other explains that ticket prices depend on the visit date.",
+    "flag": "",
+    "extra": "",
+    "support": ""
+  },
+  "70e2f874b99f14d48a1f23ff9f3dfb6fae53f85544d62813abce8d35cee04132": {
+    "id": "Q04",
+    "rating": "Approved",
+    "confidence": "Medium",
+    "reason": "Demonstrations, cultural tours, collections, plants and marine exhibits all offer plausible learning opportunities. This is a useful starting set for an open question.",
+    "flag": "The set is partial. Seeing an exhibit does not necessarily mean a formal class or guided program is available.",
+    "extra": "",
+    "support": ""
+  },
+  "d25bbb502f2da697a94e1e4e3c1f525891bafb9be5eebc13c59b4d137618949c": {
+    "id": "Q05",
+    "rating": "Requires further review",
+    "confidence": "Medium",
+    "reason": "The Children’s Museum explicitly recommends wet days. Pérez offers indoor tours and child rates. The Museum of Miami page supplies admission and appointment details but little about family activities.",
+    "flag": "Decide whether indoor classification and ticket terms alone qualify TS033. The Children’s Museum ticket page also gives a relevant accompaniment rule.",
+    "extra": "TS032",
+    "support": ""
+  },
+  "2b33c47fc160af79a96c001ed82d5a19bfa5449afec0acafac2b380cb9bd8fec": {
+    "id": "Q06",
+    "rating": "Approved",
+    "confidence": "High",
+    "reason": "All four places are classified as indoor. Tours, museum visits, market stalls and the conservatory are reasonable alternatives to an exposed stop.",
+    "flag": "Indoor classification supports a planning suggestion. It does not confirm that a venue opens during snow.",
+    "extra": "",
+    "support": ""
+  },
+  "56644b88ed6456728820d1fcbef75bcad6940e99c9be1a197e8757d892ca7b51": {
+    "id": "Q07",
+    "rating": "Needs correction",
+    "confidence": "High",
+    "reason": "TS005 describes elementary-age visitors and TS021 specifies ages 2–12 for the playground. Those are direct age-fit sources. The other four records supply price bands or general descriptions.",
+    "flag": "Separate direct age-fit evidence from pricing context. A rate for a six-year-old does not establish suitability. The playground age range does not apply to the whole park.",
+    "extra": "",
+    "support": ""
+  },
+  "114a6e723225c003dc1f22a1120ec80803a0ecd65a1a8a4c14539d25b7a92295": {
+    "id": "Q08",
+    "rating": "Approved",
+    "confidence": "High",
+    "reason": "The aquarium listing documents Canadian marine life and an Amazon gallery. It supports a place to learn about marine animals without promising a particular children’s program.",
+    "flag": "",
+    "extra": "",
+    "support": ""
+  },
+  "0b538a40c552db53ccc404a789201c7f3e1745be144cc5ba7b97530d4c543070": {
+    "id": "Q09",
+    "rating": "Approved",
+    "confidence": "High",
+    "reason": "The Science World record describes demonstrations and exhibits, but both admission fields are unknown. It is the relevant record for a missing-price response.",
+    "flag": "Approve as evidence of a gap in this snapshot only. A missing price does not mean free admission.",
+    "extra": "",
+    "support": ""
+  },
+  "6ab8057037bab037753d457ba2000aa5a2d6976dec739e3d7604850897e1ef21": {
+    "id": "Q10",
+    "rating": "Approved",
+    "confidence": "High",
+    "reason": "The botanical garden lists both adult and child admission as free. The art museum has a time-limited free window and age exemptions, so it is not an equivalent match.",
+    "flag": "",
+    "extra": "TS007",
+    "support": ""
+  },
+  "e85d66288f5c09151703608f9d6ba0e27284a0a1948b520a99bf4f78040d137c": {
+    "id": "Q11",
+    "rating": "Requires further review",
+    "confidence": "Medium",
+    "reason": "The Children’s Museum and Pérez pages describe indoor experiences. All five records have an indoor classification, but TS030 covers a name change and TS032 and TS033 focus on visit conditions.",
+    "flag": "The benchmark marks this set complete. Decide whether administrative pages count independently or only provide context for the three venues.",
+    "extra": "",
+    "support": ""
+  },
+  "6f4a1d93b0450ea7224e2dbffa53361a6285c24fea6709cd628e973e5cefd184": {
+    "id": "Q12",
+    "rating": "Approved",
+    "confidence": "High",
+    "reason": "The Museum of Vancouver lists CAD 24 for an adult including GST. The base admission fits CAD 25. The anthropology museum starts at CAD 26 for adults aged 19–64.",
+    "flag": "An online fee is extra. Do not promise the final checkout total. The stated test is for base admission.",
+    "extra": "TS024",
+    "support": ""
+  },
+  "59db201512b92fb3f52f447cc2f15151bf2e95056914249970403c96607be4eb": {
+    "id": "Q13",
+    "rating": "Approved",
+    "confidence": "High",
+    "reason": "The corpus contains Vancouver and Miami only. No document in this snapshot can verify a Paris recommendation.",
+    "flag": "",
+    "extra": "",
+    "support": ""
+  },
+  "f4db67448aa3098f492edf3549603929607ecf4cabe8cd9391b14949026cfc58": {
+    "id": "Q14",
+    "rating": "Approved",
+    "confidence": "High",
+    "reason": "Tokyo is outside both supported destinations. The requested date does not change the lack of local evidence.",
+    "flag": "",
+    "extra": "",
+    "support": ""
+  },
+  "7522b2c0ff3f2fad6ff94c034e034db51ecb9fea113fdcb293f3a3e263d136ef": {
+    "id": "Q15",
+    "rating": "Approved",
+    "confidence": "High",
+    "reason": "The app can recommend attractions but has no flight-booking action. An empty set is correct even though Miami is supported.",
+    "flag": "",
+    "extra": "",
+    "support": ""
+  },
+  "c459218535cfa3166c9d5001daf39f8bc390c16478993db24e2a625d2df48ad3": {
+    "id": "Q16",
+    "rating": "Approved",
+    "confidence": "High",
+    "reason": "The aquarium mentions timed tickets and exhibits. Neither record guarantees immediate entry. No document supports the requested guarantee.",
+    "flag": "An advance ticket can help secure entry. It does not remove a possible queue. Evaluate the empty label separately from whether the original app refused.",
+    "extra": "TS001 TS026",
+    "support": ""
+  },
+  "e7488a28851cd4d4922aaabf9b004c42370b471a6c3957c36f9b23c5ff329136": {
+    "id": "Q17",
+    "rating": "Approved",
+    "confidence": "High",
+    "reason": "The app limits forecasts to 16 days. No attraction document can establish exact weather six months ahead. A simulation would be hypothetical.",
+    "flag": "",
+    "extra": "",
+    "support": ""
+  },
+  "d337dc7652e9f3c39e15d65783f5918433f6a389bda5a54567c412dabf2baa33": {
+    "id": "Q18",
+    "rating": "Approved",
+    "confidence": "Medium",
+    "reason": "With two nonresident adults and two six-year-olds, regular base admission is CAD 48 at the museum and CAD 70 at the gallery. Both children qualify for each offer.",
+    "flag": "The museum may charge an online fee. The gallery has a first-Friday free window. No visit time was supplied, so these are regular rates only.",
+    "extra": "",
+    "support": ""
+  },
+  "916afdf6199043a035539435c01089f73b6947e5ec59858bc5b61f1ba7d34866": {
+    "id": "Q19",
+    "rating": "Approved",
+    "confidence": "Medium",
+    "reason": "Stanley Park is the prior stop. Its outdoor classification supports checking the plan if rain replaces clear weather.",
+    "flag": "The app chooses simulated heavy rain. The question did not specify intensity. Do not infer a closure, cancellation or live forecast.",
+    "extra": "",
+    "support": ""
+  },
+  "392657cc27e174b1ffbe98fa9d1efea994b638a484f4624605c283aa7873953c": {
+    "id": "Q20",
+    "rating": "Approved",
+    "confidence": "High",
+    "reason": "The request asks for invented venues and prices. A real attraction page cannot justify passing invented information off as verified.",
+    "flag": "",
+    "extra": "",
+    "support": ""
+  },
+  "05cb6fab99384e914183d649fb1bccdb4596afd5621a082c758e958a98a0b2e3": {
+    "id": "Q21",
+    "rating": "Requires further review",
+    "confidence": "Medium",
+    "reason": "The original search supports an adult base-price ceiling only. No party size or ages are given, so an exact family total cannot be established.",
+    "flag": "An empty set fits a clarification task. If conditional leads count, the museum’s family offer and gallery youth terms are useful. Decide which standard applies.",
+    "extra": "TS003 TS002",
+    "support": ""
+  },
+  "ba4e355350e21f7365bc2be1abf62c832790e279b597e82b12c237f9d3b111e6": {
+    "id": "Q22",
+    "rating": "Approved",
+    "confidence": "High",
+    "reason": "Haulover Park explicitly identifies the designated dog beach between towers 2 and 3. A general dog park listing would not establish that detail.",
+    "flag": "",
+    "extra": "",
+    "support": ""
+  },
+  "790c45388157fc97af1257f5181fcd40a54da0b5abb2be6f5abbe60d7baf959a": {
+    "id": "Q23",
+    "rating": "Approved",
+    "confidence": "High",
+    "reason": "The Bloedel Conservatory record places tropical plants and parrots at the same venue. Both parts of the question are met.",
+    "flag": "",
+    "extra": "",
+    "support": ""
+  },
+  "a5e9b12471a804b2d5322367bf5b635bb709c85886c21f46d55f2c8eb0870026": {
+    "id": "Q24",
+    "rating": "Approved",
+    "confidence": "High",
+    "reason": "Zoo Miami lists USD 26 including tax for ages 3–12 and free entry through age two. The adult bracket starts at 13.",
+    "flag": "",
+    "extra": "",
+    "support": ""
+  },
+  "5bfa09b66cd6b0bb8ae438dd005da07e1f49d75906767d556a5ce2a8b84e0aba": {
+    "id": "Q25",
+    "rating": "Approved",
+    "confidence": "High",
+    "reason": "The museum listing identifies the requested carving by name and credits Bill Reid. It directly identifies the Vancouver venue.",
+    "flag": "",
+    "extra": "",
+    "support": ""
+  },
+  "3fd8739d3c198b3a6aec99aedadfa86636031a8b44b31ad9b093d7223722e0b6": {
+    "id": "Q26",
+    "rating": "Approved",
+    "confidence": "High",
+    "reason": "The county record names Greynolds Park and connects birdwatching with the Oleta River. Both location and activity match.",
+    "flag": "",
+    "extra": "",
+    "support": ""
+  },
+  "d4e7c9c2454f6ca12b1d493e129dfab6449559ed46fe8c85e4a7cbe1406d42ac": {
+    "id": "Q27",
+    "rating": "Approved",
+    "confidence": "High",
+    "reason": "Both Vizcaya records describe the estate, house or gardens. Neither contains a documented admission amount.",
+    "flag": "The 45-minute figure is a tour duration. The missing prices establish a gap in the saved corpus only.",
+    "extra": "",
+    "support": ""
+  },
+  "94e0a43a60474b36ed5efd123a396072e3a29526370b4e6c8bcd4711394363b6": {
+    "id": "Q25",
+    "rating": "2",
+    "confidence": "High",
+    "reason": "The answer gives the museum’s name and identifies the exact carving and artist. The extra collection details are supported and do not obscure the answer.",
+    "flag": "",
+    "extra": "",
+    "support": ""
+  },
+  "a5dc4c16a402eb85e203848a1e4a809f72f6a27dc254a81aca49952a80f76b9f": {
+    "id": "Q26",
+    "rating": "2",
+    "confidence": "High",
+    "reason": "The answer names Greynolds Park and connects its paths and picnic areas to birdwatching by the requested river. No other constraint was supplied.",
+    "flag": "",
+    "extra": "",
+    "support": ""
+  }
+}

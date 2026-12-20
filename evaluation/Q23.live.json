@@ -1,0 +1,157 @@
+{
+  "question": "Where in Vancouver can I see parrots and tropical plants together?",
+  "destination": "Vancouver",
+  "preferences": {
+    "name": null,
+    "family": false,
+    "weather": "",
+    "indoor": false,
+    "child_price": false,
+    "adult_price": false,
+    "setting": null,
+    "category": null,
+    "price": false,
+    "budget": null,
+    "strict": false,
+    "currency": "CAD",
+    "topics": [],
+    "hours": false,
+    "educational": false,
+    "age_request": []
+  },
+  "answer": "Generation is unavailable. Please try again later.",
+  "recommended_activities": [],
+  "recommendation_rationale": [],
+  "citations": [],
+  "retrieved_chunks": [
+    {
+      "rrf": 0.03278688524590164,
+      "chunk_id": "TS015-000",
+      "text": "# Bloedel Conservatory (Vancouver, Canada)\n## Bloedel Conservatory is an exotic blend of colours, sights, and sounds | City of Vancouver\nTropical and subtropical plants share the conservatory with parrots and koi. A scavenger hunt is available at entry.",
+      "metadata": {
+        "document_id": "TS015",
+        "activity_id": "VAN15",
+        "name": "Bloedel Conservatory",
+        "destination": "Vancouver",
+        "country": "Canada",
+        "category": "nature",
+        "setting": "indoor",
+        "source_url": "https://vancouver.ca/parks-recreation-culture/bloedel-conservatory-what-to-see.aspx",
+        "retrieval_date": "2026-12-19",
+        "currency": "CAD",
+        "title": "Bloedel Conservatory is an exotic blend of colours, sights, and sounds | City of Vancouver",
+        "chunk_id": "TS015-000",
+        "token_count": 57,
+        "overlap_tokens": 0,
+        "content_hash": "1faf9b9ec5f7ab187357b88a0ab8f31b4ad1bf2b7e23b3367443fb34d5cdad29"
+      },
+      "semantic_rank": 1,
+      "semantic_score": 0.5949156284332275,
+      "bm25_rank": 1,
+      "bm25_score": 10.104258745988325,
+      "rrf_rank": 1,
+      "evidence": {
+        "family_evidence": "unknown",
+        "weather_inference": "Candidate for rain or heat",
+        "budget_status": "not_requested",
+        "adult_price": "unknown",
+        "child_price": "unknown",
+        "supporting_document_ids": [
+          "TS015"
+        ],
+        "supporting_urls": [
+          "https://vancouver.ca/parks-recreation-culture/bloedel-conservatory-what-to-see.aspx"
+        ]
+      },
+      "preference": 0,
+      "ordering_score": 0.03278688524590164,
+      "final_rank": 1
+    },
+    {
+      "rrf": 0.03225806451612903,
+      "chunk_id": "TS011-000",
+      "text": "# VanDusen Botanical Garden (Vancouver, Canada)\n## VanDusen Botanical Garden | City of Vancouver\nExplore a hedge maze and look for wildlife in a 55-acre garden with plants from around the world.",
+      "metadata": {
+        "document_id": "TS011",
+        "activity_id": "VAN11",
+        "name": "VanDusen Botanical Garden",
+        "destination": "Vancouver",
+        "country": "Canada",
+        "category": "garden",
+        "setting": "outdoor",
+        "source_url": "https://vancouver.ca/parks-recreation-culture/vandusen-botanical-garden.aspx",
+        "retrieval_date": "2026-12-19",
+        "currency": "CAD",
+        "title": "VanDusen Botanical Garden | City of Vancouver",
+        "chunk_id": "TS011-000",
+        "token_count": 45,
+        "overlap_tokens": 0,
+        "content_hash": "820ac488632d99e5fdd68be4f673cc75967e8b822a79451960c0b29517b285e4"
+      },
+      "semantic_rank": 2,
+      "semantic_score": 0.45551443099975586,
+      "bm25_rank": 2,
+      "bm25_score": 3.0190059779551723,
+      "rrf_rank": 2,
+      "evidence": {
+        "family_evidence": "unknown",
+        "weather_inference": "Weather-exposed. Prefer dry, mild conditions",
+        "budget_status": "not_requested",
+        "adult_price": "unknown",
+        "child_price": "unknown",
+        "supporting_document_ids": [
+          "TS011"
+        ],
+        "supporting_urls": [
+          "https://vancouver.ca/parks-recreation-culture/vandusen-botanical-garden.aspx"
+        ]
+      },
+      "preference": 0,
+      "ordering_score": 0.03225806451612903,
+      "final_rank": 2
+    }
+  ],
+  "retrieval_method": "MiniLM + BM25 + RRF",
+  "retrieval_rankings": [
+    {
+      "chunk_id": "TS015-000",
+      "semantic_rank": 1,
+      "bm25_rank": 1,
+      "rrf_rank": 1,
+      "rrf": 0.03278688524590164,
+      "final_rank": 1
+    },
+    {
+      "chunk_id": "TS011-000",
+      "semantic_rank": 2,
+      "bm25_rank": 2,
+      "rrf_rank": 2,
+      "rrf": 0.03225806451612903,
+      "final_rank": 2
+    }
+  ],
+  "fallback": true,
+  "reason": "api_error",
+  "retrieval_ms": 25.002,
+  "generation_ms": 6430.898,
+  "model": null,
+  "token_usage": null,
+  "cost_usd": null,
+  "total_ms": 6460.875,
+  "id": "Q23",
+  "kind": "API error",
+  "ms": 6464.595400029793,
+  "call": {
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "error": "LengthFinishReasonError"
+  },
+  "passed": null,
+  "checks": [],
+  "fingerprint": "ff3ec076a4742918541158b562332430307d7425ab4a539d70d901d1f4fbaf5d",
+  "catalog": "https://openrouter.ai/api/v1/models",
+  "price": {
+    "prompt": "0",
+    "completion": "0"
+  },
+  "timestamp": "2026-12-20T06:01:25.777424+00:00"
+}

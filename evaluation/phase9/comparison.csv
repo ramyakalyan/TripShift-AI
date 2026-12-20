@@ -1,0 +1,11 @@
+Measure,Before,After,Change,Sample
+Precision@5,32.73%,47.27%,+14.55 pp,11 dev
+Recall@5,68.57%,97.14%,+28.57 pp,7 dev
+Hit@5,72.73%,100.00%,+27.27 pp,11 dev
+MRR@5,0.727,1.000,+0.273,11 dev
+Mean search,15.05 ms,19.77 ms,+4.72 ms,11 dev
+Correct refusals,87.50%,100.00%,+12.50 pp,8 dev
+False refusals,36.36%,0.00%,-36.36 pp,11 dev
+Valid AI links,100.00%,100.00%,+0.00 pp,6 → 9 links
+AI answer latency,4239.36 ms,4502.63 ms,+263.27 ms,2 → 3 answers
+Model success,22.22%,60.00%,+37.78 pp,9 → 5 calls

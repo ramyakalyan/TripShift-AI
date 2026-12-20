@@ -1,0 +1,108 @@
+{
+  "question": "Which Vancouver museums have adult admission up to CAD 25?",
+  "destination": "Vancouver",
+  "preferences": {
+    "name": null,
+    "family": false,
+    "weather": "",
+    "indoor": false,
+    "child_price": false,
+    "adult_price": true,
+    "setting": null,
+    "category": null,
+    "price": true,
+    "budget": 25.0,
+    "strict": false,
+    "currency": "CAD",
+    "topics": [
+      "museum"
+    ],
+    "hours": false,
+    "educational": false,
+    "age_request": []
+  },
+  "answer": "Generation is unavailable. Please try again later.",
+  "recommended_activities": [],
+  "recommendation_rationale": [],
+  "citations": [],
+  "retrieved_chunks": [
+    {
+      "rrf": 0.03278688524590164,
+      "chunk_id": "TS003-000",
+      "text": "# Museum of Vancouver (Vancouver, Canada)\n## Hours & Admission — MOV | Museum of Vancouver\nA combined Vanier Park pass covers this museum, the space centre and the maritime museum. Regular ticket sales end 30 minutes before closing.\nFamily friendliness: Family admission offer.\nAdult price (CAD): 24 (18+), GST included, online fee extra\nChild price (CAD): Up to six accompanied children 12 or younger free per adult for friends/family. Additional children and youth 13–18 pay 19.\nOpening hours: Sun–Wed 10:00–17:00, Thu–Sat 10:00–20:00. Closed Dec 25. Shorter hours Dec 24, 26, 31 and Jan 1.",
+      "metadata": {
+        "document_id": "TS003",
+        "activity_id": "VAN03",
+        "name": "Museum of Vancouver",
+        "destination": "Vancouver",
+        "country": "Canada",
+        "category": "history",
+        "setting": "indoor",
+        "source_url": "https://museumofvancouver.ca/museum-hours-and-admission/",
+        "retrieval_date": "2026-12-19",
+        "currency": "CAD",
+        "title": "Hours & Admission — MOV | Museum of Vancouver",
+        "chunk_id": "TS003-000",
+        "token_count": 151,
+        "overlap_tokens": 0,
+        "content_hash": "f21593eed24cce5cd75692b24fa1b509dc4e5058b93ebe2f818db7e465583928"
+      },
+      "semantic_rank": 1,
+      "semantic_score": 0.6919106245040894,
+      "bm25_rank": 1,
+      "bm25_score": 7.73601076961591,
+      "rrf_rank": 1,
+      "evidence": {
+        "family_evidence": "Family admission offer.",
+        "weather_inference": "Candidate for rain or heat",
+        "budget_status": "within_base_price",
+        "adult_price": "24 (18+), GST included, online fee extra",
+        "child_price": "Up to six accompanied children 12 or younger free per adult for friends/family. Additional children and youth 13–18 pay 19.",
+        "supporting_document_ids": [
+          "TS003"
+        ],
+        "supporting_urls": [
+          "https://museumofvancouver.ca/museum-hours-and-admission/"
+        ]
+      },
+      "preference": 0,
+      "ordering_score": 0.03278688524590164,
+      "final_rank": 1
+    }
+  ],
+  "retrieval_method": "MiniLM + BM25 + RRF",
+  "retrieval_rankings": [
+    {
+      "chunk_id": "TS003-000",
+      "semantic_rank": 1,
+      "bm25_rank": 1,
+      "rrf_rank": 1,
+      "rrf": 0.03278688524590164,
+      "final_rank": 1
+    }
+  ],
+  "fallback": true,
+  "reason": "api_error",
+  "retrieval_ms": 44.086,
+  "generation_ms": 150.407,
+  "model": null,
+  "token_usage": null,
+  "cost_usd": null,
+  "total_ms": 201.751,
+  "id": "Q12",
+  "kind": "API error",
+  "ms": 205.0416999263689,
+  "call": {
+    "model": "liquid/lfm-3-1.7b:free",
+    "error": 429
+  },
+  "passed": null,
+  "checks": [],
+  "fingerprint": "ff3ec076a4742918541158b562332430307d7425ab4a539d70d901d1f4fbaf5d",
+  "catalog": "https://openrouter.ai/api/v1/models",
+  "price": {
+    "prompt": "0",
+    "completion": "0"
+  },
+  "timestamp": "2026-12-20T06:00:03.179076+00:00"
+}

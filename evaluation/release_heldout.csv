@@ -1,0 +1,16 @@
+id,split,category,question,method,expected,retrieved,ms,precision,recall,hit,mrr
+Q22,held-out,Factual,Which Miami park has a designated dog beach between lifeguard towers 2 and 3?,Keyword,TS017,TS017 TS018 TS029 TS019 TS008,0.4048000555485487,0.2,1.0,1,1.0
+Q22,held-out,Factual,Which Miami park has a designated dog beach between lifeguard towers 2 and 3?,Semantic,TS017,TS017 TS019 TS020 TS018 TS022,16.743999905884266,0.2,1.0,1,1.0
+Q22,held-out,Factual,Which Miami park has a designated dog beach between lifeguard towers 2 and 3?,Hybrid,TS017,TS017 TS018 TS019 TS029 TS020,19.47739999741316,0.2,1.0,1,1.0
+Q23,held-out,Semantic,Where in Vancouver can I see parrots and tropical plants together?,Keyword,TS015,TS015 TS011,0.22519996855407953,0.2,1.0,1,1.0
+Q23,held-out,Semantic,Where in Vancouver can I see parrots and tropical plants together?,Semantic,TS015,TS015 TS011 TS026 TS016 TS024,13.907500077039003,0.2,1.0,1,1.0
+Q23,held-out,Semantic,Where in Vancouver can I see parrots and tropical plants together?,Hybrid,TS015,TS015 TS011,15.24539990350604,0.2,1.0,1,1.0
+Q24,held-out,Pricing,What is the child admission price at Zoo Miami?,Keyword,TS008,TS008 TS006 TS007 TS032 TS022,0.26130001060664654,0.2,1.0,1,1.0
+Q24,held-out,Pricing,What is the child admission price at Zoo Miami?,Semantic,TS008,TS008 TS032 TS006 TS033 TS007,14.26490000449121,0.2,1.0,1,1.0
+Q24,held-out,Pricing,What is the child admission price at Zoo Miami?,Hybrid,TS008,TS008,15.109000029042363,0.2,1.0,1,1.0
+Q25,held-out,Factual,Which Vancouver museum displays Bill Reid’s carving The Raven and the First Men?,Keyword,TS024,TS024 TS016 TS013 TS002 TS003,0.2634000265970826,0.2,1.0,1,1.0
+Q25,held-out,Factual,Which Vancouver museum displays Bill Reid’s carving The Raven and the First Men?,Semantic,TS024,TS024 TS003 TS002 TS015 TS016,16.551599954254925,0.2,1.0,1,1.0
+Q25,held-out,Factual,Which Vancouver museum displays Bill Reid’s carving The Raven and the First Men?,Hybrid,TS024,TS024 TS003,17.877899925224483,0.2,1.0,1,1.0
+Q26,held-out,Semantic,Which Miami park offers birdwatching near the Oleta River?,Keyword,TS020,TS020 TS018 TS017 TS019 TS021,0.29230001382529736,0.2,1.0,1,1.0
+Q26,held-out,Semantic,Which Miami park offers birdwatching near the Oleta River?,Semantic,TS020,TS020 TS017 TS022 TS008 TS018,12.514399946667254,0.2,1.0,1,1.0
+Q26,held-out,Semantic,Which Miami park offers birdwatching near the Oleta River?,Hybrid,TS020,TS020 TS017 TS018 TS019 TS021,14.055299921892583,0.2,1.0,1,1.0

@@ -1,0 +1,20 @@
+[theme]
+base = "light"
+primaryColor = "#007F7B"
+backgroundColor = "#F5F5F7"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1D1D1F"
+font = "sans serif"
+
+[server]
+enableStaticServing = true
+headless = true
+address = "127.0.0.1"
+fileWatcherType = "none"
+
+[client]
+toolbarMode = "minimal"
+showErrorDetails = "none"
+
+[browser]
+gatherUsageStats = false

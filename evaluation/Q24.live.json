@@ -1,0 +1,108 @@
+{
+  "question": "What is the child admission price at Zoo Miami?",
+  "destination": "Miami",
+  "preferences": {
+    "name": "Zoo Miami",
+    "family": true,
+    "weather": "",
+    "indoor": false,
+    "child_price": true,
+    "adult_price": false,
+    "setting": null,
+    "category": null,
+    "price": true,
+    "budget": null,
+    "strict": false,
+    "currency": "USD",
+    "topics": [
+      "zoo"
+    ],
+    "hours": false,
+    "educational": false,
+    "age_request": []
+  },
+  "answer": "Generation is unavailable. Please try again later.",
+  "recommended_activities": [],
+  "recommendation_rationale": [],
+  "citations": [],
+  "retrieved_chunks": [
+    {
+      "rrf": 0.03278688524590164,
+      "chunk_id": "TS008-000",
+      "text": "# Zoo Miami (Miami, USA)\n## Tickets | Zoo Miami\nThe zoo exhibits animals from hundreds of species. Some animals may be off display for care or habitat work. Check for event-day early closures.\nAdult price (USD): 30 (13+), tax included\nChild price (USD): 26 (3–12), free through 2, tax included",
+      "metadata": {
+        "document_id": "TS008",
+        "activity_id": "MIA08",
+        "name": "Zoo Miami",
+        "destination": "Miami",
+        "country": "USA",
+        "category": "wildlife",
+        "setting": "outdoor",
+        "source_url": "https://www.zoomiami.org/pricing",
+        "retrieval_date": "2026-12-19",
+        "currency": "USD",
+        "title": "Tickets | Zoo Miami",
+        "chunk_id": "TS008-000",
+        "token_count": 79,
+        "overlap_tokens": 0,
+        "content_hash": "9301a2917e22a547eb9251b0b98b6899f7349271cd4f25cd89e71f86dd32cba5"
+      },
+      "semantic_rank": 1,
+      "semantic_score": 0.7275441884994507,
+      "bm25_rank": 1,
+      "bm25_score": 8.88777040632983,
+      "rrf_rank": 1,
+      "evidence": {
+        "family_evidence": "unknown",
+        "weather_inference": "Weather-exposed. Prefer dry, mild conditions",
+        "budget_status": "not_requested",
+        "adult_price": "30 (13+), tax included",
+        "child_price": "26 (3–12), free through 2, tax included",
+        "supporting_document_ids": [
+          "TS008"
+        ],
+        "supporting_urls": [
+          "https://www.zoomiami.org/pricing"
+        ]
+      },
+      "preference": 1,
+      "ordering_score": 0.03672131147540984,
+      "final_rank": 1
+    }
+  ],
+  "retrieval_method": "MiniLM + BM25 + RRF",
+  "retrieval_rankings": [
+    {
+      "chunk_id": "TS008-000",
+      "semantic_rank": 1,
+      "bm25_rank": 1,
+      "rrf_rank": 1,
+      "rrf": 0.03278688524590164,
+      "final_rank": 1
+    }
+  ],
+  "fallback": true,
+  "reason": "api_error",
+  "retrieval_ms": 20.896,
+  "generation_ms": 631.908,
+  "model": null,
+  "token_usage": null,
+  "cost_usd": null,
+  "total_ms": 659.366,
+  "id": "Q24",
+  "kind": "API error",
+  "ms": 663.6883000610396,
+  "call": {
+    "model": "z-ai/glm-5.3:free",
+    "error": 429
+  },
+  "passed": null,
+  "checks": [],
+  "fingerprint": "ff3ec076a4742918541158b562332430307d7425ab4a539d70d901d1f4fbaf5d",
+  "catalog": "https://openrouter.ai/api/v1/models",
+  "price": {
+    "prompt": "0",
+    "completion": "0"
+  },
+  "timestamp": "2026-12-20T06:01:18.861697+00:00"
+}

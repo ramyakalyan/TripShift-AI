@@ -1,0 +1,310 @@
+{
+  "question": "What can a family do in Miami during heavy rain?",
+  "destination": "Miami",
+  "preferences": {
+    "name": null,
+    "family": true,
+    "weather": "rain",
+    "indoor": true,
+    "child_price": false,
+    "adult_price": false,
+    "setting": null,
+    "category": null,
+    "price": false,
+    "budget": null,
+    "strict": false,
+    "currency": "USD",
+    "topics": [],
+    "hours": false,
+    "educational": false,
+    "age_request": []
+  },
+  "answer": "Generation is unavailable. Please try again later.",
+  "recommended_activities": [],
+  "recommendation_rationale": [],
+  "citations": [],
+  "retrieved_chunks": [
+    {
+      "rrf": 0.03278688524590164,
+      "chunk_id": "TS005-000",
+      "text": "# Miami Children's Museum (Miami, USA)\n## Plan Your Visit to Miami Children's Museum Today!\nInteractive exhibits, performances and programs offer indoor activities. The museum specifically suggests visiting on wet or hot days.\nFamily friendliness: Designed for children, especially toddlers through elementary school.\nDuration: Typically 2–4 hours for families\nOpening hours: Daily 10:00–18:00. Closed Thanksgiving and Dec 25. Dec 24 until 16:00, Dec 31 until 14:00, Jan 1 opens noon.\nAccessibility: Wheelchair access, sensory bags and autism support services.",
+      "metadata": {
+        "document_id": "TS005",
+        "activity_id": "MIA05",
+        "name": "Miami Children's Museum",
+        "destination": "Miami",
+        "country": "USA",
+        "category": "children",
+        "setting": "indoor",
+        "source_url": "https://www.miamichildrensmuseum.org/plan-your-visit",
+        "retrieval_date": "2026-12-19",
+        "currency": "USD",
+        "title": "Plan Your Visit to Miami Children's Museum Today!",
+        "chunk_id": "TS005-000",
+        "token_count": 120,
+        "overlap_tokens": 0,
+        "content_hash": "aefe68e750696ac80933ee11fa681919f049820c71c4c66385ef136471e65e53"
+      },
+      "semantic_rank": 1,
+      "semantic_score": 0.5245160460472107,
+      "bm25_rank": 1,
+      "bm25_score": 1.4914793301333158,
+      "rrf_rank": 1,
+      "evidence": {
+        "family_evidence": "Designed for children, especially toddlers through elementary school.",
+        "weather_inference": "Candidate for rain or heat",
+        "budget_status": "not_requested",
+        "adult_price": "26 general, 20 Florida residents with ID",
+        "child_price": "Under 12 months free. General rate 26, Florida resident rate 20 with ID.",
+        "supporting_document_ids": [
+          "TS005",
+          "TS032"
+        ],
+        "supporting_urls": [
+          "https://www.miamichildrensmuseum.org/plan-your-visit",
+          "https://www.miamichildrensmuseum.org/tickets-admissions"
+        ]
+      },
+      "preference": 5,
+      "ordering_score": 0.05245901639344263,
+      "final_rank": 1
+    },
+    {
+      "rrf": 0.016129032258064516,
+      "chunk_id": "TS029-000",
+      "text": "# Phillip and Patricia Frost Museum of Science (Miami, USA)\n## Phillip and Patricia Frost Museum of Science | Miami & Miami Beach\nThe bayfront campus has indoor and outdoor areas and interactive exhibits on the Everglades.",
+      "metadata": {
+        "document_id": "TS029",
+        "activity_id": "MIA06",
+        "name": "Phillip and Patricia Frost Museum of Science",
+        "destination": "Miami",
+        "country": "USA",
+        "category": "science",
+        "setting": "mixed",
+        "source_url": "https://www.miamiandbeaches.com/l/attractions/phillip-and-patricia-frost-museum-of-science/3004",
+        "retrieval_date": "2026-12-19",
+        "currency": "USD",
+        "title": "Phillip and Patricia Frost Museum of Science | Miami & Miami Beach",
+        "chunk_id": "TS029-000",
+        "token_count": 47,
+        "overlap_tokens": 0,
+        "content_hash": "dbe679862cdbb609a063ed6c7370954591672417e70b250cc0390282dd9d28ef"
+      },
+      "semantic_rank": 2,
+      "semantic_score": 0.36913490295410156,
+      "rrf_rank": 2,
+      "evidence": {
+        "family_evidence": "unknown",
+        "weather_inference": "Check which sections are sheltered before relying on this option",
+        "budget_status": "not_requested",
+        "adult_price": "From 29.95",
+        "child_price": "From 24.95 (4–11), free through 3",
+        "supporting_document_ids": [
+          "TS006",
+          "TS029"
+        ],
+        "supporting_urls": [
+          "https://www.frostscience.org/plan-your-day/",
+          "https://www.miamiandbeaches.com/l/attractions/phillip-and-patricia-frost-museum-of-science/3004"
+        ]
+      },
+      "preference": 3,
+      "ordering_score": 0.02193548387096774,
+      "final_rank": 2
+    },
+    {
+      "rrf": 0.015384615384615385,
+      "chunk_id": "TS007-000",
+      "text": "# Pérez Art Museum Miami (Miami, USA)\n## Visit | Pérez Art Museum Miami\nMuseum tours cover artworks, sculpture and architecture. Options include Spanish-language tours. Admission is free Thursdays after 17:00.\nAdult price (USD): 18\nChild price (USD): 14 (7–18), free through 6\nOpening hours: Mon and Fri–Sun 11:00–18:00, Thu 11:00–21:00. Closed Tue–Wed.\nAccessibility: Free entry for visitors identifying as disabled and their caregiver.",
+      "metadata": {
+        "document_id": "TS007",
+        "activity_id": "MIA07",
+        "name": "Pérez Art Museum Miami",
+        "destination": "Miami",
+        "country": "USA",
+        "category": "art",
+        "setting": "indoor",
+        "source_url": "https://www.pamm.org/en/visit/",
+        "retrieval_date": "2026-12-19",
+        "currency": "USD",
+        "title": "Visit | Pérez Art Museum Miami",
+        "chunk_id": "TS007-000",
+        "token_count": 117,
+        "overlap_tokens": 0,
+        "content_hash": "116dc781bb8151d5a5567bed3a2d47a0289145e1e66e0d60bff58324f6f38e3d"
+      },
+      "semantic_rank": 5,
+      "semantic_score": 0.3050194978713989,
+      "rrf_rank": 5,
+      "evidence": {
+        "family_evidence": "unknown",
+        "weather_inference": "Candidate for rain or heat",
+        "budget_status": "not_requested",
+        "adult_price": "18",
+        "child_price": "14 (7–18), free through 6",
+        "supporting_document_ids": [
+          "TS007"
+        ],
+        "supporting_urls": [
+          "https://www.pamm.org/en/visit/"
+        ]
+      },
+      "preference": 3,
+      "ordering_score": 0.020923076923076923,
+      "final_rank": 3
+    },
+    {
+      "rrf": 0.014705882352941176,
+      "chunk_id": "TS032-000",
+      "text": "# Miami Children's Museum (Miami, USA)\n## Miami Children's Museum Tickets & Admissions Information\nFlorida residents need state ID for the resident rate.\nAge restrictions: No unaccompanied adults or children in exhibits.\nAdult price (USD): 26 general, 20 Florida residents with ID\nChild price (USD): Under 12 months free. General rate 26, Florida resident rate 20 with ID.",
+      "metadata": {
+        "document_id": "TS032",
+        "activity_id": "MIA05",
+        "name": "Miami Children's Museum",
+        "destination": "Miami",
+        "country": "USA",
+        "category": "children",
+        "setting": "indoor",
+        "source_url": "https://www.miamichildrensmuseum.org/tickets-admissions",
+        "retrieval_date": "2026-12-19",
+        "currency": "USD",
+        "title": "Miami Children's Museum Tickets & Admissions Information",
+        "chunk_id": "TS032-000",
+        "token_count": 85,
+        "overlap_tokens": 0,
+        "content_hash": "7e79ddd8a010f739b3311e2b699dbd5c8bde9289d195297ce085343ad5b80d76"
+      },
+      "semantic_rank": 8,
+      "semantic_score": 0.2632206678390503,
+      "rrf_rank": 8,
+      "evidence": {
+        "family_evidence": "Designed for children, especially toddlers through elementary school.",
+        "weather_inference": "Candidate for rain or heat",
+        "budget_status": "not_requested",
+        "adult_price": "26 general, 20 Florida residents with ID",
+        "child_price": "Under 12 months free. General rate 26, Florida resident rate 20 with ID.",
+        "supporting_document_ids": [
+          "TS005",
+          "TS032"
+        ],
+        "supporting_urls": [
+          "https://www.miamichildrensmuseum.org/plan-your-visit",
+          "https://www.miamichildrensmuseum.org/tickets-admissions"
+        ]
+      },
+      "preference": 3,
+      "ordering_score": 0.019999999999999997,
+      "final_rank": 4
+    },
+    {
+      "rrf": 0.014492753623188406,
+      "chunk_id": "TS030-000",
+      "text": "# Museum of Miami (Miami, USA)\n## About the Museum | Museum of Miami\nHistoryMiami Museum became Museum of Miami on May 7, 2026. The institution began as a regional historical association in 1940.",
+      "metadata": {
+        "document_id": "TS030",
+        "activity_id": "MIA30",
+        "name": "Museum of Miami",
+        "destination": "Miami",
+        "country": "USA",
+        "category": "history",
+        "setting": "indoor",
+        "source_url": "https://museumofmiami.org/about-us/about-the-museum/",
+        "retrieval_date": "2026-12-19",
+        "currency": "USD",
+        "title": "About the Museum | Museum of Miami",
+        "chunk_id": "TS030-000",
+        "token_count": 46,
+        "overlap_tokens": 0,
+        "content_hash": "caa6251bd375deebf0b79d7a30eb602912412040f233eff2b219cf1cfb9a7f9f"
+      },
+      "semantic_rank": 9,
+      "semantic_score": 0.19971859455108643,
+      "rrf_rank": 9,
+      "evidence": {
+        "family_evidence": "unknown",
+        "weather_inference": "Candidate for rain or heat",
+        "budget_status": "not_requested",
+        "adult_price": "15 (groups up to 9)",
+        "child_price": "8 (6–12), free under 6 (groups up to 9)",
+        "supporting_document_ids": [
+          "TS030",
+          "TS033"
+        ],
+        "supporting_urls": [
+          "https://museumofmiami.org/about-us/about-the-museum/",
+          "https://museumofmiami.org/plan-your-visit/"
+        ]
+      },
+      "preference": 3,
+      "ordering_score": 0.01971014492753623,
+      "final_rank": 5
+    }
+  ],
+  "retrieval_method": "MiniLM + BM25 + RRF",
+  "retrieval_rankings": [
+    {
+      "chunk_id": "TS005-000",
+      "semantic_rank": 1,
+      "bm25_rank": 1,
+      "rrf_rank": 1,
+      "rrf": 0.03278688524590164,
+      "final_rank": 1
+    },
+    {
+      "chunk_id": "TS029-000",
+      "semantic_rank": 2,
+      "bm25_rank": null,
+      "rrf_rank": 2,
+      "rrf": 0.016129032258064516,
+      "final_rank": 2
+    },
+    {
+      "chunk_id": "TS007-000",
+      "semantic_rank": 5,
+      "bm25_rank": null,
+      "rrf_rank": 5,
+      "rrf": 0.015384615384615385,
+      "final_rank": 3
+    },
+    {
+      "chunk_id": "TS032-000",
+      "semantic_rank": 8,
+      "bm25_rank": null,
+      "rrf_rank": 8,
+      "rrf": 0.014705882352941176,
+      "final_rank": 4
+    },
+    {
+      "chunk_id": "TS030-000",
+      "semantic_rank": 9,
+      "bm25_rank": null,
+      "rrf_rank": 9,
+      "rrf": 0.014492753623188406,
+      "final_rank": 5
+    }
+  ],
+  "fallback": true,
+  "reason": "api_error",
+  "retrieval_ms": 68.001,
+  "generation_ms": 92.153,
+  "model": null,
+  "token_usage": null,
+  "cost_usd": null,
+  "total_ms": 167.051,
+  "id": "Q05",
+  "kind": "API error",
+  "ms": 170.05229997448623,
+  "call": {
+    "model": "liquid/lfm-3-1.7b:free",
+    "error": 429
+  },
+  "passed": null,
+  "checks": [],
+  "fingerprint": "ff3ec076a4742918541158b562332430307d7425ab4a539d70d901d1f4fbaf5d",
+  "catalog": "https://openrouter.ai/api/v1/models",
+  "price": {
+    "prompt": "0",
+    "completion": "0"
+  },
+  "timestamp": "2026-12-20T06:00:02.945803+00:00"
+}

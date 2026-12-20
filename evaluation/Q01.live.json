@@ -1,0 +1,310 @@
+{
+  "question": "What indoor activities are available for children in Vancouver?",
+  "destination": "Vancouver",
+  "preferences": {
+    "name": null,
+    "family": true,
+    "weather": "",
+    "indoor": true,
+    "child_price": true,
+    "adult_price": false,
+    "setting": null,
+    "category": null,
+    "price": false,
+    "budget": null,
+    "strict": false,
+    "currency": "CAD",
+    "topics": [],
+    "hours": false,
+    "educational": false,
+    "age_request": []
+  },
+  "answer": "Generation is unavailable. Please try again later.",
+  "recommended_activities": [],
+  "recommendation_rationale": [],
+  "citations": [],
+  "retrieved_chunks": [
+    {
+      "rrf": 0.032266458495966696,
+      "chunk_id": "TS003-000",
+      "text": "# Museum of Vancouver (Vancouver, Canada)\n## Hours & Admission — MOV | Museum of Vancouver\nA combined Vanier Park pass covers this museum, the space centre and the maritime museum. Regular ticket sales end 30 minutes before closing.\nFamily friendliness: Family admission offer.\nAdult price (CAD): 24 (18+), GST included, online fee extra\nChild price (CAD): Up to six accompanied children 12 or younger free per adult for friends/family. Additional children and youth 13–18 pay 19.\nOpening hours: Sun–Wed 10:00–17:00, Thu–Sat 10:00–20:00. Closed Dec 25. Shorter hours Dec 24, 26, 31 and Jan 1.",
+      "metadata": {
+        "document_id": "TS003",
+        "activity_id": "VAN03",
+        "name": "Museum of Vancouver",
+        "destination": "Vancouver",
+        "country": "Canada",
+        "category": "history",
+        "setting": "indoor",
+        "source_url": "https://museumofvancouver.ca/museum-hours-and-admission/",
+        "retrieval_date": "2026-12-19",
+        "currency": "CAD",
+        "title": "Hours & Admission — MOV | Museum of Vancouver",
+        "chunk_id": "TS003-000",
+        "token_count": 151,
+        "overlap_tokens": 0,
+        "content_hash": "f21593eed24cce5cd75692b24fa1b509dc4e5058b93ebe2f818db7e465583928"
+      },
+      "semantic_rank": 3,
+      "semantic_score": 0.4217112064361572,
+      "bm25_rank": 1,
+      "bm25_score": 0.8359245876691618,
+      "rrf_rank": 1,
+      "evidence": {
+        "family_evidence": "Family admission offer.",
+        "weather_inference": "Candidate for rain or heat",
+        "budget_status": "not_requested",
+        "adult_price": "24 (18+), GST included, online fee extra",
+        "child_price": "Up to six accompanied children 12 or younger free per adult for friends/family. Additional children and youth 13–18 pay 19.",
+        "supporting_document_ids": [
+          "TS003"
+        ],
+        "supporting_urls": [
+          "https://museumofvancouver.ca/museum-hours-and-admission/"
+        ]
+      },
+      "preference": 4,
+      "ordering_score": 0.04775435857403071,
+      "final_rank": 1
+    },
+    {
+      "rrf": 0.031754032258064516,
+      "chunk_id": "TS002-000",
+      "text": "# Vancouver Art Gallery (Vancouver, Canada)\n## Visit the Vancouver Art Gallery\nGallery tours explore the cultural background of works on display. The first Friday of each month has free admission from 16:00 to 20:00.\nAdult price (CAD): 35 non-BC residents, 29 BC residents\nChild price (CAD): Free through age 18\nOpening hours: Wed–Mon 10:00–17:00, Fri until 20:00. Closed Tue. Holiday exceptions.\nAccessibility: Free admission for an attendant assisting a visitor with a disability.",
+      "metadata": {
+        "document_id": "TS002",
+        "activity_id": "VAN02",
+        "name": "Vancouver Art Gallery",
+        "destination": "Vancouver",
+        "country": "Canada",
+        "category": "art",
+        "setting": "indoor",
+        "source_url": "https://www.vanartgallery.bc.ca/visit/",
+        "retrieval_date": "2026-12-19",
+        "currency": "CAD",
+        "title": "Visit the Vancouver Art Gallery",
+        "chunk_id": "TS002-000",
+        "token_count": 114,
+        "overlap_tokens": 0,
+        "content_hash": "d1ab0f7a559d7fb2a72af1ba09285b08ce0b693f051c2be8b96307d4f399043a"
+      },
+      "semantic_rank": 4,
+      "semantic_score": 0.40597450733184814,
+      "bm25_rank": 2,
+      "bm25_score": 0.6979554160413934,
+      "rrf_rank": 3,
+      "evidence": {
+        "family_evidence": "unknown",
+        "weather_inference": "Candidate for rain or heat",
+        "budget_status": "not_requested",
+        "adult_price": "35 non-BC residents, 29 BC residents",
+        "child_price": "Free through age 18",
+        "supporting_document_ids": [
+          "TS002"
+        ],
+        "supporting_urls": [
+          "https://www.vanartgallery.bc.ca/visit/"
+        ]
+      },
+      "preference": 3,
+      "ordering_score": 0.04318548387096774,
+      "final_rank": 2
+    },
+    {
+      "rrf": 0.032018442622950824,
+      "chunk_id": "TS027-000",
+      "text": "# Science World (Vancouver, Canada)\n## Science World | Destination Vancouver\nInteractive exhibits span indoor and outdoor spaces. Visitors can watch live science demonstrations.\nAccessibility: Wheelchair access, accessible washroom and parking.",
+      "metadata": {
+        "document_id": "TS027",
+        "activity_id": "VAN27",
+        "name": "Science World",
+        "destination": "Vancouver",
+        "country": "Canada",
+        "category": "science",
+        "setting": "mixed",
+        "source_url": "https://www.destinationvancouver.com/things-to-do/listings/science-world",
+        "retrieval_date": "2026-12-19",
+        "currency": "CAD",
+        "title": "Science World | Destination Vancouver",
+        "chunk_id": "TS027-000",
+        "token_count": 43,
+        "overlap_tokens": 0,
+        "content_hash": "6b12b581a6f91f31f9e86f28394e5eea081e00d98a45d2a914effaa50cd8a8bc"
+      },
+      "semantic_rank": 1,
+      "semantic_score": 0.5483982563018799,
+      "bm25_rank": 4,
+      "bm25_score": 0.6177108313329632,
+      "rrf_rank": 2,
+      "evidence": {
+        "family_evidence": "unknown",
+        "weather_inference": "Check which sections are sheltered before relying on this option",
+        "budget_status": "not_requested",
+        "adult_price": "unknown",
+        "child_price": "unknown",
+        "supporting_document_ids": [
+          "TS027"
+        ],
+        "supporting_urls": [
+          "https://www.destinationvancouver.com/things-to-do/listings/science-world"
+        ]
+      },
+      "preference": 2,
+      "ordering_score": 0.03970286885245902,
+      "final_rank": 3
+    },
+    {
+      "rrf": 0.030798389007344232,
+      "chunk_id": "TS015-000",
+      "text": "# Bloedel Conservatory (Vancouver, Canada)\n## Bloedel Conservatory is an exotic blend of colours, sights, and sounds | City of Vancouver\nTropical and subtropical plants share the conservatory with parrots and koi. A scavenger hunt is available at entry.",
+      "metadata": {
+        "document_id": "TS015",
+        "activity_id": "VAN15",
+        "name": "Bloedel Conservatory",
+        "destination": "Vancouver",
+        "country": "Canada",
+        "category": "nature",
+        "setting": "indoor",
+        "source_url": "https://vancouver.ca/parks-recreation-culture/bloedel-conservatory-what-to-see.aspx",
+        "retrieval_date": "2026-12-19",
+        "currency": "CAD",
+        "title": "Bloedel Conservatory is an exotic blend of colours, sights, and sounds | City of Vancouver",
+        "chunk_id": "TS015-000",
+        "token_count": 57,
+        "overlap_tokens": 0,
+        "content_hash": "1faf9b9ec5f7ab187357b88a0ab8f31b4ad1bf2b7e23b3367443fb34d5cdad29"
+      },
+      "semantic_rank": 7,
+      "semantic_score": 0.3710330128669739,
+      "bm25_rank": 3,
+      "bm25_score": 0.6358521185967801,
+      "rrf_rank": 4,
+      "evidence": {
+        "family_evidence": "unknown",
+        "weather_inference": "Candidate for rain or heat",
+        "budget_status": "not_requested",
+        "adult_price": "unknown",
+        "child_price": "unknown",
+        "supporting_document_ids": [
+          "TS015"
+        ],
+        "supporting_urls": [
+          "https://vancouver.ca/parks-recreation-culture/bloedel-conservatory-what-to-see.aspx"
+        ]
+      },
+      "preference": 2,
+      "ordering_score": 0.03819000236910685,
+      "final_rank": 4
+    },
+    {
+      "rrf": 0.030309988518943745,
+      "chunk_id": "TS024-000",
+      "text": "# Museum of Anthropology at UBC (Vancouver, Canada)\n## Museum of Anthropology at UBC | Destination Vancouver\nSee Bill Reid’s carving The Raven and the First Men, European ceramics and outdoor Haida houses.\nAdult price (CAD): 26 (19–64)\nChild price (CAD): 13 (6–18), free through 5\nOpening hours: 10:00–17:00, Thu until 21:00. Closed Mondays Oct 15–May 15.\nAccessibility: Wheelchair access, accessible washroom and parking.",
+      "metadata": {
+        "document_id": "TS024",
+        "activity_id": "VAN24",
+        "name": "Museum of Anthropology at UBC",
+        "destination": "Vancouver",
+        "country": "Canada",
+        "category": "culture",
+        "setting": "mixed",
+        "source_url": "https://www.destinationvancouver.com/things-to-do/listings/museum-of-anthropology-at-ubc",
+        "retrieval_date": "2026-12-19",
+        "currency": "CAD",
+        "title": "Museum of Anthropology at UBC | Destination Vancouver",
+        "chunk_id": "TS024-000",
+        "token_count": 111,
+        "overlap_tokens": 0,
+        "content_hash": "6a921c884d476840b4c84d244facd11f091046dff6837d0d35814af26b5baa27"
+      },
+      "semantic_rank": 5,
+      "semantic_score": 0.3728940486907959,
+      "bm25_rank": 7,
+      "bm25_score": 0.3243940585028649,
+      "rrf_rank": 5,
+      "evidence": {
+        "family_evidence": "unknown",
+        "weather_inference": "Check which sections are sheltered before relying on this option",
+        "budget_status": "not_requested",
+        "adult_price": "26 (19–64)",
+        "child_price": "13 (6–18), free through 5",
+        "supporting_document_ids": [
+          "TS024"
+        ],
+        "supporting_urls": [
+          "https://www.destinationvancouver.com/things-to-do/listings/museum-of-anthropology-at-ubc"
+        ]
+      },
+      "preference": 2,
+      "ordering_score": 0.03758438576349024,
+      "final_rank": 5
+    }
+  ],
+  "retrieval_method": "MiniLM + BM25 + RRF",
+  "retrieval_rankings": [
+    {
+      "chunk_id": "TS003-000",
+      "semantic_rank": 3,
+      "bm25_rank": 1,
+      "rrf_rank": 1,
+      "rrf": 0.032266458495966696,
+      "final_rank": 1
+    },
+    {
+      "chunk_id": "TS002-000",
+      "semantic_rank": 4,
+      "bm25_rank": 2,
+      "rrf_rank": 3,
+      "rrf": 0.031754032258064516,
+      "final_rank": 2
+    },
+    {
+      "chunk_id": "TS027-000",
+      "semantic_rank": 1,
+      "bm25_rank": 4,
+      "rrf_rank": 2,
+      "rrf": 0.032018442622950824,
+      "final_rank": 3
+    },
+    {
+      "chunk_id": "TS015-000",
+      "semantic_rank": 7,
+      "bm25_rank": 3,
+      "rrf_rank": 4,
+      "rrf": 0.030798389007344232,
+      "final_rank": 4
+    },
+    {
+      "chunk_id": "TS024-000",
+      "semantic_rank": 5,
+      "bm25_rank": 7,
+      "rrf_rank": 5,
+      "rrf": 0.030309988518943745,
+      "final_rank": 5
+    }
+  ],
+  "fallback": true,
+  "reason": "api_error",
+  "retrieval_ms": 51.367,
+  "generation_ms": 2513.161,
+  "model": null,
+  "token_usage": null,
+  "cost_usd": null,
+  "total_ms": 2571.811,
+  "id": "Q01",
+  "kind": "API error",
+  "ms": 2575.1494000433013,
+  "call": {
+    "model": "liquid/lfm-3-1.7b:free",
+    "error": "LengthFinishReasonError"
+  },
+  "passed": null,
+  "checks": [],
+  "fingerprint": "ff3ec076a4742918541158b562332430307d7425ab4a539d70d901d1f4fbaf5d",
+  "catalog": "https://openrouter.ai/api/v1/models",
+  "price": {
+    "prompt": "0",
+    "completion": "0"
+  },
+  "timestamp": "2026-12-20T06:00:02.750748+00:00"
+}

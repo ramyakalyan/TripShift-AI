@@ -1,0 +1,49 @@
+id,split,category,question,method,expected,retrieved,ms,precision,recall,hit,mrr
+Q01,development,Family,What indoor activities are available for children in Vancouver?,Keyword,TS002 TS003 TS015,TS003 TS002 TS015 TS027 TS004,0.2471000188961625,0.6,,1,1.0
+Q01,development,Family,What indoor activities are available for children in Vancouver?,Semantic,TS002 TS003 TS015,TS027 TS026 TS003 TS002 TS024,15.376199968159199,0.4,,1,0.3333333333333333
+Q01,development,Family,What indoor activities are available for children in Vancouver?,Hybrid,TS002 TS003 TS015,TS003 TS002 TS027 TS015 TS024,17.595000099390745,0.6,,1,1.0
+Q02,development,Semantic,Where can children learn about science in Miami?,Keyword,TS006 TS029,TS029 TS006 TS032 TS005 TS022,0.20990008488297462,0.4,1.0,1,1.0
+Q02,development,Semantic,Where can children learn about science in Miami?,Semantic,TS006 TS029,TS005 TS029 TS033 TS022 TS032,11.549299932084978,0.2,0.5,1,0.5
+Q02,development,Semantic,Where can children learn about science in Miami?,Hybrid,TS006 TS029,TS029 TS006,13.110199943184853,0.4,1.0,1,1.0
+Q03,development,Factual,Tell me about Vancouver Aquarium.,Keyword,TS001 TS026,TS026 TS001,0.16649998724460602,0.4,1.0,1,1.0
+Q03,development,Factual,Tell me about Vancouver Aquarium.,Semantic,TS001 TS026,TS026 TS001 TS015 TS003 TS011,12.63070001732558,0.4,1.0,1,1.0
+Q03,development,Factual,Tell me about Vancouver Aquarium.,Hybrid,TS001 TS026,TS026 TS001,13.399900053627789,0.4,1.0,1,1.0
+Q04,development,Semantic,What educational attractions are available in Vancouver?,Keyword,TS027 TS024 TS002 TS015 TS026,,0.1583000412210822,0.0,,0,0
+Q04,development,Semantic,What educational attractions are available in Vancouver?,Semantic,TS027 TS024 TS002 TS015 TS026,TS027 TS003 TS002 TS016 TS026,17.30079995468259,0.6,,1,1.0
+Q04,development,Semantic,What educational attractions are available in Vancouver?,Hybrid,TS027 TS024 TS002 TS015 TS026,TS027 TS003 TS002 TS016 TS026,19.076200085692108,0.6,,1,1.0
+Q05,development,Weather,What can a family do in Miami during heavy rain?,Keyword,TS005 TS007 TS033,TS005,0.19699998665601015,0.2,,1,1.0
+Q05,development,Weather,What can a family do in Miami during heavy rain?,Semantic,TS005 TS007 TS033,TS005 TS029 TS033 TS031 TS007,14.634199906140566,0.6,,1,1.0
+Q05,development,Weather,What can a family do in Miami during heavy rain?,Hybrid,TS005 TS007 TS033,TS005 TS029 TS007 TS032 TS030,16.61789999343455,0.4,,1,1.0
+Q06,development,Weather,Suggest indoor alternatives to outdoor activities in Vancouver during snow.,Keyword,TS002 TS003 TS004 TS015,,0.14489993918687105,0.0,0.0,0,0
+Q06,development,Weather,Suggest indoor alternatives to outdoor activities in Vancouver during snow.,Semantic,TS002 TS003 TS004 TS015,,0.000700005330145359,0.0,0.0,0,0
+Q06,development,Weather,Suggest indoor alternatives to outdoor activities in Vancouver during snow.,Hybrid,TS002 TS003 TS004 TS015,,0.5134000675752759,0.0,0.0,0,0
+Q07,development,Family,Which Miami activities are appropriate for six-year-old children?,Keyword,TS005 TS021 TS006 TS007 TS008 TS033,TS021 TS032 TS005 TS022 TS008,0.2750999992713332,0.6,,1,1.0
+Q07,development,Family,Which Miami activities are appropriate for six-year-old children?,Semantic,TS005 TS021 TS006 TS007 TS008 TS033,TS005 TS020 TS033 TS032 TS018,16.444800072349608,0.4,,1,1.0
+Q07,development,Family,Which Miami activities are appropriate for six-year-old children?,Hybrid,TS005 TS021 TS006 TS007 TS008 TS033,,17.826100112870336,0.0,,0,0
+Q08,development,Semantic,Where can children learn about marine animals in Vancouver?,Keyword,TS026,TS026 TS003 TS001 TS024 TS002,0.24899991694837809,0.2,1.0,1,1.0
+Q08,development,Semantic,Where can children learn about marine animals in Vancouver?,Semantic,TS026,TS026 TS001 TS003 TS024 TS027,14.2427000682801,0.2,1.0,1,1.0
+Q08,development,Semantic,Where can children learn about marine animals in Vancouver?,Hybrid,TS026,TS026,15.742099960334599,0.2,1.0,1,1.0
+Q10,development,Pricing,Which attractions in Miami have verified free admission for all visitors?,Keyword,TS022,TS006 TS022,0.5122000584378839,0.2,1.0,1,0.5
+Q10,development,Pricing,Which attractions in Miami have verified free admission for all visitors?,Semantic,TS022,TS022 TS029 TS018 TS031 TS020,17.28000002913177,0.2,1.0,1,1.0
+Q10,development,Pricing,Which attractions in Miami have verified free admission for all visitors?,Hybrid,TS022,,19.1516000777483,0.0,0.0,0,0
+Q11,development,Recommendations,What indoor activities are available in Miami?,Keyword,TS005 TS007 TS030 TS032 TS033,TS030 TS029 TS005 TS032 TS033,0.14809996355324984,0.8,0.8,1,1.0
+Q11,development,Recommendations,What indoor activities are available in Miami?,Semantic,TS005 TS007 TS030 TS032 TS033,TS005 TS033 TS031 TS029 TS007,11.371000087819993,0.6,0.6,1,1.0
+Q11,development,Recommendations,What indoor activities are available in Miami?,Hybrid,TS005 TS007 TS030 TS032 TS033,TS005 TS030 TS007 TS029 TS033,13.228599913418293,0.8,0.8,1,1.0
+Q12,development,Pricing,Which Vancouver museums have adult admission up to CAD 25?,Keyword,TS003,TS003 TS002 TS001,0.33740000799298286,0.2,1.0,1,1.0
+Q12,development,Pricing,Which Vancouver museums have adult admission up to CAD 25?,Semantic,TS003,TS003 TS002 TS001 TS026 TS027,17.30820001102984,0.2,1.0,1,1.0
+Q12,development,Pricing,Which Vancouver museums have adult admission up to CAD 25?,Hybrid,TS003,TS003,19.25070001743734,0.2,1.0,1,1.0
+Q22,held-out,Factual,Which Miami park has a designated dog beach between lifeguard towers 2 and 3?,Keyword,TS017,TS017 TS018 TS029 TS019 TS008,0.44460000935941935,0.2,1.0,1,1.0
+Q22,held-out,Factual,Which Miami park has a designated dog beach between lifeguard towers 2 and 3?,Semantic,TS017,TS017 TS019 TS020 TS018 TS022,19.98240000102669,0.2,1.0,1,1.0
+Q22,held-out,Factual,Which Miami park has a designated dog beach between lifeguard towers 2 and 3?,Hybrid,TS017,TS017 TS018 TS019 TS029 TS020,22.09510002285242,0.2,1.0,1,1.0
+Q23,held-out,Semantic,Where in Vancouver can I see parrots and tropical plants together?,Keyword,TS015,TS015 TS011,0.25400007143616676,0.2,1.0,1,1.0
+Q23,held-out,Semantic,Where in Vancouver can I see parrots and tropical plants together?,Semantic,TS015,TS015 TS011 TS026 TS016 TS024,18.30979995429516,0.2,1.0,1,1.0
+Q23,held-out,Semantic,Where in Vancouver can I see parrots and tropical plants together?,Hybrid,TS015,TS015 TS011,19.821900059469044,0.2,1.0,1,1.0
+Q24,held-out,Pricing,What is the child admission price at Zoo Miami?,Keyword,TS008,TS008 TS006 TS007 TS032 TS022,0.3046999918296933,0.2,1.0,1,1.0
+Q24,held-out,Pricing,What is the child admission price at Zoo Miami?,Semantic,TS008,TS008 TS032 TS006 TS033 TS007,18.329699989408255,0.2,1.0,1,1.0
+Q24,held-out,Pricing,What is the child admission price at Zoo Miami?,Hybrid,TS008,TS008,19.312999909743667,0.2,1.0,1,1.0
+Q25,held-out,Factual,Which Vancouver museum displays Bill Reid’s carving The Raven and the First Men?,Keyword,TS024,TS024 TS016 TS013 TS002 TS003,0.6818999536335468,0.2,1.0,1,1.0
+Q25,held-out,Factual,Which Vancouver museum displays Bill Reid’s carving The Raven and the First Men?,Semantic,TS024,TS024 TS003 TS002 TS015 TS016,18.385700066573918,0.2,1.0,1,1.0
+Q25,held-out,Factual,Which Vancouver museum displays Bill Reid’s carving The Raven and the First Men?,Hybrid,TS024,TS024 TS003,20.86730010341853,0.2,1.0,1,1.0
+Q26,held-out,Semantic,Which Miami park offers birdwatching near the Oleta River?,Keyword,TS020,TS020 TS018 TS017 TS019 TS021,0.33740000799298286,0.2,1.0,1,1.0
+Q26,held-out,Semantic,Which Miami park offers birdwatching near the Oleta River?,Semantic,TS020,TS020 TS017 TS022 TS008 TS018,18.605399993248284,0.2,1.0,1,1.0
+Q26,held-out,Semantic,Which Miami park offers birdwatching near the Oleta River?,Hybrid,TS020,TS020 TS017 TS018 TS019 TS021,20.86550008971244,0.2,1.0,1,1.0

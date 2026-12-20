@@ -1,0 +1,11 @@
+id,question,answer,expected,facts,proposal,relevance_0_to_2,notes
+Q25,Which Vancouver museum displays Bill Reid’s carving The Raven and the First Men?,"**Museum of Anthropology at UBC** [1](https://www.destinationvancouver.com/things-to-do/listings/museum-of-anthropology-at-ubc)
+
+Suggestion — Consider this option for the experience described below. [1](https://www.destinationvancouver.com/things-to-do/listings/museum-of-anthropology-at-ubc)
+
+- See Bill Reid’s carving The Raven and the First Men, European ceramics and outdoor Haida houses. [1](https://www.destinationvancouver.com/things-to-do/listings/museum-of-anthropology-at-ubc)",Name the museum.,Museum of Anthropology at UBC displays the carving.,AI estimate 2/2 · Names the requested place and ties it directly to the requested feature.,,
+Q26,Which Miami park offers birdwatching near the Oleta River?,"**Greynolds Park** [1](https://www.miamidade.gov/global/recreation/park/greynolds-park.page)
+
+Suggestion — Consider this option for the experience described below. [1](https://www.miamidade.gov/global/recreation/park/greynolds-park.page)
+
+- Walking trails and picnic areas offer birdwatching near the Oleta River. [1](https://www.miamidade.gov/global/recreation/park/greynolds-park.page)",Identify Greynolds Park.,Greynolds Park offers birdwatching trails.,AI estimate 2/2 · Names the requested place and ties it directly to the requested feature.,,

@@ -1,0 +1,34 @@
+id,split,category,question,method,expected,retrieved,ms,precision,recall,hit,mrr
+Q01,development,Family,What indoor activities are available for children in Vancouver?,Before,TS002 TS003 TS015,TS003 TS002 TS027 TS015 TS024,17.595000099390745,0.6,,1,1.0
+Q02,development,Semantic,Where can children learn about science in Miami?,Before,TS006 TS029,TS029 TS006,13.110199943184853,0.4,1.0,1,1.0
+Q03,development,Factual,Tell me about Vancouver Aquarium.,Before,TS001 TS026,TS026 TS001,13.399900053627789,0.4,1.0,1,1.0
+Q04,development,Semantic,What educational attractions are available in Vancouver?,Before,TS027 TS024 TS002 TS015 TS026,TS027 TS003 TS002 TS016 TS026,19.076200085692108,0.6,,1,1.0
+Q05,development,Weather,What can a family do in Miami during heavy rain?,Before,TS005 TS007 TS033,TS005 TS029 TS007 TS032 TS030,16.61789999343455,0.4,,1,1.0
+Q06,development,Weather,Suggest indoor alternatives to outdoor activities in Vancouver during snow.,Before,TS002 TS003 TS004 TS015,,0.5134000675752759,0.0,0.0,0,0
+Q07,development,Family,Which Miami activities are appropriate for six-year-old children?,Before,TS005 TS021 TS006 TS007 TS008 TS033,,17.826100112870336,0.0,,0,0
+Q08,development,Semantic,Where can children learn about marine animals in Vancouver?,Before,TS026,TS026,15.742099960334599,0.2,1.0,1,1.0
+Q10,development,Pricing,Which attractions in Miami have verified free admission for all visitors?,Before,TS022,,19.1516000777483,0.0,0.0,0,0
+Q11,development,Recommendations,What indoor activities are available in Miami?,Before,TS005 TS007 TS030 TS032 TS033,TS005 TS030 TS007 TS029 TS033,13.228599913418293,0.8,0.8,1,1.0
+Q12,development,Pricing,Which Vancouver museums have adult admission up to CAD 25?,Before,TS003,TS003,19.25070001743734,0.2,1.0,1,1.0
+Q01,development,Family,What indoor activities are available for children in Vancouver?,Repaired hybrid,TS002 TS003 TS015,TS003 TS002 TS027 TS015 TS024,22.13079994544387,0.6,,1,1.0
+Q01,development,Family,What indoor activities are available for children in Vancouver?,Semantic first,TS002 TS003 TS015,TS027 TS026 TS003 TS002 TS024,,0.4,,1,0.3333333333333333
+Q02,development,Semantic,Where can children learn about science in Miami?,Repaired hybrid,TS006 TS029,TS029 TS006,17.736800014972687,0.4,1.0,1,1.0
+Q02,development,Semantic,Where can children learn about science in Miami?,Semantic first,TS006 TS029,TS029 TS006,,0.4,1.0,1,1.0
+Q03,development,Factual,Tell me about Vancouver Aquarium.,Repaired hybrid,TS001 TS026,TS026 TS001,14.75239999126643,0.4,1.0,1,1.0
+Q03,development,Factual,Tell me about Vancouver Aquarium.,Semantic first,TS001 TS026,TS026 TS001,,0.4,1.0,1,1.0
+Q04,development,Semantic,What educational attractions are available in Vancouver?,Repaired hybrid,TS027 TS024 TS002 TS015 TS026,TS027 TS003 TS002 TS016 TS026,15.683600096963346,0.6,,1,1.0
+Q04,development,Semantic,What educational attractions are available in Vancouver?,Semantic first,TS027 TS024 TS002 TS015 TS026,TS027 TS003 TS002 TS016 TS026,,0.6,,1,1.0
+Q05,development,Weather,What can a family do in Miami during heavy rain?,Repaired hybrid,TS005 TS007 TS033,TS005 TS029 TS007 TS032 TS030,16.5007000323385,0.4,,1,1.0
+Q05,development,Weather,What can a family do in Miami during heavy rain?,Semantic first,TS005 TS007 TS033,TS005 TS029 TS033 TS007 TS031,,0.6,,1,1.0
+Q06,development,Weather,Suggest indoor alternatives to outdoor activities in Vancouver during snow.,Repaired hybrid,TS002 TS003 TS004 TS015,TS015 TS003 TS002 TS004 TS027,21.91770006902516,0.8,1.0,1,1.0
+Q06,development,Weather,Suggest indoor alternatives to outdoor activities in Vancouver during snow.,Semantic first,TS002 TS003 TS004 TS015,TS027 TS026 TS015 TS003 TS002,,0.6,0.75,1,0.3333333333333333
+Q07,development,Family,Which Miami activities are appropriate for six-year-old children?,Repaired hybrid,TS005 TS021 TS006 TS007 TS008 TS033,TS005 TS021 TS032 TS022 TS008,24.301900062710047,0.6,,1,1.0
+Q07,development,Family,Which Miami activities are appropriate for six-year-old children?,Semantic first,TS005 TS021 TS006 TS007 TS008 TS033,TS005 TS020 TS033 TS018 TS032,,0.4,,1,1.0
+Q08,development,Semantic,Where can children learn about marine animals in Vancouver?,Repaired hybrid,TS026,TS026,24.412900093011558,0.2,1.0,1,1.0
+Q08,development,Semantic,Where can children learn about marine animals in Vancouver?,Semantic first,TS026,TS026,,0.2,1.0,1,1.0
+Q10,development,Pricing,Which attractions in Miami have verified free admission for all visitors?,Repaired hybrid,TS022,TS022,21.125300088897347,0.2,1.0,1,1.0
+Q10,development,Pricing,Which attractions in Miami have verified free admission for all visitors?,Semantic first,TS022,TS022,,0.2,1.0,1,1.0
+Q11,development,Recommendations,What indoor activities are available in Miami?,Repaired hybrid,TS005 TS007 TS030 TS032 TS033,TS005 TS030 TS007 TS029 TS033,20.29680006671697,0.8,0.8,1,1.0
+Q11,development,Recommendations,What indoor activities are available in Miami?,Semantic first,TS005 TS007 TS030 TS032 TS033,TS005 TS033 TS031 TS029 TS007,,0.6,0.6,1,1.0
+Q12,development,Pricing,Which Vancouver museums have adult admission up to CAD 25?,Repaired hybrid,TS003,TS003,18.611100036650896,0.2,1.0,1,1.0
+Q12,development,Pricing,Which Vancouver museums have adult admission up to CAD 25?,Semantic first,TS003,TS003,,0.2,1.0,1,1.0

@@ -1,0 +1,23 @@
+id,split,category,question,method,expected,retrieved,ms,precision,recall,hit,mrr
+Q01,development,Family,What indoor activities are available for children in Vancouver?,Hybrid,TS002 TS003 TS015,TS003 TS002 TS027 TS015 TS024,14.533099951222539,0.6,,1,1.0
+Q01,development,Family,What indoor activities are available for children in Vancouver?,RRF 10,TS002 TS003 TS015,TS003 TS002 TS027 TS015 TS024,,0.6,,1,1.0
+Q02,development,Semantic,Where can children learn about science in Miami?,Hybrid,TS006 TS029,TS029 TS006,14.568299986422062,0.4,1.0,1,1.0
+Q02,development,Semantic,Where can children learn about science in Miami?,RRF 10,TS006 TS029,TS029 TS006,,0.4,1.0,1,1.0
+Q03,development,Factual,Tell me about Vancouver Aquarium.,Hybrid,TS001 TS026,TS026 TS001,21.024200017564,0.4,1.0,1,1.0
+Q03,development,Factual,Tell me about Vancouver Aquarium.,RRF 10,TS001 TS026,TS026 TS001,,0.4,1.0,1,1.0
+Q04,development,Semantic,What educational attractions are available in Vancouver?,Hybrid,TS027 TS024 TS002 TS015 TS026,TS027 TS003 TS002 TS016 TS026,18.316600006073713,0.6,,1,1.0
+Q04,development,Semantic,What educational attractions are available in Vancouver?,RRF 10,TS027 TS024 TS002 TS015 TS026,TS027 TS003 TS002 TS016 TS026,,0.6,,1,1.0
+Q05,development,Weather,What can a family do in Miami during heavy rain?,Hybrid,TS005 TS007 TS033,TS005 TS029 TS007 TS032 TS030,23.715700022876263,0.4,,1,1.0
+Q05,development,Weather,What can a family do in Miami during heavy rain?,RRF 10,TS005 TS007 TS033,TS005 TS029 TS033 TS007 TS031,,0.6,,1,1.0
+Q06,development,Weather,Suggest indoor alternatives to outdoor activities in Vancouver during snow.,Hybrid,TS002 TS003 TS004 TS015,,0.5831000162288547,0.0,0.0,0,0
+Q06,development,Weather,Suggest indoor alternatives to outdoor activities in Vancouver during snow.,RRF 10,TS002 TS003 TS004 TS015,,,0.0,0.0,0,0
+Q07,development,Family,Which Miami activities are appropriate for six-year-old children?,Hybrid,TS005 TS021 TS006 TS007 TS008 TS033,,22.863600053824484,0.0,,0,0
+Q07,development,Family,Which Miami activities are appropriate for six-year-old children?,RRF 10,TS005 TS021 TS006 TS007 TS008 TS033,,,0.0,,0,0
+Q08,development,Semantic,Where can children learn about marine animals in Vancouver?,Hybrid,TS026,TS026,18.02509999834001,0.2,1.0,1,1.0
+Q08,development,Semantic,Where can children learn about marine animals in Vancouver?,RRF 10,TS026,TS026,,0.2,1.0,1,1.0
+Q10,development,Pricing,Which attractions in Miami have verified free admission for all visitors?,Hybrid,TS022,,18.235799972899258,0.0,0.0,0,0
+Q10,development,Pricing,Which attractions in Miami have verified free admission for all visitors?,RRF 10,TS022,,,0.0,0.0,0,0
+Q11,development,Recommendations,What indoor activities are available in Miami?,Hybrid,TS005 TS007 TS030 TS032 TS033,TS005 TS030 TS007 TS029 TS033,18.041800009086728,0.8,0.8,1,1.0
+Q11,development,Recommendations,What indoor activities are available in Miami?,RRF 10,TS005 TS007 TS030 TS032 TS033,TS005 TS030 TS029 TS033 TS007,,0.8,0.8,1,1.0
+Q12,development,Pricing,Which Vancouver museums have adult admission up to CAD 25?,Hybrid,TS003,TS003,21.215899963863194,0.2,1.0,1,1.0
+Q12,development,Pricing,Which Vancouver museums have adult admission up to CAD 25?,RRF 10,TS003,TS003,,0.2,1.0,1,1.0

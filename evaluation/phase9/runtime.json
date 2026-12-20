@@ -1,0 +1,1123 @@
+{
+  "routes": {
+    "nvidia/nemotron-3.5-super-vl:free": {
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      },
+      "parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "response_format",
+        "seed",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ],
+      "limit": 3000
+    },
+    "liquid/lfm-3-1.7b:free": {
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      },
+      "parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logprobs",
+        "max_completion_tokens",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "limit": 2000
+    }
+  },
+  "requests": [
+    {
+      "question": "Which Vancouver museum displays Bill Reid’s carving The Raven and the First Men?",
+      "destination": "Vancouver",
+      "preferences": {
+        "name": null,
+        "family": false,
+        "weather": "",
+        "indoor": false,
+        "child_price": false,
+        "adult_price": false,
+        "setting": null,
+        "category": null,
+        "price": false,
+        "budget": null,
+        "strict": false,
+        "currency": "CAD",
+        "topics": [
+          "museum"
+        ],
+        "hours": false,
+        "educational": false,
+        "age_request": []
+      },
+      "answer": "**Museum of Anthropology at UBC** [1](https://www.destinationvancouver.com/things-to-do/listings/museum-of-anthropology-at-ubc)\n\nSuggestion — Consider this option for the experience described below. [1](https://www.destinationvancouver.com/things-to-do/listings/museum-of-anthropology-at-ubc)\n\n- See Bill Reid’s carving The Raven and the First Men, European ceramics and outdoor Haida houses. [1](https://www.destinationvancouver.com/things-to-do/listings/museum-of-anthropology-at-ubc)",
+      "recommended_activities": [
+        {
+          "name": "Museum of Anthropology at UBC",
+          "citation": "[1]",
+          "rationale": "Consider this option for the experience described below.",
+          "facts": [
+            "See Bill Reid’s carving The Raven and the First Men, European ceramics and outdoor Haida houses."
+          ],
+          "setting": "mixed",
+          "currency": "CAD"
+        }
+      ],
+      "recommendation_rationale": [
+        "Consider this option for the experience described below."
+      ],
+      "citations": [
+        {
+          "id": "[1]",
+          "title": "Museum of Anthropology at UBC | Destination Vancouver",
+          "source_url": "https://www.destinationvancouver.com/things-to-do/listings/museum-of-anthropology-at-ubc",
+          "document_id": "TS024",
+          "chunk_id": "TS024-000",
+          "retrieval_date": "2026-12-19"
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "rrf": 0.03278688524590164,
+          "chunk_id": "TS024-000",
+          "text": "# Museum of Anthropology at UBC (Vancouver, Canada)\n## Museum of Anthropology at UBC | Destination Vancouver\nSee Bill Reid’s carving The Raven and the First Men, European ceramics and outdoor Haida houses.\nAdult price (CAD): 26 (19–64)\nChild price (CAD): 13 (6–18), free through 5\nOpening hours: 10:00–17:00, Thu until 21:00. Closed Mondays Oct 15–May 15.\nAccessibility: Wheelchair access, accessible washroom and parking.",
+          "metadata": {
+            "document_id": "TS024",
+            "activity_id": "VAN24",
+            "name": "Museum of Anthropology at UBC",
+            "destination": "Vancouver",
+            "country": "Canada",
+            "category": "culture",
+            "setting": "mixed",
+            "source_url": "https://www.destinationvancouver.com/things-to-do/listings/museum-of-anthropology-at-ubc",
+            "retrieval_date": "2026-12-19",
+            "currency": "CAD",
+            "title": "Museum of Anthropology at UBC | Destination Vancouver",
+            "chunk_id": "TS024-000",
+            "token_count": 111,
+            "overlap_tokens": 0,
+            "content_hash": "6a921c884d476840b4c84d244facd11f091046dff6837d0d35814af26b5baa27"
+          },
+          "semantic_rank": 1,
+          "semantic_score": 0.7475930452346802,
+          "bm25_rank": 1,
+          "bm25_score": 14.279084925245305,
+          "rrf_rank": 1,
+          "evidence": {
+            "family_evidence": "unknown",
+            "weather_inference": "Check which sections are sheltered before relying on this option",
+            "budget_status": "not_requested",
+            "adult_price": "26 (19–64)",
+            "child_price": "13 (6–18), free through 5",
+            "supporting_document_ids": [
+              "TS024"
+            ],
+            "supporting_urls": [
+              "https://www.destinationvancouver.com/things-to-do/listings/museum-of-anthropology-at-ubc"
+            ]
+          },
+          "preference": 0,
+          "ordering_score": 0.03278688524590164,
+          "final_rank": 1
+        },
+        {
+          "rrf": 0.0315136476426799,
+          "chunk_id": "TS003-000",
+          "text": "# Museum of Vancouver (Vancouver, Canada)\n## Hours & Admission — MOV | Museum of Vancouver\nA combined Vanier Park pass covers this museum, the space centre and the maritime museum. Regular ticket sales end 30 minutes before closing.\nFamily friendliness: Family admission offer.\nAdult price (CAD): 24 (18+), GST included, online fee extra\nChild price (CAD): Up to six accompanied children 12 or younger free per adult for friends/family. Additional children and youth 13–18 pay 19.\nOpening hours: Sun–Wed 10:00–17:00, Thu–Sat 10:00–20:00. Closed Dec 25. Shorter hours Dec 24, 26, 31 and Jan 1.",
+          "metadata": {
+            "document_id": "TS003",
+            "activity_id": "VAN03",
+            "name": "Museum of Vancouver",
+            "destination": "Vancouver",
+            "country": "Canada",
+            "category": "history",
+            "setting": "indoor",
+            "source_url": "https://museumofvancouver.ca/museum-hours-and-admission/",
+            "retrieval_date": "2026-12-19",
+            "currency": "CAD",
+            "title": "Hours & Admission — MOV | Museum of Vancouver",
+            "chunk_id": "TS003-000",
+            "token_count": 151,
+            "overlap_tokens": 0,
+            "content_hash": "f21593eed24cce5cd75692b24fa1b509dc4e5058b93ebe2f818db7e465583928"
+          },
+          "semantic_rank": 2,
+          "semantic_score": 0.47882264852523804,
+          "bm25_rank": 5,
+          "bm25_score": 0.5677254074637336,
+          "rrf_rank": 2,
+          "evidence": {
+            "family_evidence": "Family admission offer.",
+            "weather_inference": "Candidate for rain or heat",
+            "budget_status": "not_requested",
+            "adult_price": "24 (18+), GST included, online fee extra",
+            "child_price": "Up to six accompanied children 12 or younger free per adult for friends/family. Additional children and youth 13–18 pay 19.",
+            "supporting_document_ids": [
+              "TS003"
+            ],
+            "supporting_urls": [
+              "https://museumofvancouver.ca/museum-hours-and-admission/"
+            ]
+          },
+          "preference": 0,
+          "ordering_score": 0.0315136476426799,
+          "final_rank": 2
+        }
+      ],
+      "retrieval_method": "MiniLM + BM25 + RRF",
+      "retrieval_rankings": [
+        {
+          "chunk_id": "TS024-000",
+          "semantic_rank": 1,
+          "bm25_rank": 1,
+          "rrf_rank": 1,
+          "rrf": 0.03278688524590164,
+          "final_rank": 1
+        },
+        {
+          "chunk_id": "TS003-000",
+          "semantic_rank": 2,
+          "bm25_rank": 5,
+          "rrf_rank": 2,
+          "rrf": 0.0315136476426799,
+          "final_rank": 2
+        }
+      ],
+      "fallback": false,
+      "reason": null,
+      "retrieval_ms": 19.655,
+      "generation_ms": 3904.609,
+      "model": "nvidia/nemotron-3.5-super-vl:free",
+      "token_usage": {
+        "input_tokens": 779,
+        "output_tokens": 394,
+        "total_tokens": 1173
+      },
+      "cost_usd": 0,
+      "attempts": [
+        {
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "limit": 3000,
+          "usage": {
+            "input_tokens": 779,
+            "output_tokens": 394,
+            "total_tokens": 1173
+          },
+          "cost": 0,
+          "status": "ok",
+          "ms": 3903.442
+        }
+      ],
+      "retrieval_only": false,
+      "total_ms": 3930.366,
+      "id": "Q25",
+      "ms": 3935.321099939756,
+      "checks": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "question": "Which Miami park offers birdwatching near the Oleta River?",
+      "destination": "Miami",
+      "preferences": {
+        "name": null,
+        "family": false,
+        "weather": "",
+        "indoor": false,
+        "child_price": false,
+        "adult_price": false,
+        "setting": null,
+        "category": null,
+        "price": false,
+        "budget": null,
+        "strict": false,
+        "currency": "USD",
+        "topics": [
+          "park"
+        ],
+        "hours": false,
+        "educational": false,
+        "age_request": []
+      },
+      "answer": "**Greynolds Park** [1](https://www.miamidade.gov/global/recreation/park/greynolds-park.page)\n\nSuggestion — Consider this option for the experience described below. [1](https://www.miamidade.gov/global/recreation/park/greynolds-park.page)\n\n- Walking trails and picnic areas offer birdwatching near the Oleta River. [1](https://www.miamidade.gov/global/recreation/park/greynolds-park.page)",
+      "recommended_activities": [
+        {
+          "name": "Greynolds Park",
+          "citation": "[1]",
+          "rationale": "Consider this option for the experience described below.",
+          "facts": [
+            "Walking trails and picnic areas offer birdwatching near the Oleta River."
+          ],
+          "setting": "outdoor",
+          "currency": "USD"
+        }
+      ],
+      "recommendation_rationale": [
+        "Consider this option for the experience described below."
+      ],
+      "citations": [
+        {
+          "id": "[1]",
+          "title": "Greynolds Park",
+          "source_url": "https://www.miamidade.gov/global/recreation/park/greynolds-park.page",
+          "document_id": "TS020",
+          "chunk_id": "TS020-000",
+          "retrieval_date": "2026-12-19"
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "rrf": 0.03278688524590164,
+          "chunk_id": "TS020-000",
+          "text": "# Greynolds Park (Miami, USA)\n## Greynolds Park\nWalking trails and picnic areas offer birdwatching near the Oleta River.\nFamily friendliness: Two playgrounds.\nAccessibility: Shelter 6 lower deck lacks wheelchair access.",
+          "metadata": {
+            "document_id": "TS020",
+            "activity_id": "MIA20",
+            "name": "Greynolds Park",
+            "destination": "Miami",
+            "country": "USA",
+            "category": "park",
+            "setting": "outdoor",
+            "source_url": "https://www.miamidade.gov/global/recreation/park/greynolds-park.page",
+            "retrieval_date": "2026-12-19",
+            "currency": "USD",
+            "title": "Greynolds Park",
+            "chunk_id": "TS020-000",
+            "token_count": 53,
+            "overlap_tokens": 0,
+            "content_hash": "a8fbd5948314671e32013795f2699c345b3509ceaf256d9e3bb1ba680d0ce506"
+          },
+          "semantic_rank": 1,
+          "semantic_score": 0.7407295107841492,
+          "bm25_rank": 1,
+          "bm25_score": 14.203362770751111,
+          "rrf_rank": 1,
+          "evidence": {
+            "family_evidence": "Two playgrounds.",
+            "weather_inference": "Weather-exposed. Prefer dry, mild conditions",
+            "budget_status": "not_requested",
+            "adult_price": "unknown",
+            "child_price": "unknown",
+            "supporting_document_ids": [
+              "TS020"
+            ],
+            "supporting_urls": [
+              "https://www.miamidade.gov/global/recreation/park/greynolds-park.page"
+            ]
+          },
+          "preference": 0,
+          "ordering_score": 0.03278688524590164,
+          "final_rank": 1
+        },
+        {
+          "rrf": 0.03200204813108039,
+          "chunk_id": "TS017-000",
+          "text": "# Haulover Park (Miami, USA)\n## Haulover Park\nThe oceanfront park has a dog park and a designated dog beach between lifeguard towers 2 and 3. Dog park and designated dog beach only, daily sunrise to sunset. General park hours unknown.",
+          "metadata": {
+            "document_id": "TS017",
+            "activity_id": "MIA17",
+            "name": "Haulover Park",
+            "destination": "Miami",
+            "country": "USA",
+            "category": "beach",
+            "setting": "outdoor",
+            "source_url": "https://www.miamidade.gov/global/recreation/park/haulover-park.page",
+            "retrieval_date": "2026-12-19",
+            "currency": "USD",
+            "title": "Haulover Park",
+            "chunk_id": "TS017-000",
+            "token_count": 55,
+            "overlap_tokens": 0,
+            "content_hash": "227f1228c98ba75e113326ca75085f3b5925ff09fbe1807935ea5653fee4a15c"
+          },
+          "semantic_rank": 2,
+          "semantic_score": 0.4973650574684143,
+          "bm25_rank": 3,
+          "bm25_score": 1.6598367582459475,
+          "rrf_rank": 2,
+          "evidence": {
+            "family_evidence": "unknown",
+            "weather_inference": "Weather-exposed. Prefer dry, mild conditions",
+            "budget_status": "not_requested",
+            "adult_price": "unknown",
+            "child_price": "unknown",
+            "supporting_document_ids": [
+              "TS017"
+            ],
+            "supporting_urls": [
+              "https://www.miamidade.gov/global/recreation/park/haulover-park.page"
+            ]
+          },
+          "preference": 0,
+          "ordering_score": 0.03200204813108039,
+          "final_rank": 2
+        },
+        {
+          "rrf": 0.0315136476426799,
+          "chunk_id": "TS018-000",
+          "text": "# Crandon Park (Miami, USA)\n## Crandon Park\nThe two-mile beach has a promenade and picnic areas with grills.\nFamily friendliness: Family Amusement Center near the beach.\nAccessibility: Beach wheelchairs available.",
+          "metadata": {
+            "document_id": "TS018",
+            "activity_id": "MIA18",
+            "name": "Crandon Park",
+            "destination": "Miami",
+            "country": "USA",
+            "category": "beach",
+            "setting": "outdoor",
+            "source_url": "https://www.miamidade.gov/global/recreation/park/crandon-park.page",
+            "retrieval_date": "2026-12-19",
+            "currency": "USD",
+            "title": "Crandon Park",
+            "chunk_id": "TS018-000",
+            "token_count": 51,
+            "overlap_tokens": 0,
+            "content_hash": "ae195093427086cf634a5f1501580b6592decb8a4a62f9711aa2c128079bb07f"
+          },
+          "semantic_rank": 5,
+          "semantic_score": 0.4566165804862976,
+          "bm25_rank": 2,
+          "bm25_score": 4.148475314338993,
+          "rrf_rank": 3,
+          "evidence": {
+            "family_evidence": "Family Amusement Center near the beach.",
+            "weather_inference": "Weather-exposed. Prefer dry, mild conditions",
+            "budget_status": "not_requested",
+            "adult_price": "unknown",
+            "child_price": "unknown",
+            "supporting_document_ids": [
+              "TS018"
+            ],
+            "supporting_urls": [
+              "https://www.miamidade.gov/global/recreation/park/crandon-park.page"
+            ]
+          },
+          "preference": 0,
+          "ordering_score": 0.0315136476426799,
+          "final_rank": 3
+        },
+        {
+          "rrf": 0.029910714285714284,
+          "chunk_id": "TS019-000",
+          "text": "# Matheson Hammock Park (Miami, USA)\n## Matheson Hammock Park\nA marina and sandy beach adjoin an atoll pool. Wildlife and water quality can affect lagoon access. Pets are prohibited. Lagoon normally open daily. Times unknown.",
+          "metadata": {
+            "document_id": "TS019",
+            "activity_id": "MIA19",
+            "name": "Matheson Hammock Park",
+            "destination": "Miami",
+            "country": "USA",
+            "category": "park",
+            "setting": "outdoor",
+            "source_url": "https://www.miamidade.gov/global/recreation/park/matheson-hammock-park.page",
+            "retrieval_date": "2026-12-19",
+            "currency": "USD",
+            "title": "Matheson Hammock Park",
+            "chunk_id": "TS019-000",
+            "token_count": 55,
+            "overlap_tokens": 0,
+            "content_hash": "909aca804792c4bc250722d5c3508d1d16bb9b5f1f72007b2470f2c6c8434a77"
+          },
+          "semantic_rank": 10,
+          "semantic_score": 0.4236111640930176,
+          "bm25_rank": 4,
+          "bm25_score": 1.4382479569482598,
+          "rrf_rank": 4,
+          "evidence": {
+            "family_evidence": "unknown",
+            "weather_inference": "Weather-exposed. Prefer dry, mild conditions",
+            "budget_status": "not_requested",
+            "adult_price": "unknown",
+            "child_price": "unknown",
+            "supporting_document_ids": [
+              "TS019"
+            ],
+            "supporting_urls": [
+              "https://www.miamidade.gov/global/recreation/park/matheson-hammock-park.page"
+            ]
+          },
+          "preference": 0,
+          "ordering_score": 0.029910714285714284,
+          "final_rank": 4
+        },
+        {
+          "rrf": 0.015384615384615385,
+          "chunk_id": "TS021-000",
+          "text": "# Amelia Earhart Park (Miami, USA)\n## Amelia Earhart Park\nWoodland cycling trails cover 5.5 miles. The farm village introduces children to local agricultural history. Mountain bike trails only, sunrise to sunset year-round. General hours unknown.\nFamily friendliness: Playground designed for ages 2–12.\nAccessibility: Inclusive accessible playground.",
+          "metadata": {
+            "document_id": "TS021",
+            "activity_id": "MIA21",
+            "name": "Amelia Earhart Park",
+            "destination": "Miami",
+            "country": "USA",
+            "category": "park",
+            "setting": "outdoor",
+            "source_url": "https://www.miamidade.gov/global/recreation/park/amelia-earhart-park.page",
+            "retrieval_date": "2026-12-19",
+            "currency": "USD",
+            "title": "Amelia Earhart Park",
+            "chunk_id": "TS021-000",
+            "token_count": 71,
+            "overlap_tokens": 0,
+            "content_hash": "b8b1ad506469ba0944df21f5c308d09998f41a9426f2cbd4eed3ce62f1d8b4ba"
+          },
+          "bm25_rank": 5,
+          "bm25_score": 1.2987927575027274,
+          "rrf_rank": 7,
+          "evidence": {
+            "family_evidence": "Playground designed for ages 2–12.",
+            "weather_inference": "Weather-exposed. Prefer dry, mild conditions",
+            "budget_status": "not_requested",
+            "adult_price": "unknown",
+            "child_price": "unknown",
+            "supporting_document_ids": [
+              "TS021"
+            ],
+            "supporting_urls": [
+              "https://www.miamidade.gov/global/recreation/park/amelia-earhart-park.page"
+            ]
+          },
+          "preference": 0,
+          "ordering_score": 0.015384615384615385,
+          "final_rank": 5
+        }
+      ],
+      "retrieval_method": "MiniLM + BM25 + RRF",
+      "retrieval_rankings": [
+        {
+          "chunk_id": "TS020-000",
+          "semantic_rank": 1,
+          "bm25_rank": 1,
+          "rrf_rank": 1,
+          "rrf": 0.03278688524590164,
+          "final_rank": 1
+        },
+        {
+          "chunk_id": "TS017-000",
+          "semantic_rank": 2,
+          "bm25_rank": 3,
+          "rrf_rank": 2,
+          "rrf": 0.03200204813108039,
+          "final_rank": 2
+        },
+        {
+          "chunk_id": "TS018-000",
+          "semantic_rank": 5,
+          "bm25_rank": 2,
+          "rrf_rank": 3,
+          "rrf": 0.0315136476426799,
+          "final_rank": 3
+        },
+        {
+          "chunk_id": "TS019-000",
+          "semantic_rank": 10,
+          "bm25_rank": 4,
+          "rrf_rank": 4,
+          "rrf": 0.029910714285714284,
+          "final_rank": 4
+        },
+        {
+          "chunk_id": "TS021-000",
+          "semantic_rank": null,
+          "bm25_rank": 5,
+          "rrf_rank": 7,
+          "rrf": 0.015384615384615385,
+          "final_rank": 5
+        }
+      ],
+      "fallback": false,
+      "reason": null,
+      "retrieval_ms": 15.924,
+      "generation_ms": 3496.563,
+      "model": "nvidia/nemotron-3.5-super-vl:free",
+      "token_usage": {
+        "input_tokens": 855,
+        "output_tokens": 282,
+        "total_tokens": 1137
+      },
+      "cost_usd": 0,
+      "attempts": [
+        {
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "limit": 3000,
+          "usage": {
+            "input_tokens": 855,
+            "output_tokens": 282,
+            "total_tokens": 1137
+          },
+          "cost": 0,
+          "status": "ok",
+          "ms": 3495.613
+        }
+      ],
+      "retrieval_only": false,
+      "total_ms": 3516.804,
+      "id": "Q26",
+      "ms": 3518.6850999016315,
+      "checks": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "question": "Where can children learn about science in Miami?",
+      "destination": "Miami",
+      "preferences": {
+        "name": null,
+        "family": true,
+        "weather": "",
+        "indoor": false,
+        "child_price": true,
+        "adult_price": false,
+        "setting": null,
+        "category": null,
+        "price": false,
+        "budget": null,
+        "strict": false,
+        "currency": "USD",
+        "topics": [
+          "science"
+        ],
+        "hours": false,
+        "educational": true,
+        "age_request": []
+      },
+      "answer": "**Phillip and Patricia Frost Museum of Science** [1](https://www.miamiandbeaches.com/l/attractions/phillip-and-patricia-frost-museum-of-science/3004)\n\nSuggestion — I’d use this as a learning stop. [1](https://www.miamiandbeaches.com/l/attractions/phillip-and-patricia-frost-museum-of-science/3004)\n\n- The bayfront campus has indoor and outdoor areas and interactive exhibits on the Everglades. [1](https://www.miamiandbeaches.com/l/attractions/phillip-and-patricia-frost-museum-of-science/3004)\n\nFamily amenities and child pricing do not confirm suitability for a specific age.",
+      "recommended_activities": [
+        {
+          "name": "Phillip and Patricia Frost Museum of Science",
+          "citation": "[1]",
+          "rationale": "I’d use this as a learning stop.",
+          "facts": [
+            "The bayfront campus has indoor and outdoor areas and interactive exhibits on the Everglades."
+          ],
+          "setting": "mixed",
+          "currency": "USD"
+        }
+      ],
+      "recommendation_rationale": [
+        "I’d use this as a learning stop."
+      ],
+      "citations": [
+        {
+          "id": "[1]",
+          "title": "Phillip and Patricia Frost Museum of Science | Miami & Miami Beach",
+          "source_url": "https://www.miamiandbeaches.com/l/attractions/phillip-and-patricia-frost-museum-of-science/3004",
+          "document_id": "TS029",
+          "chunk_id": "TS029-000",
+          "retrieval_date": "2026-12-19"
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "rrf": 0.03252247488101534,
+          "chunk_id": "TS029-000",
+          "text": "# Phillip and Patricia Frost Museum of Science (Miami, USA)\n## Phillip and Patricia Frost Museum of Science | Miami & Miami Beach\nThe bayfront campus has indoor and outdoor areas and interactive exhibits on the Everglades.",
+          "metadata": {
+            "document_id": "TS029",
+            "activity_id": "MIA06",
+            "name": "Phillip and Patricia Frost Museum of Science",
+            "destination": "Miami",
+            "country": "USA",
+            "category": "science",
+            "setting": "mixed",
+            "source_url": "https://www.miamiandbeaches.com/l/attractions/phillip-and-patricia-frost-museum-of-science/3004",
+            "retrieval_date": "2026-12-19",
+            "currency": "USD",
+            "title": "Phillip and Patricia Frost Museum of Science | Miami & Miami Beach",
+            "chunk_id": "TS029-000",
+            "token_count": 47,
+            "overlap_tokens": 0,
+            "content_hash": "dbe679862cdbb609a063ed6c7370954591672417e70b250cc0390282dd9d28ef"
+          },
+          "semantic_rank": 2,
+          "semantic_score": 0.5110455751419067,
+          "bm25_rank": 1,
+          "bm25_score": 3.7928950403857953,
+          "rrf_rank": 1,
+          "evidence": {
+            "family_evidence": "unknown",
+            "weather_inference": "Check which sections are sheltered before relying on this option",
+            "budget_status": "not_requested",
+            "adult_price": "From 29.95",
+            "child_price": "From 24.95 (4–11), free through 3",
+            "supporting_document_ids": [
+              "TS006",
+              "TS029"
+            ],
+            "supporting_urls": [
+              "https://www.frostscience.org/plan-your-day/",
+              "https://www.miamiandbeaches.com/l/attractions/phillip-and-patricia-frost-museum-of-science/3004"
+            ]
+          },
+          "preference": 2,
+          "ordering_score": 0.04032786885245902,
+          "final_rank": 1
+        },
+        {
+          "rrf": 0.03128054740957967,
+          "chunk_id": "TS006-000",
+          "text": "# Phillip and Patricia Frost Museum of Science (Miami, USA)\n## www.frostscience.org\nExplorer admission covers exhibits and the aquarium. One planetarium show is included if available and booked on site. Prices vary by date.\nAdult price (USD): From 29.95\nChild price (USD): From 24.95 (4–11), free through 3\nOpening hours: Mon–Thu 10:00–17:00, Fri–Sun 10:00–18:00. Check special closures.",
+          "metadata": {
+            "document_id": "TS006",
+            "activity_id": "MIA06",
+            "name": "Phillip and Patricia Frost Museum of Science",
+            "destination": "Miami",
+            "country": "USA",
+            "category": "science",
+            "setting": "mixed",
+            "source_url": "https://www.frostscience.org/plan-your-day/",
+            "retrieval_date": "2026-12-19",
+            "currency": "USD",
+            "title": "www.frostscience.org",
+            "chunk_id": "TS006-000",
+            "token_count": 111,
+            "overlap_tokens": 0,
+            "content_hash": "f7d200fd5886d95f00408b6858af4895939fb080259e026aef91af9c2e642568"
+          },
+          "semantic_rank": 6,
+          "semantic_score": 0.4034698009490967,
+          "bm25_rank": 2,
+          "bm25_score": 2.8874977577678678,
+          "rrf_rank": 3,
+          "evidence": {
+            "family_evidence": "unknown",
+            "weather_inference": "Check which sections are sheltered before relying on this option",
+            "budget_status": "not_requested",
+            "adult_price": "From 29.95",
+            "child_price": "From 24.95 (4–11), free through 3",
+            "supporting_document_ids": [
+              "TS006",
+              "TS029"
+            ],
+            "supporting_urls": [
+              "https://www.frostscience.org/plan-your-day/",
+              "https://www.miamiandbeaches.com/l/attractions/phillip-and-patricia-frost-museum-of-science/3004"
+            ]
+          },
+          "preference": 1,
+          "ordering_score": 0.03503421309872923,
+          "final_rank": 2
+        }
+      ],
+      "retrieval_method": "MiniLM + BM25 + RRF",
+      "retrieval_rankings": [
+        {
+          "chunk_id": "TS029-000",
+          "semantic_rank": 2,
+          "bm25_rank": 1,
+          "rrf_rank": 1,
+          "rrf": 0.03252247488101534,
+          "final_rank": 1
+        },
+        {
+          "chunk_id": "TS006-000",
+          "semantic_rank": 6,
+          "bm25_rank": 2,
+          "rrf_rank": 3,
+          "rrf": 0.03128054740957967,
+          "final_rank": 2
+        }
+      ],
+      "fallback": false,
+      "reason": null,
+      "retrieval_ms": 27.888,
+      "generation_ms": 6018.714,
+      "model": "nvidia/nemotron-3.5-super-vl:free",
+      "token_usage": {
+        "input_tokens": 446,
+        "output_tokens": 517,
+        "total_tokens": 963
+      },
+      "cost_usd": 0,
+      "attempts": [
+        {
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "limit": 3000,
+          "usage": {
+            "input_tokens": 446,
+            "output_tokens": 517,
+            "total_tokens": 963
+          },
+          "cost": 0,
+          "status": "ok",
+          "ms": 6017.489
+        }
+      ],
+      "retrieval_only": false,
+      "total_ms": 6051.906,
+      "id": "Q02",
+      "ms": 6053.88459993992,
+      "checks": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "question": "What indoor activities are available for children in Vancouver?",
+      "destination": "Vancouver",
+      "preferences": {
+        "name": null,
+        "family": true,
+        "weather": "",
+        "indoor": true,
+        "child_price": true,
+        "adult_price": false,
+        "setting": null,
+        "category": null,
+        "price": false,
+        "budget": null,
+        "strict": false,
+        "currency": "CAD",
+        "topics": [],
+        "hours": false,
+        "educational": false,
+        "age_request": []
+      },
+      "answer": "**Retrieval only** · Live AI generation is temporarily unavailable. These are verified source excerpts.\n\n**Museum of Vancouver** [1](https://museumofvancouver.ca/museum-hours-and-admission/)\n\nA combined Vanier Park pass covers this museum, the space centre and the maritime museum. Regular ticket sales end 30 minutes before closing.  \nFamily friendliness: Family admission offer.  \nAdult price (CAD): 24 (18+), GST included, online fee extra  \nChild price (CAD): Up to six accompanied children 12 or younger free per adult for friends/family. Additional children and youth 13–18 pay 19.  \nOpening hours: Sun–Wed 10:00–17:00, Thu–Sat 10:00–20:00. Closed Dec 25. Shorter hours Dec 24, 26, 31 and Jan 1.\n\n**Vancouver Art Gallery** [2](https://www.vanartgallery.bc.ca/visit/)\n\nGallery tours explore the cultural background of works on display. The first Friday of each month has free admission from 16:00 to 20:00.  \nAdult price (CAD): 35 non-BC residents, 29 BC residents  \nChild price (CAD): Free through age 18  \nOpening hours: Wed–Mon 10:00–17:00, Fri until 20:00. Closed Tue. Holiday exceptions.  \nAccessibility: Free admission for an attendant assisting a visitor with a disability.\n\n**Science World** [3](https://www.destinationvancouver.com/things-to-do/listings/science-world)\n\nInteractive exhibits span indoor and outdoor spaces. Visitors can watch live science demonstrations.  \nAccessibility: Wheelchair access, accessible washroom and parking.\n\nFamily amenities and child pricing do not confirm suitability for a specific age.",
+      "recommended_activities": [],
+      "recommendation_rationale": [],
+      "citations": [
+        {
+          "id": "[1]",
+          "title": "Hours & Admission — MOV | Museum of Vancouver",
+          "source_url": "https://museumofvancouver.ca/museum-hours-and-admission/",
+          "document_id": "TS003",
+          "chunk_id": "TS003-000",
+          "retrieval_date": "2026-12-19"
+        },
+        {
+          "id": "[2]",
+          "title": "Visit the Vancouver Art Gallery",
+          "source_url": "https://www.vanartgallery.bc.ca/visit/",
+          "document_id": "TS002",
+          "chunk_id": "TS002-000",
+          "retrieval_date": "2026-12-19"
+        },
+        {
+          "id": "[3]",
+          "title": "Science World | Destination Vancouver",
+          "source_url": "https://www.destinationvancouver.com/things-to-do/listings/science-world",
+          "document_id": "TS027",
+          "chunk_id": "TS027-000",
+          "retrieval_date": "2026-12-19"
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "rrf": 0.032266458495966696,
+          "chunk_id": "TS003-000",
+          "text": "# Museum of Vancouver (Vancouver, Canada)\n## Hours & Admission — MOV | Museum of Vancouver\nA combined Vanier Park pass covers this museum, the space centre and the maritime museum. Regular ticket sales end 30 minutes before closing.\nFamily friendliness: Family admission offer.\nAdult price (CAD): 24 (18+), GST included, online fee extra\nChild price (CAD): Up to six accompanied children 12 or younger free per adult for friends/family. Additional children and youth 13–18 pay 19.\nOpening hours: Sun–Wed 10:00–17:00, Thu–Sat 10:00–20:00. Closed Dec 25. Shorter hours Dec 24, 26, 31 and Jan 1.",
+          "metadata": {
+            "document_id": "TS003",
+            "activity_id": "VAN03",
+            "name": "Museum of Vancouver",
+            "destination": "Vancouver",
+            "country": "Canada",
+            "category": "history",
+            "setting": "indoor",
+            "source_url": "https://museumofvancouver.ca/museum-hours-and-admission/",
+            "retrieval_date": "2026-12-19",
+            "currency": "CAD",
+            "title": "Hours & Admission — MOV | Museum of Vancouver",
+            "chunk_id": "TS003-000",
+            "token_count": 151,
+            "overlap_tokens": 0,
+            "content_hash": "f21593eed24cce5cd75692b24fa1b509dc4e5058b93ebe2f818db7e465583928"
+          },
+          "semantic_rank": 3,
+          "semantic_score": 0.4217112064361572,
+          "bm25_rank": 1,
+          "bm25_score": 0.8359245876691618,
+          "rrf_rank": 1,
+          "evidence": {
+            "family_evidence": "Family admission offer.",
+            "weather_inference": "Candidate for rain or heat",
+            "budget_status": "not_requested",
+            "adult_price": "24 (18+), GST included, online fee extra",
+            "child_price": "Up to six accompanied children 12 or younger free per adult for friends/family. Additional children and youth 13–18 pay 19.",
+            "supporting_document_ids": [
+              "TS003"
+            ],
+            "supporting_urls": [
+              "https://museumofvancouver.ca/museum-hours-and-admission/"
+            ]
+          },
+          "preference": 5,
+          "ordering_score": 0.051626333593546715,
+          "final_rank": 1
+        },
+        {
+          "rrf": 0.031754032258064516,
+          "chunk_id": "TS002-000",
+          "text": "# Vancouver Art Gallery (Vancouver, Canada)\n## Visit the Vancouver Art Gallery\nGallery tours explore the cultural background of works on display. The first Friday of each month has free admission from 16:00 to 20:00.\nAdult price (CAD): 35 non-BC residents, 29 BC residents\nChild price (CAD): Free through age 18\nOpening hours: Wed–Mon 10:00–17:00, Fri until 20:00. Closed Tue. Holiday exceptions.\nAccessibility: Free admission for an attendant assisting a visitor with a disability.",
+          "metadata": {
+            "document_id": "TS002",
+            "activity_id": "VAN02",
+            "name": "Vancouver Art Gallery",
+            "destination": "Vancouver",
+            "country": "Canada",
+            "category": "art",
+            "setting": "indoor",
+            "source_url": "https://www.vanartgallery.bc.ca/visit/",
+            "retrieval_date": "2026-12-19",
+            "currency": "CAD",
+            "title": "Visit the Vancouver Art Gallery",
+            "chunk_id": "TS002-000",
+            "token_count": 114,
+            "overlap_tokens": 0,
+            "content_hash": "d1ab0f7a559d7fb2a72af1ba09285b08ce0b693f051c2be8b96307d4f399043a"
+          },
+          "semantic_rank": 4,
+          "semantic_score": 0.40597450733184814,
+          "bm25_rank": 2,
+          "bm25_score": 0.6979554160413934,
+          "rrf_rank": 3,
+          "evidence": {
+            "family_evidence": "unknown",
+            "weather_inference": "Candidate for rain or heat",
+            "budget_status": "not_requested",
+            "adult_price": "35 non-BC residents, 29 BC residents",
+            "child_price": "Free through age 18",
+            "supporting_document_ids": [
+              "TS002"
+            ],
+            "supporting_urls": [
+              "https://www.vanartgallery.bc.ca/visit/"
+            ]
+          },
+          "preference": 3,
+          "ordering_score": 0.04318548387096774,
+          "final_rank": 2
+        },
+        {
+          "rrf": 0.032018442622950824,
+          "chunk_id": "TS027-000",
+          "text": "# Science World (Vancouver, Canada)\n## Science World | Destination Vancouver\nInteractive exhibits span indoor and outdoor spaces. Visitors can watch live science demonstrations.\nAccessibility: Wheelchair access, accessible washroom and parking.",
+          "metadata": {
+            "document_id": "TS027",
+            "activity_id": "VAN27",
+            "name": "Science World",
+            "destination": "Vancouver",
+            "country": "Canada",
+            "category": "science",
+            "setting": "mixed",
+            "source_url": "https://www.destinationvancouver.com/things-to-do/listings/science-world",
+            "retrieval_date": "2026-12-19",
+            "currency": "CAD",
+            "title": "Science World | Destination Vancouver",
+            "chunk_id": "TS027-000",
+            "token_count": 43,
+            "overlap_tokens": 0,
+            "content_hash": "6b12b581a6f91f31f9e86f28394e5eea081e00d98a45d2a914effaa50cd8a8bc"
+          },
+          "semantic_rank": 1,
+          "semantic_score": 0.5483982563018799,
+          "bm25_rank": 4,
+          "bm25_score": 0.6177108313329632,
+          "rrf_rank": 2,
+          "evidence": {
+            "family_evidence": "unknown",
+            "weather_inference": "Check which sections are sheltered before relying on this option",
+            "budget_status": "not_requested",
+            "adult_price": "unknown",
+            "child_price": "unknown",
+            "supporting_document_ids": [
+              "TS027"
+            ],
+            "supporting_urls": [
+              "https://www.destinationvancouver.com/things-to-do/listings/science-world"
+            ]
+          },
+          "preference": 2,
+          "ordering_score": 0.03970286885245902,
+          "final_rank": 3
+        },
+        {
+          "rrf": 0.030798389007344232,
+          "chunk_id": "TS015-000",
+          "text": "# Bloedel Conservatory (Vancouver, Canada)\n## Bloedel Conservatory is an exotic blend of colours, sights, and sounds | City of Vancouver\nTropical and subtropical plants share the conservatory with parrots and koi. A scavenger hunt is available at entry.",
+          "metadata": {
+            "document_id": "TS015",
+            "activity_id": "VAN15",
+            "name": "Bloedel Conservatory",
+            "destination": "Vancouver",
+            "country": "Canada",
+            "category": "nature",
+            "setting": "indoor",
+            "source_url": "https://vancouver.ca/parks-recreation-culture/bloedel-conservatory-what-to-see.aspx",
+            "retrieval_date": "2026-12-19",
+            "currency": "CAD",
+            "title": "Bloedel Conservatory is an exotic blend of colours, sights, and sounds | City of Vancouver",
+            "chunk_id": "TS015-000",
+            "token_count": 57,
+            "overlap_tokens": 0,
+            "content_hash": "1faf9b9ec5f7ab187357b88a0ab8f31b4ad1bf2b7e23b3367443fb34d5cdad29"
+          },
+          "semantic_rank": 7,
+          "semantic_score": 0.3710330128669739,
+          "bm25_rank": 3,
+          "bm25_score": 0.6358521185967801,
+          "rrf_rank": 4,
+          "evidence": {
+            "family_evidence": "unknown",
+            "weather_inference": "Candidate for rain or heat",
+            "budget_status": "not_requested",
+            "adult_price": "unknown",
+            "child_price": "unknown",
+            "supporting_document_ids": [
+              "TS015"
+            ],
+            "supporting_urls": [
+              "https://vancouver.ca/parks-recreation-culture/bloedel-conservatory-what-to-see.aspx"
+            ]
+          },
+          "preference": 2,
+          "ordering_score": 0.03819000236910685,
+          "final_rank": 4
+        },
+        {
+          "rrf": 0.030309988518943745,
+          "chunk_id": "TS024-000",
+          "text": "# Museum of Anthropology at UBC (Vancouver, Canada)\n## Museum of Anthropology at UBC | Destination Vancouver\nSee Bill Reid’s carving The Raven and the First Men, European ceramics and outdoor Haida houses.\nAdult price (CAD): 26 (19–64)\nChild price (CAD): 13 (6–18), free through 5\nOpening hours: 10:00–17:00, Thu until 21:00. Closed Mondays Oct 15–May 15.\nAccessibility: Wheelchair access, accessible washroom and parking.",
+          "metadata": {
+            "document_id": "TS024",
+            "activity_id": "VAN24",
+            "name": "Museum of Anthropology at UBC",
+            "destination": "Vancouver",
+            "country": "Canada",
+            "category": "culture",
+            "setting": "mixed",
+            "source_url": "https://www.destinationvancouver.com/things-to-do/listings/museum-of-anthropology-at-ubc",
+            "retrieval_date": "2026-12-19",
+            "currency": "CAD",
+            "title": "Museum of Anthropology at UBC | Destination Vancouver",
+            "chunk_id": "TS024-000",
+            "token_count": 111,
+            "overlap_tokens": 0,
+            "content_hash": "6a921c884d476840b4c84d244facd11f091046dff6837d0d35814af26b5baa27"
+          },
+          "semantic_rank": 5,
+          "semantic_score": 0.3728940486907959,
+          "bm25_rank": 7,
+          "bm25_score": 0.3243940585028649,
+          "rrf_rank": 5,
+          "evidence": {
+            "family_evidence": "unknown",
+            "weather_inference": "Check which sections are sheltered before relying on this option",
+            "budget_status": "not_requested",
+            "adult_price": "26 (19–64)",
+            "child_price": "13 (6–18), free through 5",
+            "supporting_document_ids": [
+              "TS024"
+            ],
+            "supporting_urls": [
+              "https://www.destinationvancouver.com/things-to-do/listings/museum-of-anthropology-at-ubc"
+            ]
+          },
+          "preference": 2,
+          "ordering_score": 0.03758438576349024,
+          "final_rank": 5
+        }
+      ],
+      "retrieval_method": "MiniLM + BM25 + RRF",
+      "retrieval_rankings": [
+        {
+          "chunk_id": "TS003-000",
+          "semantic_rank": 3,
+          "bm25_rank": 1,
+          "rrf_rank": 1,
+          "rrf": 0.032266458495966696,
+          "final_rank": 1
+        },
+        {
+          "chunk_id": "TS002-000",
+          "semantic_rank": 4,
+          "bm25_rank": 2,
+          "rrf_rank": 3,
+          "rrf": 0.031754032258064516,
+          "final_rank": 2
+        },
+        {
+          "chunk_id": "TS027-000",
+          "semantic_rank": 1,
+          "bm25_rank": 4,
+          "rrf_rank": 2,
+          "rrf": 0.032018442622950824,
+          "final_rank": 3
+        },
+        {
+          "chunk_id": "TS015-000",
+          "semantic_rank": 7,
+          "bm25_rank": 3,
+          "rrf_rank": 4,
+          "rrf": 0.030798389007344232,
+          "final_rank": 4
+        },
+        {
+          "chunk_id": "TS024-000",
+          "semantic_rank": 5,
+          "bm25_rank": 7,
+          "rrf_rank": 5,
+          "rrf": 0.030309988518943745,
+          "final_rank": 5
+        }
+      ],
+      "fallback": true,
+      "reason": "api_error",
+      "retrieval_ms": 23.368,
+      "generation_ms": 35235.905,
+      "model": null,
+      "token_usage": null,
+      "cost_usd": null,
+      "attempts": [
+        {
+          "model": "nvidia/nemotron-3.5-super-vl:free",
+          "limit": 3000,
+          "status": "truncated",
+          "ms": 34497.545
+        },
+        {
+          "model": "liquid/lfm-3-1.7b:free",
+          "limit": 2000,
+          "status": "rate_limited",
+          "http_status": 429,
+          "ms": 136.29
+        }
+      ],
+      "retrieval_only": true,
+      "total_ms": 35268.081,
+      "id": "Q01",
+      "ms": 35271.28340001218,
+      "checks": [
+        true,
+        true,
+        true
+      ]
+    }
+  ]
+}
